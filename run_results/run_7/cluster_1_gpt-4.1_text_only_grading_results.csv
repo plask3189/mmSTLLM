@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,[],"['MLANA', 'S100A1', 'ATP1A1', 'LAPTM4B', 'FBL', 'EEF1G', 'ADGRG1', 'CD59', 'TIMP2', 'CYBB']",0,10,0.0,,,1,cluster_1,gpt-4.1,text_only,run_7
+CD8+ T cell,[],"['CD3E', 'CD8A', 'CD2', 'IL2RG', 'GZMA', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL', 'ITGB2']",0,10,0.0,,,2,cluster_1,gpt-4.1,text_only,run_7
+Monocyte / Macrophage,[],"['CD14', 'CYBB', 'CTSC', 'MRC1', 'CD68', 'GRN', 'LIPA', 'FCGR2A', 'CD4', 'CD5']",0,10,0.0,,,3,cluster_1,gpt-4.1,text_only,run_7
+CD4+ T cell,[],"['CD4', 'FCGR2A', 'CCND2', 'IKZF1', 'CD5', 'CD14', 'CYBB', 'MRC1', 'CD68', 'CTSC']",0,10,0.0,,,4,cluster_1,gpt-4.1,text_only,run_7
+Skin-resident Macrophage,[],"['MRC1', 'GRN', 'LIPA', 'CD68', 'FCGR2A', 'CTSC', 'CYBB', 'CD14', 'CD5', 'IKZF1']",0,10,0.0,,,5,cluster_1,gpt-4.1,text_only,run_7

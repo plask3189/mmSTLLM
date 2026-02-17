@@ -1,0 +1,2 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Fibroblast,"['FBLN5', 'FMOD', 'HGF', 'IGFBP2', 'GREM1', 'PDGFRA', 'FAP']","['ENPP2', 'LUM', 'ITGA1']",7,10,0.7,17.923076697758265,17.923076697758265,1,cluster_8,gpt-4o,img_and_text,run_3

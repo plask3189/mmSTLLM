@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,"['SOX10', 'MITF', 'DCT']","['TYR', 'PMEL', 'MART1', 'PAX3', 'SXMD1', 'GPNMB', 'SOX5']",3,10,0.3,37.79823303222656,37.79823303222656,1,cluster_1,gpt-4o,img_and_text,run_7
+Keratinocyte,['CDH1'],"['KRT1', 'KRT5', 'KRT10', 'TP63', 'IVL', 'DSG1', 'FLG', 'CLDN1', 'DSC1']",1,10,0.1,44.16083526611328,22.08041763305664,2,cluster_1,gpt-4o,img_and_text,run_7
+Fibroblast,[],"['VIM', 'FSP1', 'COL1A1', 'COL3A1', 'ACTA2', 'CD90', 'PDGFRB', 'FN1', 'THY1', 'SPARC']",0,10,0.0,,,3,cluster_1,gpt-4o,img_and_text,run_7
+Langerhans Cell,[],"['CD1A', 'LAMP3', 'CD207', 'CD83', 'ITGAM', 'ITGAX', 'HLA-DR', 'CCR7', 'CD74', 'LILRB1']",0,10,0.0,,,4,cluster_1,gpt-4o,img_and_text,run_7
+Merkel Cell,[],"['KRT20', 'NGFR', 'POU4F3', 'SOX2', 'VAMP3', 'TPH1', 'CHGA', 'CALCA', 'ATP2A3', 'HPCAL1']",0,10,0.0,,,5,cluster_1,gpt-4o,img_and_text,run_7

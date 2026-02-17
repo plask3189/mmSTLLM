@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Fibroblast,"['LIF', 'FMOD']","['COL5A1', 'COL5A2', 'THBS1', 'CCDC80', 'IL6', 'THY1', 'COMP', 'AEBP1']",2,10,0.2,26.53266978263855,26.53266978263855,1,cluster_17,gpt-4o,text_only,run_3
+Mesenchymal Stem Cell,"['LIF', 'PDGFRA', 'C1QTNF6', 'SULF2', 'FST']","['COL5A1', 'AEBP1', 'THY1', 'ITGA1', 'FN1']",5,10,0.5,23.528795528411866,11.764397764205933,2,cluster_17,gpt-4o,text_only,run_3
+Macrophage,[],"['THY1', 'IL6', 'CTSK', 'CD68', 'CD14', 'MRC1', 'FCGR2A', 'SLCO2B1', 'ITGAM', 'ITGA1']",0,10,0.0,,,3,cluster_17,gpt-4o,text_only,run_3
+Dendritic Cell,['C1QTNF6'],"['IL6', 'THY1', 'FCGR2A', 'ITGB2', 'CCL18', 'CD86', 'CLEC4A', 'IRF8', 'CCR7']",1,10,0.1,34.56898880004883,8.642247200012207,4,cluster_17,gpt-4o,text_only,run_3
+Smooth Muscle Cell,[],"['THBS1', 'IL6', 'COL5A2', 'FN1', 'ACTA2', 'MYH11', 'TAGLN', 'SM22', 'CNN1', 'MYOZ1']",0,10,0.0,,,5,cluster_17,gpt-4o,text_only,run_3

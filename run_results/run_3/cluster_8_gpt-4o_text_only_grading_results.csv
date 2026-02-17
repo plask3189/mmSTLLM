@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Fibroblast,['LOXL2'],"['POSTN', 'COL5A1', 'COL5A2', 'CTHRC1', 'FSTL1', 'THY1', 'PDGFRB', 'SERPINH1', 'TGFB1']",1,10,0.1,21.2640380859375,21.2640380859375,1,cluster_8,gpt-4o,text_only,run_3
+Myofibroblast,"['PDGFRL', 'SERPINE1']","['AEBP1', 'THY1', 'ACTA2', 'MYH9', 'LIMK1', 'RHBDF1', 'FHL3', 'SRPX']",2,10,0.2,11.94696044921875,5.973480224609375,2,cluster_8,gpt-4o,text_only,run_3
+Mesenchymal Stem Cell,"['COL10A1', 'VCAM1', 'LOX', 'PDPN']","['CXCL12', 'ITGA5', 'CD44', 'FN1', 'S100A4', 'ENG']",4,10,0.4,20.629756927490234,6.876585642496745,3,cluster_8,gpt-4o,text_only,run_3
+Osteoblast,"['MMP13', 'ALPL']","['FSTL1', 'COL5A1', 'BGLAP', 'SPARC', 'MDK', 'ANXA2', 'IGF1', 'FGF2']",2,10,0.2,16.544260501861572,4.136065125465393,4,cluster_8,gpt-4o,text_only,run_3
+Chondrocyte,['COL11A1'],"['COL5A1', 'ACAN', 'COMP', 'SOX9', 'MATN1', 'TNMD', 'CHD2', 'BMP2', 'HAPLN1']",1,10,0.1,38.24699020385742,7.6493980407714846,5,cluster_8,gpt-4o,text_only,run_3

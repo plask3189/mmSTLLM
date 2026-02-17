@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Neural Stem Cell,[],"['PTGS1', 'NT5C2', 'EGR2', 'STAT5B', 'CLEC9A', 'RFX1', 'FLT3', 'P2RY12', 'HHEX', 'SATB1']",0,10,0.0,,,1,cluster_5,gpt-4o,img_and_text,run_6
+Mesenchymal Stem Cell,[],"['FGFR2', 'COL1A1', 'SLC1A3', 'ZBTB33', 'GZMH', 'SDC2', 'ITGA10', 'RUNX2', 'SOX11', 'CD276']",0,10,0.0,,,2,cluster_5,gpt-4o,img_and_text,run_6
+Epidermal Stem Cell,[],"['IRF5', 'APOBEC3G', 'ZBTB25', 'KRT19', 'SELL', 'ITGB6', 'TGFA', 'VAV1', 'RAB11FIP5', 'ETS1']",0,10,0.0,,,3,cluster_5,gpt-4o,img_and_text,run_6
+Induced Pluripotent Stem Cell,[],"['NANOG', 'OUF1', 'REX1', 'TAL1', 'CXCR4', 'MYC', 'KLF4', 'LIN28', 'DPPA5', 'CD133']",0,10,0.0,,,4,cluster_5,gpt-4o,img_and_text,run_6
+Melanocyte,[],"['MITF', 'TYR', 'DCT', 'PMEL', 'MC1R', 'MAGEA3', 'SOX10', 'KIT', 'PAX3', 'CDKN2A']",0,10,0.0,,,5,cluster_5,gpt-4o,img_and_text,run_6

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,['MC1R'],"['MLANA', 'ERBB3', 'ATP1A1', 'LAPTM4B', 'CD59', 'ADGRG1', 'EEF1G', 'FBL', 'S100A1']",1,10,0.1,16.57436180114746,16.57436180114746,1,cluster_1,gpt-4.1,text_only,run_4
+Cytotoxic T Cell,[],"['CD3E', 'CD2', 'GZMA', 'CD8A', 'CD96', 'IL2RG', 'GIMAP4', 'IKZF1', 'ITGAL', 'NOTCH2NLA']",0,10,0.0,,,2,cluster_1,gpt-4.1,text_only,run_4
+Skin Macrophage,[],"['CD14', 'CYBB', 'MRC1', 'FCGR2A', 'CTSC', 'CD68', 'GRN', 'LIPA', 'TNFRSF14', 'VGF']",0,10,0.0,,,3,cluster_1,gpt-4.1,text_only,run_4
+Skin Fibroblast-like Progenitor,[],"['LAPTM4B', 'EEF1G', 'FBL', 'S100A1', 'LDHA', 'PABPC1L', 'AKT2', 'CD44', 'CDK2', 'MLPH']",0,10,0.0,,,4,cluster_1,gpt-4.1,text_only,run_4
+Undifferentiated Neural Crest-like Cell,['SOX10'],"['ADGRG1', 'S100A1', 'FBL', 'EGR2', 'AKT2', 'CD44', 'MIAT', 'EEF1G', 'LDHA']",1,10,0.1,56.58659744262695,11.31731948852539,5,cluster_1,gpt-4.1,text_only,run_4

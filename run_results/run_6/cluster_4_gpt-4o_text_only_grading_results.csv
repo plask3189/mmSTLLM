@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage,"['CD163', 'TLR4', 'SIGLEC1', 'FCGR1A']","['MRC1', 'CD14', 'CD68', 'CYBB', 'LIPA', 'SLC11A1']",4,10,0.4,38.07913684844971,38.07913684844971,1,cluster_4,gpt-4o,text_only,run_6
+Dendritic Cell,"['TREM2', 'CD86', 'CLEC7A', 'ITGAX', 'CD209', 'ITGAM', 'CD80', 'CD83']","['FCGR2A', 'HLA-DRA']",8,10,0.8,18.962596714496613,9.481298357248306,2,cluster_4,gpt-4o,text_only,run_6
+Monocyte,"['CD36', 'CCR1', 'FCGR3A', 'NCF1', 'TLR2', 'TLR8', 'CCRL2']","['CD14', 'ITGAL', 'S100A9']",7,10,0.7,22.04737959589277,7.349126531964257,3,cluster_4,gpt-4o,text_only,run_6
+Langerhans Cell,[],"['CD1C', 'FCER1A', 'CD207', 'CD1A', 'LSP1', 'SIRPA', 'CD11C', 'CD54', 'HLA-DPB1', 'EPCAM']",0,10,0.0,,,4,cluster_4,gpt-4o,text_only,run_6
+Kupffer Cell,"['MARCO', 'ALOX5', 'ITGAM', 'VSIG4', 'CSF1R', 'TLR5', 'CD163']","['CLEC4F', 'CD68', 'TREM1']",7,10,0.7,25.844208785465785,5.168841757093157,5,cluster_4,gpt-4o,text_only,run_6

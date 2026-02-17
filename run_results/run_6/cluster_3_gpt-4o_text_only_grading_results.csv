@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+T_cell_Cytotoxic,"['CD247', 'PRF1', 'EOMES', 'LAG3', 'SELL']","['CD3E', 'CD8A', 'GZMA', 'CD96', 'IKZF4']",5,10,0.5,10.51082181930542,10.51082181930542,1,cluster_3,gpt-4o,text_only,run_6
+T_cell_Helpers,"['TBX21', 'CD28', 'CD5', 'CCR5', 'CD40LG', 'ICOS']","['CD3E', 'IL2RG', 'CD4', 'IKZF1']",6,10,0.6,7.071476737658183,3.5357383688290915,2,cluster_3,gpt-4o,text_only,run_6
+Treg,"['CTLA4', 'IKZF2', 'SELL', 'TIGIT']","['CD3E', 'CD2', 'FOXP1', 'IL10', 'CCR8', 'CD96']",4,10,0.4,9.968998312950134,3.322999437650045,3,cluster_3,gpt-4o,text_only,run_6
+Natural_Killer_T_Cell,"['GZMB', 'KLRD1', 'PRF1', 'ZAP70']","['CD3E', 'CD8A', 'FCGR3A', 'NCAM1', 'TNF', 'IL2RG']",4,10,0.4,10.661340713500977,2.665335178375244,4,cluster_3,gpt-4o,text_only,run_6
+Effector_Memory_T_Cell,"['IFNG', 'GZMB', 'CD27', 'SELL']","['CD3E', 'CD8A', 'IL2', 'IL2RG', 'CCR7', 'CD62L']",4,10,0.4,9.30509877204895,1.86101975440979,5,cluster_3,gpt-4o,text_only,run_6

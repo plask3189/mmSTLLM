@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte-like cell,[],"['MLANA', 'MELTF', 'CDK2', 'AKT2', 'ERBB3', 'LAPTM4B', 'ADGRG1', 'S100A1', 'ATP1A1', 'FBL']",0,10,0.0,,,1,cluster_6,gpt-4.1,text_only,run_7
+Cytotoxic T-cell,[],"['CD3E', 'GZMA', 'PRAME', 'CD8A', 'CD2', 'IL2RG', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",0,10,0.0,,,2,cluster_6,gpt-4.1,text_only,run_7
+Monocyte/Macrophage-like cell,[],"['CD14', 'CYBB', 'CTSC', 'MRC1', 'FCGR2A', 'GRN', 'LIPA', 'CD68', 'CD44', 'TIMP2']",0,10,0.0,,,3,cluster_6,gpt-4.1,text_only,run_7
+CD4+ T helper cell,[],"['CD4', 'TRPM1', 'MLPH', 'BIRC7', 'NOTCH2NLA', 'PABPC1L', 'S100A1', 'FBL', 'ATP1A1', 'MLANA']",0,10,0.0,,,4,cluster_6,gpt-4.1,text_only,run_7
+Dendritic cell-like (dermal DC) population,[],"['CD86', 'CD80', 'CD83', 'CD1C', 'HLA-DQA1', 'HLA-DQB1', 'HLA-DRA', 'FCER1A', 'CCR7', 'IL21R']",0,10,0.0,,,5,cluster_6,gpt-4.1,text_only,run_7

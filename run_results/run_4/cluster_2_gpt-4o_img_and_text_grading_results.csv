@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,"['MITF', 'DCT', 'MC1R']","['ADAMTS5', 'OCA2', 'TYR', 'SLC24A5', 'ATP7A', 'GPR143', 'SLA']",3,10,0.3,23.998146692911785,23.998146692911785,1,cluster_2,gpt-4o,img_and_text,run_4
+Merkel Cell,['CAMK2A'],"['KRT20', 'KRT18', 'TRPC4', 'POU4F3', 'CALCA', 'PAX6', 'EDN1', 'ISL1', 'WNT10A']",1,10,0.1,6.091564655303955,3.0457823276519775,2,cluster_2,gpt-4o,img_and_text,run_4
+Dendritic Cell,[],"['CD1C', 'CD209', 'ITGAM', 'CD40', 'CD86', 'CLEC9A', 'FLT3', 'ITGAE', 'PTPRC', 'IL15']",0,10,0.0,,,3,cluster_2,gpt-4o,img_and_text,run_4
+Keratinocyte,['CDH3'],"['KRT5', 'KRT14', 'KRT1', 'KRT10', 'FLG', 'LOR', 'TGM1', 'DSP', 'ITGB1']",1,10,0.1,31.926937103271484,7.981734275817871,4,cluster_2,gpt-4o,img_and_text,run_4
+Endothelial Cell,[],"['PECAM1', 'VEGFR2', 'CD34', 'VWF', 'CDH5', 'NOS3', 'ESM1', 'ANGPT1', 'TIE1', 'ICAM2']",0,10,0.0,,,5,cluster_2,gpt-4o,img_and_text,run_4

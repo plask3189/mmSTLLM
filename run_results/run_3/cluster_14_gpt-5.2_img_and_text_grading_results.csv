@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Pericyte (vascular mural cell),"['RGS5', 'ABCC9', 'CD248', 'MYLK', 'KCNJ8', 'RERG']","['CSPG4', 'MCAM', 'PDGFRB', 'NOTCH3']",6,10,0.6,13.14957328637441,13.14957328637441,1,cluster_14,gpt-5.2,img_and_text,run_3
+Vascular endothelial cell (blood vessel endothelium),"['ACVRL1', 'CD93']","['PROCR', 'PECAM1', 'VWF', 'KDR', 'ENG', 'FLT1', 'JAM2', 'PLVAP']",2,10,0.2,5.587011098861694,2.793505549430847,2,cluster_14,gpt-5.2,img_and_text,run_3
+Vascular smooth muscle cell (arteriolar/venular SMC),"['SMTN', 'GUCY1A2', 'EDNRA', 'FHL1']","['ACTA2', 'TAGLN', 'MYH11', 'CNN1', 'CALD1', 'KCNMB1']",4,10,0.4,9.708392322063446,3.2361307740211487,3,cluster_14,gpt-5.2,img_and_text,run_3
+Adventitial fibroblast / perivascular fibroblast,['APCDD1'],"['PI16', 'DPT', 'CD34', 'PDGFRA', 'COL14A1', 'LUM', 'DCN', 'C7', 'SFRP1']",1,10,0.1,7.584187030792236,1.896046757698059,4,cluster_14,gpt-5.2,img_and_text,run_3
+Lymphatic endothelial cell,"['ANGPT2', 'NTN4']","['PDPN', 'LYVE1', 'PROX1', 'FLT4', 'CCBE1', 'TBX1', 'FOXC2', 'C11orf44']",2,10,0.2,9.43085253238678,1.886170506477356,5,cluster_14,gpt-5.2,img_and_text,run_3

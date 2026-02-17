@@ -1,0 +1,265 @@
+2026-02-16 16:52:06,047 | INFO |  
+ ------------------------------------------------ 
+------------Annotating cluster_5 ------------ 
+  ------------------------------------------------ 
+
+2026-02-16 16:52:06,059 | INFO | 
+ cluster_markers: n=10, preview=['SOX2-OT', 'ALG11', 'OSGIN1', 'DUX4', 'ADRB1']
+
+2026-02-16 16:52:06,059 | INFO | 
+ other_markers: n=40, preview=['PLIN2', 'CTSL', 'FCGR2A', 'CD14', 'MSR1']
+
+2026-02-16 16:52:06,059 | INFO | 
+ genes_as_cell_type_hint: n=9, preview=['SOX2-OT', 'ALG11', 'OSGIN1', 'DUX4', 'ADRB1']
+
+2026-02-16 16:52:06,059 | INFO | 
+ hvg_sorted[:1000]: n=1000, preview=['ZAP70', 'CD5', 'KLRG1', 'BCL11B', 'GZMH']
+
+2026-02-16 16:52:06,059 | INFO | 
+ available_to_propose_gene_list: n=967, preview=['U2AF1', 'EPB41L3', 'VAV1', 'CYHR1', 'CCL18']
+
+2026-02-16 16:52:06,063 | INFO | 
+ scoring_gene_set: n=0, preview=[]
+
+2026-02-16 16:52:26,569 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:26,569 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:26,569 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:26,569 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:26,569 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:49,449 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:49,449 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:49,449 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:49,449 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:52:49,449 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:10,293 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:10,293 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:10,293 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:10,293 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:10,293 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:25,006 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:25,007 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:25,007 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:25,007 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:25,007 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:47,154 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:47,155 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:47,155 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:47,155 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:47,155 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:54,846 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:54,847 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:54,847 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:54,847 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:54,848 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_5
+2026-02-16 16:53:54,851 | INFO |  
+ ------------------------------------------------ 
+------------Annotating cluster_7 ------------ 
+  ------------------------------------------------ 
+
+2026-02-16 16:53:54,858 | INFO | 
+ cluster_markers: n=10, preview=['PLIN2', 'CTSL', 'FCGR2A', 'CD14', 'MSR1']
+
+2026-02-16 16:53:54,858 | INFO | 
+ other_markers: n=40, preview=['SOX2-OT', 'ALG11', 'OSGIN1', 'DUX4', 'ADRB1']
+
+2026-02-16 16:53:54,858 | INFO | 
+ genes_as_cell_type_hint: n=9, preview=['PLIN2', 'CTSL', 'FCGR2A', 'CD14', 'MSR1']
+
+2026-02-16 16:53:54,858 | INFO | 
+ hvg_sorted[:1000]: n=1000, preview=['ZAP70', 'CD5', 'KLRG1', 'BCL11B', 'GZMH']
+
+2026-02-16 16:53:54,858 | INFO | 
+ available_to_propose_gene_list: n=968, preview=['U2AF1', 'EPB41L3', 'VAV1', 'CYHR1', 'CCL18']
+
+2026-02-16 16:53:54,861 | INFO | 
+ scoring_gene_set: n=0, preview=[]
+
+2026-02-16 16:54:18,387 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:18,387 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:18,388 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:18,388 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:18,388 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:46,225 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:46,226 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:46,226 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:46,226 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:54:46,227 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:04,977 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:04,977 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:04,977 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:04,977 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:04,978 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:17,805 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:17,806 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:17,807 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:17,807 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:17,807 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:34,364 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:34,365 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:34,365 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:34,366 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:34,366 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:49,150 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:49,150 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:49,150 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:49,151 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:49,151 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_7
+2026-02-16 16:55:49,155 | INFO |  
+ ------------------------------------------------ 
+------------Annotating cluster_4 ------------ 
+  ------------------------------------------------ 
+
+2026-02-16 16:55:49,159 | INFO | 
+ cluster_markers: n=10, preview=['GRN', 'FCGR2A', 'MRC1', 'CYBB', 'CD14']
+
+2026-02-16 16:55:49,160 | INFO | 
+ other_markers: n=40, preview=['SOX2-OT', 'ALG11', 'OSGIN1', 'DUX4', 'ADRB1']
+
+2026-02-16 16:55:49,160 | INFO | 
+ genes_as_cell_type_hint: n=9, preview=['GRN', 'FCGR2A', 'MRC1', 'CYBB', 'CD14']
+
+2026-02-16 16:55:49,160 | INFO | 
+ hvg_sorted[:1000]: n=1000, preview=['ZAP70', 'CD5', 'KLRG1', 'BCL11B', 'GZMH']
+
+2026-02-16 16:55:49,160 | INFO | 
+ available_to_propose_gene_list: n=967, preview=['U2AF1', 'EPB41L3', 'VAV1', 'CYHR1', 'CCL18']
+
+2026-02-16 16:55:49,161 | INFO | 
+ scoring_gene_set: n=290, preview=['ITGB2', 'CD163', 'CD4', 'SIGLEC1', 'STAB1']
+
+2026-02-16 16:56:12,165 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.9000 | cluster=cluster_4
+2026-02-16 16:56:12,166 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.8000 | cluster=cluster_4
+2026-02-16 16:56:12,167 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.4000 | cluster=cluster_4
+2026-02-16 16:56:12,167 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.1000 | cluster=cluster_4
+2026-02-16 16:56:12,167 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.9000 | cluster=cluster_4
+2026-02-16 16:56:40,833 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=1.0000 | cluster=cluster_4
+2026-02-16 16:56:40,834 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.3000 | cluster=cluster_4
+2026-02-16 16:56:40,834 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.9000 | cluster=cluster_4
+2026-02-16 16:56:40,835 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.5000 | cluster=cluster_4
+2026-02-16 16:56:40,835 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.8000 | cluster=cluster_4
+2026-02-16 16:57:08,380 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.9000 | cluster=cluster_4
+2026-02-16 16:57:08,381 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.5000 | cluster=cluster_4
+2026-02-16 16:57:08,381 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.7000 | cluster=cluster_4
+2026-02-16 16:57:08,381 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.6000 | cluster=cluster_4
+2026-02-16 16:57:08,381 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.3000 | cluster=cluster_4
+2026-02-16 16:57:19,131 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.3000 | cluster=cluster_4
+2026-02-16 16:57:19,131 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.8000 | cluster=cluster_4
+2026-02-16 16:57:19,131 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.9000 | cluster=cluster_4
+2026-02-16 16:57:19,132 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.5000 | cluster=cluster_4
+2026-02-16 16:57:19,132 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.1000 | cluster=cluster_4
+2026-02-16 16:57:35,744 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.1000 | cluster=cluster_4
+2026-02-16 16:57:35,745 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.5000 | cluster=cluster_4
+2026-02-16 16:57:35,745 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.6000 | cluster=cluster_4
+2026-02-16 16:57:35,745 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.7000 | cluster=cluster_4
+2026-02-16 16:57:35,745 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.7000 | cluster=cluster_4
+2026-02-16 16:57:48,933 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.4000 | cluster=cluster_4
+2026-02-16 16:57:48,933 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.8000 | cluster=cluster_4
+2026-02-16 16:57:48,933 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.7000 | cluster=cluster_4
+2026-02-16 16:57:48,933 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_4
+2026-02-16 16:57:48,933 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.7000 | cluster=cluster_4
+2026-02-16 16:57:48,937 | INFO |  
+ ------------------------------------------------ 
+------------Annotating cluster_3 ------------ 
+  ------------------------------------------------ 
+
+2026-02-16 16:57:48,942 | INFO | 
+ cluster_markers: n=10, preview=['CD3E', 'CD8A', 'CD2', 'GZMA', 'CCND2']
+
+2026-02-16 16:57:48,942 | INFO | 
+ other_markers: n=40, preview=['SOX2-OT', 'ALG11', 'OSGIN1', 'DUX4', 'ADRB1']
+
+2026-02-16 16:57:48,942 | INFO | 
+ genes_as_cell_type_hint: n=9, preview=['CD3E', 'CD8A', 'CD2', 'GZMA', 'CCND2']
+
+2026-02-16 16:57:48,942 | INFO | 
+ hvg_sorted[:1000]: n=1000, preview=['ZAP70', 'CD5', 'KLRG1', 'BCL11B', 'GZMH']
+
+2026-02-16 16:57:48,942 | INFO | 
+ available_to_propose_gene_list: n=967, preview=['U2AF1', 'EPB41L3', 'VAV1', 'CYHR1', 'CCL18']
+
+2026-02-16 16:57:48,944 | INFO | 
+ scoring_gene_set: n=184, preview=['SH2D1A', 'IKZF3', 'GPR174', 'KLRK1', 'ITGAL']
+
+2026-02-16 16:58:04,689 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.8000 | cluster=cluster_3
+2026-02-16 16:58:04,690 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.7000 | cluster=cluster_3
+2026-02-16 16:58:04,690 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.6000 | cluster=cluster_3
+2026-02-16 16:58:04,690 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.4000 | cluster=cluster_3
+2026-02-16 16:58:04,690 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_3
+2026-02-16 16:58:32,653 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=1.0000 | cluster=cluster_3
+2026-02-16 16:58:32,654 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.7000 | cluster=cluster_3
+2026-02-16 16:58:32,654 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.6000 | cluster=cluster_3
+2026-02-16 16:58:32,654 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.7000 | cluster=cluster_3
+2026-02-16 16:58:32,654 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.6000 | cluster=cluster_3
+2026-02-16 16:58:52,617 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.9000 | cluster=cluster_3
+2026-02-16 16:58:52,618 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.7000 | cluster=cluster_3
+2026-02-16 16:58:52,618 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.6000 | cluster=cluster_3
+2026-02-16 16:58:52,618 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.3000 | cluster=cluster_3
+2026-02-16 16:58:52,618 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.3000 | cluster=cluster_3
+2026-02-16 16:59:01,633 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.7000 | cluster=cluster_3
+2026-02-16 16:59:01,633 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.5000 | cluster=cluster_3
+2026-02-16 16:59:01,634 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.6000 | cluster=cluster_3
+2026-02-16 16:59:01,634 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.8000 | cluster=cluster_3
+2026-02-16 16:59:01,634 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_3
+2026-02-16 16:59:16,473 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.1000 | cluster=cluster_3
+2026-02-16 16:59:16,474 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_3
+2026-02-16 16:59:16,474 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.6000 | cluster=cluster_3
+2026-02-16 16:59:16,474 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.1000 | cluster=cluster_3
+2026-02-16 16:59:16,475 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_3
+2026-02-16 16:59:25,318 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.5000 | cluster=cluster_3
+2026-02-16 16:59:25,318 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.6000 | cluster=cluster_3
+2026-02-16 16:59:25,319 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.4000 | cluster=cluster_3
+2026-02-16 16:59:25,319 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.4000 | cluster=cluster_3
+2026-02-16 16:59:25,319 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.4000 | cluster=cluster_3
+2026-02-16 16:59:25,323 | INFO |  
+ ------------------------------------------------ 
+------------Annotating cluster_13 ------------ 
+  ------------------------------------------------ 
+
+2026-02-16 16:59:25,328 | INFO | 
+ cluster_markers: n=10, preview=['CD8A', 'CD3E', 'MS4A1', 'FOXP3', 'CD79B']
+
+2026-02-16 16:59:25,328 | INFO | 
+ other_markers: n=40, preview=['SOX2-OT', 'ALG11', 'OSGIN1', 'DUX4', 'ADRB1']
+
+2026-02-16 16:59:25,328 | INFO | 
+ genes_as_cell_type_hint: n=9, preview=['CD8A', 'CD3E', 'MS4A1', 'FOXP3', 'CD79B']
+
+2026-02-16 16:59:25,328 | INFO | 
+ hvg_sorted[:1000]: n=1000, preview=['ZAP70', 'CD5', 'KLRG1', 'BCL11B', 'GZMH']
+
+2026-02-16 16:59:25,328 | INFO | 
+ available_to_propose_gene_list: n=967, preview=['U2AF1', 'EPB41L3', 'VAV1', 'CYHR1', 'CCL18']
+
+2026-02-16 16:59:25,330 | INFO | 
+ scoring_gene_set: n=0, preview=[]
+
+2026-02-16 16:59:42,486 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 16:59:42,487 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 16:59:42,487 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 16:59:42,487 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 16:59:42,487 | INFO | model=gpt-5.2 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:01,457 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:01,458 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:01,458 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:01,459 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:01,459 | INFO | model=gpt-4.1 | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:16,962 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:16,962 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:16,962 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:16,962 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:16,963 | INFO | model=gpt-4o | prompt_type=img_and_text | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:31,657 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:31,657 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:31,658 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:31,658 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:31,658 | INFO | model=gpt-5.2 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:49,682 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:49,683 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:49,683 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:49,683 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:00:49,683 | INFO | model=gpt-4.1 | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:01:00,514 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:01:00,514 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:01:00,514 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:01:00,514 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13
+2026-02-16 17:01:00,514 | INFO | model=gpt-4o | prompt_type=text_only | fraction_score=0.0000 | cluster=cluster_13

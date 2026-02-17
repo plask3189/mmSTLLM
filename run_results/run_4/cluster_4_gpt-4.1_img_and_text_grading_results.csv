@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage,"['CD163', 'CSF1R', 'CX3CR1', 'ITGAM', 'TREM2', 'STAB1', 'MARCO', 'CD33', 'SIGLEC1', 'CLEC7A']",[],10,10,1.0,35.02078542709351,35.02078542709351,1,cluster_4,gpt-4.1,img_and_text,run_4
+Monocyte-derived Dendritic Cell,"['CD209', 'FCER1A', 'CLEC4A', 'TLR2']","['CD1C', 'CLEC9A', 'CD1B', 'CD1E', 'LILRA4', 'CD86']",4,10,0.4,22.000760197639465,11.000380098819733,2,cluster_4,gpt-4.1,img_and_text,run_4
+Classical Monocyte,"['CCR1', 'FCN1', 'SIGLEC9', 'C5AR1', 'CSF3R', 'HCK']","['CCR2', 'SELL', 'S100A8', 'S100A9']",6,10,0.6,20.572802265485127,6.857600755161709,3,cluster_4,gpt-4.1,img_and_text,run_4
+CD4+ T cell (rare subset expression overlap),"['IL2RA', 'SATB1']","['CD4', 'ICOS', 'CD28', 'LCK', 'TIGIT', 'CTLA4', 'CCR7', 'CD5']",2,10,0.2,5.881612420082092,1.470403105020523,4,cluster_4,gpt-4.1,img_and_text,run_4
+Inflammatory/M1 Macrophage,"['IL1B', 'CXCL10', 'CCR5', 'CD80', 'NLRP3']","['TNF', 'CCR7', 'CD86', 'HLA-DRA', 'TLR4']",5,10,0.5,8.447151374816894,1.6894302749633787,5,cluster_4,gpt-4.1,img_and_text,run_4

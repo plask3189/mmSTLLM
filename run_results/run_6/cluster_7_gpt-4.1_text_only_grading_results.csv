@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Inflammatory Monocyte/Macrophage,[],"['CD14', 'FCGR2A', 'MSR1', 'TREM1', 'ANGPTL4', 'PLIN2', 'P4HA1', 'CCL7', 'CTSL', 'CD68']",0,10,0.0,,,1,cluster_7,gpt-4.1,text_only,run_6
+Anti-inflammatory/Tissue-Resident Macrophage,[],"['MRC1', 'LIPA', 'SLCO2B1', 'SIGLEC1', 'FABP3', 'CD163', 'VSIG4', 'STAB1', 'FOLR2', 'PPARG']",0,10,0.0,,,2,cluster_7,gpt-4.1,text_only,run_6
+Classical Dendritic Cell-Like Myeloid,[],"['CD1E', 'CLEC4A', 'ITGAX', 'CD209', 'CD86', 'P2RY13', 'CD101', 'FSCN1', 'IL18RAP', 'APEX2']",0,10,0.0,,,3,cluster_7,gpt-4.1,text_only,run_6
+Granulocyte/Immature Neutrophil,[],"['GZMA', 'FCGR3B', 'MMP9', 'SELL', 'FPR1', 'ITGAM', 'TLR2', 'MPO', 'SELL', 'LY96']",0,10,0.0,,,4,cluster_7,gpt-4.1,text_only,run_6
+Activated Endothelial-like Stromal Cell,[],"['VCAM1', 'VWF', 'ESM1', 'FGFR2', 'S1PR1', 'PECAM1', 'ICAM3', 'LAMA4', 'PDGFB', 'TSPYL5']",0,10,0.0,,,5,cluster_7,gpt-4.1,text_only,run_6

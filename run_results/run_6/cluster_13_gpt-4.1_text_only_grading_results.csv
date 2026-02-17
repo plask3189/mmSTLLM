@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Regulatory T cell (Treg),[],"['FOXP3', 'CD3E', 'CD8A', 'LAG3', 'IL2RA', 'IKZF4', 'PDCD1', 'CTLA4', 'CCR4', 'GPR174']",0,10,0.0,,,1,cluster_13,gpt-4.1,text_only,run_6
+Cytotoxic CD8+ T cell,[],"['CD3G', 'CD8B', 'PRF1', 'GZMB', 'EOMES', 'GNLY', 'LAT', 'ZAP70', 'GZMH', 'IFNG']",0,10,0.0,,,2,cluster_13,gpt-4.1,text_only,run_6
+B cell,[],"['MS4A1', 'CD79B', 'BLNK', 'BANK1', 'FCRL3', 'CD19', 'PAX5', 'SPIB', 'PRDM1', 'FCMR']",0,10,0.0,,,3,cluster_13,gpt-4.1,text_only,run_6
+Plasma cell,[],"['TNFRSF17', 'PRDM1', 'IRF4', 'XBP1', 'CD72', 'CD38', 'SLAMF7', 'FCRL5', 'CD27', 'CIITA']",0,10,0.0,,,4,cluster_13,gpt-4.1,text_only,run_6
+Skin fibroblast (dermal),[],"['SELENBP1', 'FGFR2', 'GDA', 'FAP', 'LUM', 'COL1A2', 'DCN', 'PDGFRA', 'VIM', 'ITGA1']",0,10,0.0,,,5,cluster_13,gpt-4.1,text_only,run_6

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Differentiated Keratinocyte,['PNPLA1'],"['DSG1', 'TMEM45A', 'TGM1', 'GJB6', 'JUP', 'A2ML1', 'LGALSL', 'DMKN', 'CD36']",1,10,0.1,5.336460113525391,5.336460113525391,1,cluster_27,gpt-4.1,text_only,run_5
+Basal Epidermal Cell,[],"['COL17A1', 'DSG3', 'ITGB4', 'ITGA6', 'CXADR', 'SLC2A1', 'TP63', 'PRXL2A', 'ST14', 'NECTIN1']",0,10,0.0,,,2,cluster_27,gpt-4.1,text_only,run_5
+Perivascular Fibroblast,[],"['THBS1', 'OLFML3', 'PDGFRB', 'SULF1', 'COL11A1', 'CCDC80', 'PRRX1', 'MRC2', 'ADAM12', 'CDH11']",0,10,0.0,,,3,cluster_27,gpt-4.1,text_only,run_5
+Dermal Papilla Cell,['BMP4'],"['LGR5', 'SOX9', 'DIO2', 'SFRP4', 'WNT5A', 'FGF7', 'SFRP1', 'SCN4B', 'GAS2L1']",1,10,0.1,4.85048770904541,1.2126219272613525,4,cluster_27,gpt-4.1,text_only,run_5
+Melanocyte,[],"['WNT4', 'EDNRB', 'KIT', 'MLANA', 'GPR143', 'SLC45A2', 'TYRP1', 'SOX10', 'SLC24A5', 'FGF2']",0,10,0.0,,,5,cluster_27,gpt-4.1,text_only,run_5

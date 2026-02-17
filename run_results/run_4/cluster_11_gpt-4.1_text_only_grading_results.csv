@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Merkel Cell-like Neuroendocrine Precursor,[],"['VGF', 'S100A1', 'CD44', 'ATP1A1', 'EEF1G', 'FBL', 'LDHA', 'MME', 'ADGRG1', 'PABPC1L']",0,10,0.0,,,1,cluster_11,gpt-4.1,text_only,run_4
+Keratinocyte Early Differentiation State,[],"['LDHA', 'EEF1G', 'FBL', 'NOTCH2NLA', 'MLANA', 'CD59', 'LAPTM4B', 'ERBB3', 'BACE2', 'AKT2']",0,10,0.0,,,2,cluster_11,gpt-4.1,text_only,run_4
+Melanocyte,[],"['MLANA', 'MLPH', 'PRAME', 'MELTF', 'TRPM1', 'BIRC7', 'CDK2', 'TNFRSF14', 'PABPC1L', 'AKT2']",0,10,0.0,,,3,cluster_11,gpt-4.1,text_only,run_4
+T Cell (CD8+ Cytotoxic subtype),[],"['CD3E', 'CD8A', 'CD2', 'IL2RG', 'GZMA', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL', 'MIAT']",0,10,0.0,,,4,cluster_11,gpt-4.1,text_only,run_4
+Monocyte/Macrophage,[],"['CD14', 'CYBB', 'MRC1', 'FCGR2A', 'GRN', 'CD68', 'LIPA', 'CTSC', 'ITGB2', 'TNFRSF14']",0,10,0.0,,,5,cluster_11,gpt-4.1,text_only,run_4

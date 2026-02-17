@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Dermal Fibroblast (ECM-remodeling subtype),['FMOD'],"['POSTN', 'COL5A1', 'COL5A2', 'AEBP1', 'CTHRC1', 'THY1', 'FSTL1', 'CXCL12', 'ELN']",1,10,0.1,33.563594818115234,33.563594818115234,1,cluster_8,gpt-4.1,text_only,run_3
+Myofibroblast (Activated Fibrotic Subtype),"['FAP', 'LOX']","['CTSK', 'THBS1', 'CCDC80', 'COMP', 'SERPINH1', 'PDGFRB', 'ITGB2', 'TGFBI']",2,10,0.2,24.548608779907227,12.274304389953613,2,cluster_8,gpt-4.1,text_only,run_3
+Mesenchymal Stromal Cell (MSC-like subpopulation),['MMP13'],"['IL6', 'MRC1', 'GRN', 'CTSC', 'LIPA', 'SLCO2B1', 'FCGR2A', 'TNFRSF1B', 'LPXN']",1,10,0.1,20.22484016418457,6.741613388061523,3,cluster_8,gpt-4.1,text_only,run_3
+Perivascular Fibroblast (Vascular-associated subtype),"['ANGPTL2', 'SERPINE1', 'VCAM1']","['COL4A1', 'COL4A2', 'PDGFRB', 'NOTCH3', 'TFPI', 'MYH9', 'EPAS1']",3,10,0.3,17.94086488087972,4.48521622021993,4,cluster_8,gpt-4.1,text_only,run_3
+Fibroblast-derived Pro-inflammatory Macrophage-like Cell,[],"['CD14', 'CD68', 'CYBB', 'HIF1A', 'FCGR2A', 'IL2RG', 'GRN', 'CD3E', 'CD8A', 'CD2']",0,10,0.0,,,5,cluster_8,gpt-4.1,text_only,run_3

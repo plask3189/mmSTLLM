@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Basal keratinocyte (interfollicular epidermis basal layer),"['COL7A1', 'LAMB3', 'LAMA3', 'DDR1', 'KLF5', 'ITGB6', 'CDCP1']","['LAMC2', 'CLDN1', 'EPCAM']",7,10,0.7,13.673521859305245,13.673521859305245,1,cluster_20,gpt-5.2,img_and_text,run_5
+Hair follicle bulge stem cell (basal epithelial stem/progenitor),"['WNT3A', 'SOX9', 'DLL1']","['LGR5', 'LGR6', 'WNT5A', 'FZD6', 'TCF7L2', 'AXIN2', 'SATB1']",3,10,0.3,7.032728830973308,3.516364415486654,2,cluster_20,gpt-5.2,img_and_text,run_5
+Sebaceous gland basal progenitor (sebaceous duct/gland basal epithelium),"['FGFR2', 'EGFR', 'GPRC5C']","['AR', 'RORB', 'SCD5A1', 'MUC1', 'KLF4', 'TMEM45B', 'UPK1A']",3,10,0.3,9.67354702949524,3.224515676498413,3,cluster_20,gpt-5.2,img_and_text,run_5
+Eccrine sweat gland/myoepithelial-like basal cell,[],"['SMTN', 'ACTA2', 'MYH11', 'TAGLN', 'PLN', 'RGS4', 'KCNJ12', 'ABCC9', 'PRDM6', 'PDE3A']",0,10,0.0,,,4,cluster_20,gpt-5.2,img_and_text,run_5
+"Epithelial progenitor / transit-amplifying keratinocyte (basal-like, proliferative)","['GRHL2', 'EHF']","['TPPP3', 'PTK6', 'ERBB2', 'CLDN7', 'HES1', 'TGFA', 'EREG', 'RNF43']",2,10,0.2,4.6460230350494385,0.9292046070098877,5,cluster_20,gpt-5.2,img_and_text,run_5

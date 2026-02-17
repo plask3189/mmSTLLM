@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Monocyte-derived macrophage (FCGR2A+ CD14+ phagocyte),"['FCGR1A', 'CSF1R', 'C5AR1']","['FCGR2A', 'CD14', 'CD68', 'CYBB', 'CTSC', 'LIPA', 'GRN']",3,10,0.3,27.361629486083984,27.361629486083984,1,cluster_4,gpt-5.2,text_only,run_6
+M2-like tissue macrophage (MRC1/STAB1/CD163 program),"['STAB1', 'CD163', 'MERTK', 'CCL18', 'VSIG4', 'FOLR2', 'HMOX1', 'NRROS']","['MRC1', 'TGFB1']",8,10,0.8,23.529292941093445,11.764646470546722,2,cluster_4,gpt-5.2,text_only,run_6
+Inflammatory monocyte (FCN1/CCR2/IL1B module),"['FCN1', 'CCR2', 'IL1B', 'TLR4', 'TLR2', 'TLR8', 'AQP9', 'PLA2G7', 'FPR1']",['SLC11A1'],9,10,0.9,16.059193982018364,5.353064660672788,3,cluster_4,gpt-5.2,text_only,run_6
+Conventional dendritic cell (CD1C+ antigen-presenting DC),"['CIITA', 'CD83', 'CD80', 'CLEC10A', 'ICOSLG']","['CD1C', 'CD1E', 'FCER1A', 'CCR7', 'LAMP3']",5,10,0.5,13.969361782073975,3.4923404455184937,4,cluster_4,gpt-5.2,text_only,run_6
+Plasmacytoid dendritic cell (TLR7/9-like interferon-sensing DC program),['TLR7'],"['IRF7', 'IFIT1', 'IFIT2', 'OAS1', 'RSAD2', 'DDX58', 'IFIH1', 'CGAS', 'SPIB']",1,10,0.1,20.449939727783203,4.089987945556641,5,cluster_4,gpt-5.2,text_only,run_6

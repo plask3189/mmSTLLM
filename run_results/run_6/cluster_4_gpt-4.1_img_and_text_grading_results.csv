@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage,"['CD163', 'CSF1R', 'SIGLEC1', 'VSIG4', 'CLEC4D', 'MERTK', 'MARCO', 'PPARG', 'NR1H3', 'FOLR2']",[],10,10,1.0,23.72581090927124,23.72581090927124,1,cluster_4,gpt-4.1,img_and_text,run_6
+Monocyte-derived Dendritic Cell,"['TREM2', 'TLR4', 'CD86']","['CD1E', 'CD1C', 'REL', 'BATF3', 'FCER1A', 'CLEC9A', 'CCR7']",3,10,0.3,23.804569880167644,11.902284940083822,2,cluster_4,gpt-4.1,img_and_text,run_6
+Classical Monocyte,"['FCN1', 'CCR2', 'CD33', 'NCF2', 'LY96', 'CLEC12A', 'LILRB4', 'MMP9', 'CD300E']",['SELL'],9,10,0.9,14.529881927702162,4.84329397590072,3,cluster_4,gpt-4.1,img_and_text,run_6
+Inflammatory Neutrophil,"['FCGR3B', 'FPR1', 'OLR1', 'C5AR1', 'TLR2']","['S100A9', 'S100A8', 'CXCR1', 'MMP12', 'CD177']",5,10,0.5,23.42946434020996,5.85736608505249,4,cluster_4,gpt-4.1,img_and_text,run_6
+Tissue-Resident Histiocyte,"['CD84', 'LILRB1', 'CCL18', 'CD300A', 'ITGAM', 'CD93', 'STAB1', 'ITGB2']","['CD68', 'RNASEL']",8,10,0.8,26.657397985458374,5.331479597091675,5,cluster_4,gpt-4.1,img_and_text,run_6

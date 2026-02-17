@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Monocyte/Macrophage,['FUT4'],"['FCGR2A', 'CYBB', 'CD14', 'MRC1', 'GRN', 'CTSC', 'LIPA', 'ITGB2', 'CD68']",1,10,0.1,3.405022144317627,3.405022144317627,1,cluster_4,gpt-4.1,text_only,run_3
+Tissue-Resident Dendritic Cell (Immature/Monocyte-derived),"['CD33', 'FCGR1A', 'MARCO', 'CLEC7A', 'FOLR2', 'CD163', 'LILRB2', 'SIGLEC1', 'PLAU', 'SLAMF8']",[],10,10,1.0,23.973177194595337,11.986588597297668,2,cluster_4,gpt-4.1,text_only,run_3
+M2-polarized (anti-inflammatory) Macrophage,"['CD209', 'STAB1', 'VSIG4', 'CD163', 'CD302', 'FOLR2']","['MRC2', 'C1QTNF1', 'LILRA2', 'GPNMB']",6,10,0.6,31.27861515680949,10.42620505226983,3,cluster_4,gpt-4.1,text_only,run_3
+Inflammatory (M1-like) Macrophage,"['NCF2', 'HCK', 'CSF1R', 'FCGR1A', 'TLR2', 'ITGAX', 'CD86', 'IL1B', 'C5AR1']",['INPP5D'],9,10,0.9,23.597138828701443,5.899284707175361,4,cluster_4,gpt-4.1,text_only,run_3
+Classical Monocyte,"['CCR2', 'CSF3R', 'FCN1', 'CD93', 'ALOX5']","['SELL', 'S100A8', 'LYZ', 'CXCR1', 'CXCR2']",5,10,0.5,12.78947958946228,2.557895917892456,5,cluster_4,gpt-4.1,text_only,run_3

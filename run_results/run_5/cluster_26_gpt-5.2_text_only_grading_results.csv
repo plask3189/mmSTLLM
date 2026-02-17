@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Suprabasal/interfollicular keratinocyte (differentiating epidermal keratinocyte),[],"['LAD1', 'DSG1', 'DMKN', 'ANXA8', 'TGM1', 'CDSN', 'KPRP', 'SERPINB7', 'A2ML1', 'IL36G']",0,10,0.0,,,1,cluster_26,gpt-5.2,text_only,run_5
+Basal keratinocyte / epidermal progenitor (basement-membrane attached),"['EGFR', 'DDR1', 'CLDN1']","['COL17A1', 'ITGA6', 'ITGB4', 'LAMC2', 'LAMA3', 'LAMB3', 'EPCAM']",3,10,0.3,16.33893394470215,8.169466972351074,2,cluster_26,gpt-5.2,text_only,run_5
+Hair follicle outer root sheath keratinocyte (follicular keratinocyte program),"['SOX9', 'FZD6', 'GRHL2', 'TJP2']","['LGR6', 'WNT5A', 'RORB', 'DLL1', 'OCLN', 'NECTIN3']",4,10,0.4,15.498694658279419,5.166231552759807,3,cluster_26,gpt-5.2,text_only,run_5
+Dermal fibroblast / activated matrix-remodeling fibroblast,[],"['FAP', 'THBS1', 'ADAM12', 'MMP11', 'COL10A1', 'COL11A1', 'LOXL2', 'CCN2', 'PDGFRA', 'LRRC15']",0,10,0.0,,,4,cluster_26,gpt-5.2,text_only,run_5
+Perivascular mural cell (pericyte / vascular smooth muscle-like),['SMTN'],"['PDGFRB', 'ABCC9', 'KCNJ12', 'EDNRA', 'APLNR', 'RGS4', 'PLN', 'MYH11', 'PDE3A']",1,10,0.1,12.435766220092773,2.487153244018555,5,cluster_26,gpt-5.2,text_only,run_5

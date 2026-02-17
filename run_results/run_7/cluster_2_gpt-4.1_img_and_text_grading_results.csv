@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,"['SOX10', 'EDNRB']","['DCT', 'MITF', 'LAMC2', 'MC1R', 'SYNGR3', 'ASCL2', 'CBLN1', 'PEG10']",2,10,0.2,45.353281021118164,45.353281021118164,1,cluster_2,gpt-4.1,img_and_text,run_7
+Melanoma cell,"['TSPAN10', 'LURAP1']","['MAGEA3', 'MAGEC1', 'MAGEC2', 'SSX1', 'SSX2', 'CTAG1B', 'PRAME', 'CDCP1']",2,10,0.2,17.994725227355957,8.997362613677979,2,cluster_2,gpt-4.1,img_and_text,run_7
+Melanocyte stem cell,[],"['LIN28B', 'SOX2', 'NEXN', 'CBARP', 'PROM1', 'TCF7', 'INSC', 'CDKN2A', 'CD44', 'WDR72']",0,10,0.0,,,3,cluster_2,gpt-4.1,img_and_text,run_7
+Immature Schwann cell,['NCAM1'],"['MPZ', 'SOX8', 'S100A1', 'ACE', 'NEFH', 'GABRB3', 'NELF', 'EN2', 'BFSP1']",1,10,0.1,7.688529968261719,1.9221324920654297,4,cluster_2,gpt-4.1,img_and_text,run_7
+Pigment-laden macrophage (melanophage),[],"['CD68', 'MERTK', 'MARCO', 'FCGR1A', 'CLEC10A', 'CD163', 'VSIG4', 'TREM2', 'FOLR2', 'CD5L']",0,10,0.0,,,5,cluster_2,gpt-4.1,img_and_text,run_7

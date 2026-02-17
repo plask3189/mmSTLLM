@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Fibroblast,['SULF2'],"['PTGDR', 'RASSF5', 'CD163', 'MAP1A', 'SH2D3C', 'SERPINB9', 'KCNJ2', 'IL2RA', 'CLEC6A']",1,10,0.1,17.898679733276367,17.898679733276367,1,cluster_17,gpt-4o,img_and_text,run_3
+Macrophage,"['ADAMTS4', 'PLA2R1', 'IGF2']","['RIPK3', 'CXCR6', 'TLR2', 'GZMB', 'C5AR1', 'CCR6', 'GZMH']",3,10,0.3,12.043054580688477,6.021527290344238,2,cluster_17,gpt-4o,img_and_text,run_3
+Endothelial Cell,"['JAM3', 'VCAM1', 'CCBE1', 'PTGES']","['FLYWCH1', 'SLFN5', 'EDRF1', 'BTLA', 'CX3CR1', 'RARBG5']",4,10,0.4,15.919066786766052,5.306355595588684,3,cluster_17,gpt-4o,img_and_text,run_3
+Smooth Muscle Cell,"['TMEM200A', 'CXCL2', 'COL10A1']","['IL21R', 'CLEC5A', 'CLEC12A', 'THY1', 'GZMK', 'PEG10', 'LPXN']",3,10,0.3,11.880214214324951,2.970053553581238,4,cluster_17,gpt-4o,img_and_text,run_3
+Fibrocyte,['LGR5'],"['VEGFC', 'TRIM21', 'KCNJ8', 'ZBP1', 'RASSF4', 'GZMH', 'PLA2G7', 'TNFSF8', 'IRF5']",1,10,0.1,16.710302352905273,3.3420604705810546,5,cluster_17,gpt-4o,img_and_text,run_3

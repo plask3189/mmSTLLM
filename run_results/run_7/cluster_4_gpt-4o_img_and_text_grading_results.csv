@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage,"['LILRA5', 'CLEC4M', 'CD163', 'FPR2', 'VSIG4']","['TIGD5', 'APOBEC3G', 'CYP2J2', 'TNF', 'HAVCR1']",5,10,0.5,21.735253858566285,21.735253858566285,1,cluster_4,gpt-4o,img_and_text,run_7
+Monocyte,"['CLEC12A', 'CD33', 'CSF1R', 'TLR4', 'CD86', 'FGR']","['CD1C', 'CYP27B1', 'CCR2', 'DCT']",6,10,0.6,25.809961636861164,12.904980818430582,2,cluster_4,gpt-4o,img_and_text,run_7
+Dendritic Cell,"['CD209', 'HCK', 'ITGAX', 'LY75']","['CD74', 'HLA-DRB1', 'ZAP70', 'CLEC9A', 'CCR7', 'STAT5A']",4,10,0.4,22.24276065826416,7.41425355275472,3,cluster_4,gpt-4o,img_and_text,run_7
+Helper T Cell,[],"['CD4', 'CD3D', 'ICOS', 'CD28', 'CD40LG', 'HLA-DMA', 'TRAF1', 'BATF', 'BCL11B', 'CCR4']",0,10,0.0,,,4,cluster_4,gpt-4o,img_and_text,run_7
+Natural Killer Cell,[],"['NCR1', 'PRF1', 'GZMB', 'KLRD1', 'NCAM1', 'FCGR3A', 'IL2RG', 'IFNG', 'LY6C1', 'MICA']",0,10,0.0,,,5,cluster_4,gpt-4o,img_and_text,run_7

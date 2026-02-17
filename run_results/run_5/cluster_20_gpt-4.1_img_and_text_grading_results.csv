@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Basal keratinocyte,"['GRHL2', 'EGFR', 'LAMB3']","['CLDN1', 'LAMC2', 'FAP', 'CDKN2A', 'JUP', 'DSG2', 'MMP13']",3,10,0.3,13.466034889221191,13.466034889221191,1,cluster_20,gpt-4.1,img_and_text,run_5
+Suprabasal keratinocyte,[],"['KLF4', 'ICAM5', 'TGM2', 'RAR', 'FUT8', 'POU2F3', 'OCLN', 'PKD2', 'CD200', 'SERPINA3']",0,10,0.0,,,2,cluster_20,gpt-4.1,img_and_text,run_5
+Epidermal stem cell,"['FGFR2', 'BNC1']","['LGR5', 'FOXN1', 'TCIM', 'TP73', 'SATB1', 'EPCAM', 'PLAGL1', 'PKD1']",2,10,0.2,14.325357437133789,4.775119145711263,3,cluster_20,gpt-4.1,img_and_text,run_5
+Merkel cell,"['SOX21', 'POU3F1', 'KITLG']","['RORB', 'NTRK1', 'INSM1', 'LMO1', 'UCHL1', 'TRPV4', 'ENPP1']",3,10,0.3,6.662331501642863,1.6655828754107158,4,cluster_20,gpt-4.1,img_and_text,run_5
+Early migrating keratinocyte (wound edge),"['CDCP1', 'SFRP1']","['FN1', 'VCL', 'SNAI1', 'SMAD3', 'WWTR1', 'SPRYD7', 'JAM2', 'TGM3']",2,10,0.2,10.433448791503906,2.086689758300781,5,cluster_20,gpt-4.1,img_and_text,run_5

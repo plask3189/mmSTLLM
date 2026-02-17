@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+CD14+ inflammatory monocyte,"['FCN1', 'CCR2', 'LILRB3', 'CLEC5A', 'FPR1', 'AOAH', 'P2RY6', 'CSF3R']","['S100A8', 'S100A9']",8,10,0.8,14.298118263483047,14.298118263483047,1,cluster_4,gpt-5.2,text_only,run_3
+MRC1+ (CD206+) tissue macrophage / alternatively activated macrophage,"['CD163', 'MERTK', 'FOLR2', 'VSIG4', 'STAB1', 'SIGLEC1', 'COLEC12', 'CPVL', 'IL10RA']",['C1RL'],9,10,0.9,29.98201889461941,14.991009447309706,2,cluster_4,gpt-5.2,text_only,run_3
+Conventional dendritic cell (FCER1A/CD1C-like cDC2),"['CLEC10A', 'CIITA', 'CD80', 'CD86', 'ICOSLG']","['FCER1A', 'CD1C', 'CD1E', 'CCR7', 'LAMP3']",5,10,0.5,16.95489149093628,5.65163049697876,3,cluster_4,gpt-5.2,text_only,run_3
+CX3CR1+ mononuclear phagocyte (patrolling/skin macrophage-like),"['FCGR1A', 'CR1', 'C5AR1', 'PLCG2', 'SYK', 'HCK', 'FGR', 'LILRB2']","['CX3CR1', 'INPP5D']",8,10,0.8,15.64578002691269,3.9114450067281723,4,cluster_4,gpt-5.2,text_only,run_3
+CLEC7A+ inflammatory macrophage / monocyte-derived macrophage,"['CLEC7A', 'TREM2', 'IRF8', 'IL1B', 'NLRP3', 'TLR2', 'TLR4']","['GBP5', 'TNF', 'ABCA7']",7,10,0.7,17.44500388417925,3.48900077683585,5,cluster_4,gpt-5.2,text_only,run_3

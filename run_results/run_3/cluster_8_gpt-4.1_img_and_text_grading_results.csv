@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Myofibroblast,"['FMOD', 'FAP', 'TGFB1I1', 'FBLN2', 'LOXL1', 'COL11A1']","['ACTA2', 'ITGA5', 'PDGFA', 'FN1']",6,10,0.6,26.419886827468872,26.419886827468872,1,cluster_8,gpt-4.1,img_and_text,run_3
+Fibroblast,"['PDGFRA', 'DPT', 'FBLN5', 'LOX', 'CCN2', 'CCN1', 'MFAP5', 'SMOC2', 'RBMS3', 'VCAM1']",[],10,10,1.0,20.393479442596437,10.196739721298218,2,cluster_8,gpt-4.1,img_and_text,run_3
+Perivascular Stromal Cell,"['PDGFRL', 'JAM3', 'FBLN2', 'CD248', 'EDIL3']","['RGS5', 'NG2', 'SMTN', 'ANGPT2', 'LGR5']",5,10,0.5,11.843154239654542,3.9477180798848472,3,cluster_8,gpt-4.1,img_and_text,run_3
+Mesenchymal Progenitor Cell,"['MSC', 'SULF2', 'ALPL']","['CD105', 'LEPR', 'NTN4', 'CD90', 'SERPINH1', 'LBH', 'SMAD7']",3,10,0.3,12.173209349314371,3.043302337328593,4,cluster_8,gpt-4.1,img_and_text,run_3
+Activated Fibroblast (Inflammatory Phenotype),"['IL1R1', 'FAP', 'PLAU', 'MMP11']","['CCL8', 'IL6', 'PTGS2', 'PTX3', 'TNFSF13', 'IL10RA']",4,10,0.4,21.032488107681274,4.206497621536255,5,cluster_8,gpt-4.1,img_and_text,run_3

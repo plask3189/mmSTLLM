@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Dermal Fibroblast,['SMOC2'],"['COL5A1', 'COL5A2', 'AEBP1', 'THBS1', 'CCDC80', 'THY1', 'IL6', 'CTSK', 'COMP']",1,10,0.1,46.456932067871094,46.456932067871094,1,cluster_17,gpt-4.1,text_only,run_3
+Myofibroblast,[],"['POSTN', 'CXCL12', 'CTHRC1', 'FSTL1', 'SERPINH1', 'PDGFRB', 'NOTCH3', 'TFPI', 'MYH9', 'EPAS1']",0,10,0.0,,,2,cluster_17,gpt-4.1,text_only,run_3
+Macrophage/Monocyte,[],"['CD14', 'MRC1', 'GRN', 'CTSC', 'LIPA', 'ITGB2', 'CD68', 'SLCO2B1', 'FCGR2A', 'CYBB']",0,10,0.0,,,3,cluster_17,gpt-4.1,text_only,run_3
+Endothelial Cell,['SERPINA5'],"['COL4A1', 'COL4A2', 'COL18A1', 'PDGFRB', 'NOTCH3', 'SERPINH1', 'TFPI', 'MYH9', 'EPAS1']",1,10,0.1,4.6426825523376465,1.1606706380844116,4,cluster_17,gpt-4.1,text_only,run_3
+T Lymphocyte,[],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'CCND2', 'IKZF1', 'SH2D1A', 'IKZF3']",0,10,0.0,,,5,cluster_17,gpt-4.1,text_only,run_3

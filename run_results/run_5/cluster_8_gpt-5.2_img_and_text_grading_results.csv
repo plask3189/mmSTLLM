@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Perivascular fibroblast / myofibroblast-like stromal cell,"['PDGFD', 'LRRC15', 'FAP', 'CCN2', 'COL10A1', 'LOXL2', 'SFRP4', 'ABI3BP', 'CD248']",['TFPI2'],9,10,0.9,15.337897883521187,15.337897883521187,1,cluster_8,gpt-5.2,img_and_text,run_5
+Pericyte (PDGFRB+ mural cell),['ITGA1'],"['RGS4', 'CSPG4', 'MCAM', 'ABCC9', 'KCNJ12', 'PDE3A', 'RERG', 'CDH13', 'NPR3']",1,10,0.1,2.9169039726257324,1.4584519863128662,2,cluster_8,gpt-5.2,img_and_text,run_5
+Vascular smooth muscle cell (contractile mural cell),[],"['SMTN', 'MYH11', 'ACTA2', 'TAGLN', 'CNN1', 'PLN', 'JPH2', 'KCNMB1', 'EDNRA', 'TPM2']",0,10,0.0,,,3,cluster_8,gpt-5.2,img_and_text,run_5
+Vascular endothelial cell,"['ACVRL1', 'ACKR3', 'PLXDC1', 'EGFL6']","['PROCR', 'EFNB2', 'DLL4', 'EPHB4', 'THBD', 'ADGRL4']",4,10,0.4,7.246910810470581,1.8117277026176453,4,cluster_8,gpt-5.2,img_and_text,run_5
+Dermal papilla / specialized hair follicle fibroblast (mesenchymal niche cell),"['RSPO3', 'FGF7', 'FBLN5', 'ANGPT1', 'GREM1']","['BMP4', 'WNT5A', 'PTHLH', 'LEPR', 'NPNT']",5,10,0.5,6.54952654838562,1.309905309677124,5,cluster_8,gpt-5.2,img_and_text,run_5

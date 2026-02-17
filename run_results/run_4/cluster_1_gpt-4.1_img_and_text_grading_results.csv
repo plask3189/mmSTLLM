@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,"['MITF', 'DCT', 'MC1R', 'SOX10', 'TSPAN10']","['MAGEC1', 'LURAP1', 'LAMC2', 'CLIC3', 'PNPLA1']",5,10,0.5,34.26041946411133,34.26041946411133,1,cluster_1,gpt-4.1,img_and_text,run_4
+Keratinocyte,"['CDH1', 'MC1R', 'GJB1']","['CLDN7', 'MUC1', 'KCNQ1', 'MAP3K14', 'CEACAM1', 'HPSE', 'FBXO33']",3,10,0.3,30.407235463460285,15.203617731730143,2,cluster_1,gpt-4.1,img_and_text,run_4
+Eccrine Sweat Gland Cell,[],"['SLITRK5', 'SLC16A9', 'PROM1', 'ABCC12', 'CYP2D6', 'FGFR4', 'KCNH1', 'ENKUR', 'TGM3', 'SCARB1']",0,10,0.0,,,3,cluster_1,gpt-4.1,img_and_text,run_4
+Naevus (Benign Melanocytic Tumor) Cell,"['MC1R', 'MITF']","['MAGEA1', 'PAX3', 'CD44', 'TPP', 'SOX2', 'ASCL1', 'CDCP1', 'FOLR2']",2,10,0.2,33.608696937561035,8.402174234390259,4,cluster_1,gpt-4.1,img_and_text,run_4
+Merkel Cell,"['SYP', 'GABRA3', 'MAPT']","['KCNQ4', 'SNAP25', 'CBLN1', 'SOX5', 'NEFH', 'CHRM3', 'RSPO3']",3,10,0.3,6.520554304122925,1.304110860824585,5,cluster_1,gpt-4.1,img_and_text,run_4

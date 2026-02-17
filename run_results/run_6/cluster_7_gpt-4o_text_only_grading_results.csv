@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage,[],"['PLIN2', 'FCGR2A', 'CD14', 'MSR1', 'TREM1', 'CCL7', 'ANGPTL4', 'CD163', 'SIGLEC1', 'TLR4']",0,10,0.0,,,1,cluster_7,gpt-4o,text_only,run_6
+Neutrophil,[],"['CTSL', 'CCL7', 'ANGPTL4', 'CXCL10', 'FCGR3A', 'IFIT2', 'MMP9', 'TLR7', 'RSAD2', 'CEBPA']",0,10,0.0,,,2,cluster_7,gpt-4o,text_only,run_6
+Monocyte,[],"['TREM1', 'MSR1', 'CD14', 'CD300C', 'CD180', 'LILRB1', 'ITGAM', 'SIGLEC9', 'CCR1', 'CCR5']",0,10,0.0,,,3,cluster_7,gpt-4o,text_only,run_6
+Dermal dendritic cell,[],"['PLIN2', 'MSR1', 'FCGR2A', 'CLEC4M', 'CD209', 'TLR3', 'SIGLEC7', 'ITGAX', 'FSCN1', 'LILRA1']",0,10,0.0,,,4,cluster_7,gpt-4o,text_only,run_6
+Inflammatory macrophage,[],"['TREM1', 'CCL7', 'ANGPTL4', 'TNF', 'IL1B', 'PTGS1', 'HAMP', 'IL10', 'SOCS1', 'NOS2']",0,10,0.0,,,5,cluster_7,gpt-4o,text_only,run_6

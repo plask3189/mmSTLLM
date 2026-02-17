@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Differentiated suprabasal keratinocyte (late epidermal differentiation / barrier program),['SPINK7'],"['DMKN', 'CDSN', 'KPRP', 'SERPINB7', 'TMEM45A', 'HOPX', 'TGM1', 'A2ML1', 'GJB6']",1,10,0.1,9.013969421386719,9.013969421386719,1,cluster_28,gpt-5.2,text_only,run_5
+Basal keratinocyte (adhesive hemidesmosome-rich basal layer),[],"['COL17A1', 'ITGA6', 'ITGB4', 'TP63', 'LAD1', 'LAMC2', 'LAMB3', 'LAMA3', 'EPCAM', 'DDR1']",0,10,0.0,,,2,cluster_28,gpt-5.2,text_only,run_5
+Dermal perivascular fibroblast / pericyte-like mesenchymal cell,[],"['PDGFRB', 'RGS4', 'ABCC9', 'KCNJ12', 'MCAM', 'RERG', 'CCDC80', 'THBS1', 'ADAM12', 'MRC2']",0,10,0.0,,,3,cluster_28,gpt-5.2,text_only,run_5
+Myofibroblast (activated dermal fibroblast / ECM-remodeling state),[],"['FAP', 'MMP11', 'LOXL2', 'CCN2', 'SERPINE1', 'COL10A1', 'INHBA', 'P4HA3', 'LRRC15', 'TGFB1I1']",0,10,0.0,,,4,cluster_28,gpt-5.2,text_only,run_5
+ARG1-high myeloid cell (anti-inflammatory macrophage-like / granulocytic program),['HCAR2'],"['ARG1', 'IL10', 'CSF1', 'LACC1', 'CTSG', 'CD177', 'CD300E', 'CX3CL1', 'C5']",1,10,0.1,5.144430160522461,1.0288860321044921,5,cluster_28,gpt-5.2,text_only,run_5

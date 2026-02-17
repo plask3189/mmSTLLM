@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+"Activated dermal fibroblast / myofibroblast (ECM-remodeling, POSTN+)","['DPT', 'FMOD', 'LOX']","['POSTN', 'CTHRC1', 'FSTL1', 'COL5A1', 'COL5A2', 'AEBP1', 'THY1']",3,10,0.3,29.866823196411133,29.866823196411133,1,cluster_8,gpt-5.2,text_only,run_3
+Perivascular fibroblast / adventitial stromal cell (CXCL12-high niche cell),"['ACKR3', 'VCAM1', 'RSPO3', 'PDGFRA', 'GREM1']","['CXCL12', 'PI16', 'AOC3', 'ANGPT1', 'ENPEP']",5,10,0.5,14.655516052246094,7.327758026123047,2,cluster_8,gpt-5.2,text_only,run_3
+Dermal pericyte / vascular smooth muscle-like mural cell,['MYLK'],"['PDGFRB', 'RGS5', 'NOTCH3', 'ABCC9', 'KCNJ8', 'SMTN', 'MCAM', 'PROCR', 'EDNRA']",1,10,0.1,11.8570556640625,3.9523518880208335,3,cluster_8,gpt-5.2,text_only,run_3
+Monocyte-derived macrophage (CD14/FCGR/C1Q-lineage inflammatory phagocyte),[],"['CD14', 'FCGR1A', 'FCGR2A', 'CYBB', 'ITGB2', 'CD68', 'CSF1R', 'C3AR1', 'FPR1', 'LIPA']",0,10,0.0,,,4,cluster_8,gpt-5.2,text_only,run_3
+Cytotoxic T / NK-like lymphocyte,[],"['CD3E', 'CD2', 'CD8A', 'PRF1', 'GZMB', 'GZMH', 'KLRD1', 'KLRK1', 'TRAC', 'NCR3']",0,10,0.0,,,5,cluster_8,gpt-5.2,text_only,run_3

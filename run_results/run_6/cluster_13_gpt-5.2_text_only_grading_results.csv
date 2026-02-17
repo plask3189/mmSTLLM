@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Regulatory T cell (FOXP3+ Treg),[],"['FOXP3', 'IL2RA', 'CTLA4', 'TIGIT', 'ICOS', 'CCR4', 'TNFRSF18', 'IKZF2', 'PDCD1', 'IL10']",0,10,0.0,,,1,cluster_13,gpt-5.2,text_only,run_6
+Cytotoxic CD8 T cell (effector/activated),[],"['CD8A', 'CD8B', 'TRAC', 'ZAP70', 'LCK', 'PRF1', 'GZMB', 'GZMH', 'FGFBP2', 'IFNG']",0,10,0.0,,,2,cluster_13,gpt-5.2,text_only,run_6
+Memory/naive T cell (TCF7+ IL7R+),[],"['TCF7', 'IL7', 'CCR7', 'LTA', 'CD247', 'ITK', 'CD28', 'TRAC', 'LTB4R', 'SATB1']",0,10,0.0,,,3,cluster_13,gpt-5.2,text_only,run_6
+B cell (MS4A1+ CD79B+),[],"['MS4A1', 'CD79B', 'CD19', 'CD22', 'BLNK', 'BANK1', 'BTK', 'POU2F2', 'FCRL3', 'FCMR']",0,10,0.0,,,4,cluster_13,gpt-5.2,text_only,run_6
+Plasmablast / plasma cell (TNFRSF17+),[],"['TNFRSF17', 'TNFRSF8', 'CD27', 'TNFSF13B', 'RELB', 'MZB1', 'SDC1', 'JCHAIN', 'DERL3', 'FKBP11']",0,10,0.0,,,5,cluster_13,gpt-5.2,text_only,run_6

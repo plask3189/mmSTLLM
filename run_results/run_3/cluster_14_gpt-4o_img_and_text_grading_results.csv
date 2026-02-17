@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Smooth Muscle Cells,"['SMTN', 'MYLK', 'SYNPO2']","['TAGLN', 'ACTA2', 'MYH11', 'DES', 'CNN1', 'ITGA7', 'ACTG2']",3,10,0.3,11.930334568023682,11.930334568023682,1,cluster_14,gpt-4o,img_and_text,run_3
+Fibroblasts,[],"['VIM', 'THY1', 'S100A4', 'FAP', 'POSTN', 'PDGFRA', 'PDGFRB', 'FN1', 'SPARC', 'MMP2']",0,10,0.0,,,2,cluster_14,gpt-4o,img_and_text,run_3
+Pericytes,"['RGS5', 'ANGPT2', 'S1PR1']","['PDGFRB', 'ACTA2', 'NOTCH3', 'CD146', 'CD13', 'DES', 'NG2']",3,10,0.3,10.43899655342102,3.479665517807007,3,cluster_14,gpt-4o,img_and_text,run_3
+Endothelial Cells,[],"['PECAM1', 'VEGFA', 'CDH5', 'VWF', 'CD34', 'KDR', 'TIE1', 'ESAM', 'TIE2', 'ENG']",0,10,0.0,,,4,cluster_14,gpt-4o,img_and_text,run_3
+Mesenchymal Stem Cells,[],"['CD105', 'NT5E', 'ENG', 'THY1', 'ITGB1', 'ALCAM', 'IL6', 'CD44', 'CXCL12', 'PDGFRB']",0,10,0.0,,,5,cluster_14,gpt-4o,img_and_text,run_3

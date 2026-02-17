@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cycling/mitotic immune cell contaminant (proliferating leukocyte),[],"['MKI67', 'KIF11', 'CKAP2', 'NPAT', 'POLD1', 'POLE', 'MCM9', 'HELLS', 'BRCA2', 'FANCD2']",0,10,0.0,,,1,cluster_5,gpt-5.2,text_only,run_6
+Conventional CD8 T cell (cytotoxic/effector-leaning),[],"['CD3E', 'CD8A', 'CD2', 'LCK', 'TRAC', 'ZAP70', 'GZMA', 'NKG7', 'PRF1', 'TRBC1']",0,10,0.0,,,2,cluster_5,gpt-5.2,text_only,run_6
+Regulatory T cell (Treg),[],"['FOXP3', 'IL2RA', 'CTLA4', 'IKZF2', 'CCR4', 'TNFRSF18', 'TIGIT', 'ICOS', 'IL10', 'RTKN2']",0,10,0.0,,,3,cluster_5,gpt-5.2,text_only,run_6
+B cell (mature/naive-like),[],"['MS4A1', 'CD79B', 'CD19', 'CD22', 'BANK1', 'BLNK', 'POU2F2', 'FCER2', 'FCRL3', 'FCMR']",0,10,0.0,,,4,cluster_5,gpt-5.2,text_only,run_6
+"Monocyte/Macrophage (inflammatory, FCGR/CD14/TREM1 axis)",[],"['CD14', 'FCGR2A', 'TREM1', 'MSR1', 'CYBB', 'CD68', 'CTSL', 'LIPA', 'C5AR1', 'SLC11A1']",0,10,0.0,,,5,cluster_5,gpt-5.2,text_only,run_6

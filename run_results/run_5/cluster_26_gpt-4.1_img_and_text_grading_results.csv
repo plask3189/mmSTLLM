@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Spinous keratinocyte,"['KLF5', 'CLDN1', 'SATB1']","['EPCAM', 'DSG2', 'KRT1', 'FHL2', 'TP63', 'SMAD3', 'TGM3']",3,10,0.3,15.233045736948648,15.233045736948648,1,cluster_26,gpt-4.1,img_and_text,run_5
+Granular keratinocyte,['FOXN1'],"['SRPX2', 'KRT10', 'LIPG', 'ELF3', 'CEACAM1', 'SERPINB2', 'CDKN2A', 'ATF3', 'IL36G']",1,10,0.1,9.681113243103027,4.840556621551514,2,cluster_26,gpt-4.1,img_and_text,run_5
+Suprabasal transitional keratinocyte,"['SOX9', 'WWC1', 'IL22RA1', 'TGFA']","['SMAD7', 'INHBB', 'AXIN2', 'FAP', 'ADAMTS4', 'HSD11B1']",4,10,0.4,11.281486988067627,3.760495662689209,3,cluster_26,gpt-4.1,img_and_text,run_5
+Parakeratotic keratinocyte,"['SERPINB4', 'NDRG2']","['TGM2', 'PI16', 'HES4', 'SFRP4', 'CYP1B1', 'TBX3', 'TCIM', 'RELB']",2,10,0.2,16.92614984512329,4.231537461280823,4,cluster_26,gpt-4.1,img_and_text,run_5
+Wound-activated/Repair keratinocyte,"['EGFR', 'FGFR2']","['MMP13', 'HAS2', 'RUNX2', 'COL4A4', 'CXCL2', 'TIM3', 'ITGA5', 'ANGPTL2']",2,10,0.2,10.871667385101318,2.1743334770202636,5,cluster_26,gpt-4.1,img_and_text,run_5

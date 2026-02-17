@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+CD8+ cytotoxic T cell,[],"['CD8B', 'TRAC', 'LCK', 'ZAP70', 'PRF1', 'GZMB', 'FGFBP2', 'NKG7', 'KLRD1', 'EOMES']",0,10,0.0,,,1,cluster_13,gpt-5.2,img_and_text,run_6
+FOXP3+ regulatory T cell (Treg),[],"['IL2RA', 'CTLA4', 'IKZF2', 'CCR8', 'TIGIT', 'ICOS', 'TNFRSF18', 'RTKN2', 'SATB1', 'CCR4']",0,10,0.0,,,2,cluster_13,gpt-5.2,img_and_text,run_6
+MS4A1+ B cell (mature/naive or memory B cell),[],"['CD19', 'CD22', 'CD72', 'BANK1', 'BLNK', 'POU2F2', 'SPIB', 'FCRL3', 'FCMR', 'BTK']",0,10,0.0,,,3,cluster_13,gpt-5.2,img_and_text,run_6
+Plasma cell / plasmablast,[],"['TNFRSF8', 'TNFSF13B', 'TNFSF13', 'CD40', 'CD27', 'BCL2', 'IRF4', 'XBP1', 'SDC1', 'MZB1']",0,10,0.0,,,4,cluster_13,gpt-5.2,img_and_text,run_6
+Activated/exhausted T cell (PD-1+ / TOX+),[],"['PDCD1', 'LAG3', 'HAVCR2', 'TOX', 'CXCR3', 'IL2RB', 'GZMK', 'TNFRSF9', 'TRAF1', 'BATF']",0,10,0.0,,,5,cluster_13,gpt-5.2,img_and_text,run_6

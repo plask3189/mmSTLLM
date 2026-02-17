@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cytotoxic CD8+ T Cell,['CD3G'],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'CCND2', 'IKZF1', 'SH2D1A']",1,10,0.1,20.60080337524414,20.60080337524414,1,cluster_3,gpt-4.1,text_only,run_3
+Fibroblast,[],"['COL5A2', 'COL5A1', 'COL4A1', 'COL4A2', 'COL18A1', 'CCDC80', 'THBS1', 'COMP', 'POSTN', 'AEBP1']",0,10,0.0,,,2,cluster_3,gpt-4.1,text_only,run_3
+Monocyte-derived Macrophage,[],"['CD14', 'MRC1', 'CD68', 'ITGB2', 'FCGR2A', 'CTSC', 'LIPA', 'GRN', 'SLCO2B1', 'SERPINH1']",0,10,0.0,,,3,cluster_3,gpt-4.1,text_only,run_3
+Vascular Smooth Muscle Cell/Pericyte,[],"['PDGFRB', 'NOTCH3', 'TFPI', 'MYH9', 'EPAS1', 'COL4A3', 'PDGFRL', 'TSC1', 'PDGFRA', 'MYO1F']",0,10,0.0,,,4,cluster_3,gpt-4.1,text_only,run_3
+Mesenchymal Stromal Cell,[],"['THY1', 'IL6', 'FSTL1', 'CTHRC1', 'CXCL12', 'FN1', 'COL23A1', 'LIF', 'LAMB1', 'DCN']",0,10,0.0,,,5,cluster_3,gpt-4.1,text_only,run_3

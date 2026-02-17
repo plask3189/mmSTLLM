@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Dermal Macrophage,"['FCGR1A', 'FGR']","['ITGB2', 'CD14', 'CYBB', 'CTSC', 'MRC1', 'FCGR2A', 'CD68', 'GRN']",2,10,0.2,13.612566947937012,13.612566947937012,1,cluster_4,gpt-4.1,text_only,run_7
+Dermal Monocyte-Derived Dendritic Cell,"['CLEC10A', 'FCER1A', 'CD209', 'CD300A', 'CD33', 'FCAR', 'ITGAX', 'C3AR1', 'SYK']",['CD1C'],9,10,0.9,19.569896274142796,9.784948137071398,2,cluster_4,gpt-4.1,text_only,run_7
+Skin Tissue Monocyte (Classical/Inflammatory),"['FCN1', 'ITGAM', 'CD86', 'C5AR1', 'CCR1', 'CD300E', 'SIGLEC9', 'CD163']","['S100A8', 'SELL']",8,10,0.8,27.26047095656395,9.086823652187983,3,cluster_4,gpt-4.1,text_only,run_7
+Tissue-Resident CD4-positive T Helper Cell,['CD84'],"['CD4', 'ICAM3', 'CD6', 'CD5', 'LAG3', 'CD40LG', 'IL2RB', 'TIGIT', 'CD27']",1,10,0.1,20.86925506591797,5.217313766479492,4,cluster_4,gpt-4.1,text_only,run_7
+Skin Granulocyte/Inflammatory Myeloid Cell,"['NCF4', 'FPR1', 'CEBPA', 'MMP9', 'CCR5']","['MPO', 'CHIT1', 'S100A12', 'GZMB', 'CAMP']",5,10,0.5,17.5178542137146,3.5035708427429197,5,cluster_4,gpt-4.1,text_only,run_7

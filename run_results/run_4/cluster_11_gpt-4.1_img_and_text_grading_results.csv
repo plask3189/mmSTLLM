@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Keratinocyte (Basal/Proliferative),[],"['CDH1', 'LAMC2', 'WNT4', 'CDCP1', 'TPPP', 'SOX2', 'MC1R', 'PROM1', 'TSPAN10', 'CLDN7']",0,10,0.0,,,1,cluster_11,gpt-4.1,img_and_text,run_4
+Melanocyte,[],"['MITF', 'DCT', 'MC1R', 'SOX10', 'PMEL', 'TYR', 'TYRP1', 'CST1', 'SLC45A2', 'ATP6V1H']",0,10,0.0,,,2,cluster_11,gpt-4.1,img_and_text,run_4
+Fibroblast,[],"['COL25A1', 'TGFB1', 'FDFT1', 'MMP12', 'CDH23', 'WNT4', 'DKK3', 'CSPG4', 'HPSE', 'TFPI2']",0,10,0.0,,,3,cluster_11,gpt-4.1,img_and_text,run_4
+Endothelial cell,[],"['ESM1', 'PECAM1', 'VWF', 'FLT3LG', 'VEGFD', 'ADGRE1', 'MC1R', 'ICAM3', 'SLCO2B1', 'KDR']",0,10,0.0,,,4,cluster_11,gpt-4.1,img_and_text,run_4
+Merkel cell,[],"['KCNMA1', 'KCNQ4', 'AQP9', 'UCHL1', 'KCNH1', 'ENKUR', 'ADCY2', 'PCSK9', 'RYR1', 'KCNJ10']",0,10,0.0,,,5,cluster_11,gpt-4.1,img_and_text,run_4

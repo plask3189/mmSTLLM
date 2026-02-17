@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage,"['CD163', 'FUT4', 'SIGLEC1', 'VSIG4', 'MARCO', 'CLEC5A', 'ITGAX', 'CSF1R', 'TLR4']",['MS4A1'],9,10,0.9,30.07626634173923,30.07626634173923,1,cluster_4,gpt-4o,img_and_text,run_3
+Monocyte,"['CCR2', 'CD33', 'ITGAM', 'TLR2', 'FPR1']","['CD14', 'SELL', 'CX3CR1', 'ADGRE1', 'S1PR3']",5,10,0.5,19.066601276397705,9.533300638198853,2,cluster_4,gpt-4o,img_and_text,run_3
+Dendritic Cell,"['CD86', 'CD209', 'CLEC4A', 'TICAM2', 'CD40']","['LAMP3', 'CCR7', 'FCER1A', 'CCR6', 'ITGAE']",5,10,0.5,15.745638275146485,5.248546091715495,3,cluster_4,gpt-4o,img_and_text,run_3
+Mast Cell,"['ACE', 'FES', 'ADGRE2']","['KITLG', 'IL1R1', 'IL18R1', 'IL4R', 'MAOB', 'PTGER2', 'CD200R1']",3,10,0.3,11.506682395935059,2.8766705989837646,4,cluster_4,gpt-4o,img_and_text,run_3
+Fibroblast,['MMP9'],"['PDPN', 'COL4A3', 'VCAM1', 'THBS2', 'SPARC', 'TGFB1', 'FN1', 'POSTN', 'LOXL1']",1,10,0.1,16.614084243774414,3.322816848754883,5,cluster_4,gpt-4o,img_and_text,run_3

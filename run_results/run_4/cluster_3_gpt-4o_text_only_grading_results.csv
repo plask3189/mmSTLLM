@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cytotoxic T cell,['LCK'],"['CD3E', 'CD8A', 'GZMA', 'CD2', 'IL2RG', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",1,10,0.1,23.78786849975586,23.78786849975586,1,cluster_3,gpt-4o,text_only,run_4
+Regulatory T cell,"['LCK', 'CTLA4', 'PDCD1']","['IKZF1', 'CD3E', 'IL2RG', 'CD96', 'CD2', 'GIMAP4', 'ITGAL']",3,10,0.3,14.19282595316569,7.096412976582845,2,cluster_3,gpt-4o,text_only,run_4
+Helper T cell,"['LCK', 'STAT4']","['CD3E', 'IL2RG', 'GZMA', 'CD2', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",2,10,0.2,16.60970973968506,5.536569913228353,3,cluster_3,gpt-4o,text_only,run_4
+Memory T cell,"['LCK', 'CXCR3', 'CXCR6']","['CD3E', 'CD8A', 'GZMA', 'ITGAL', 'IKZF1', 'CD96', 'GIMAP4']",3,10,0.3,14.339218139648438,3.5848045349121094,4,cluster_3,gpt-4o,text_only,run_4
+Natural Killer T cell,"['LCK', 'ZAP70']","['CD3E', 'ITGAL', 'GZMA', 'CD2', 'IL2RG', 'IKZF1', 'CD96', 'GIMAP4']",2,10,0.2,20.01677131652832,4.003354263305664,5,cluster_3,gpt-4o,text_only,run_4

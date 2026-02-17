@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophages,"['MERTK', 'SIGLEC1', 'CD163', 'LILRB1', 'FCGR1A', 'ITGAM', 'CLEC7A', 'C5AR1']","['CD68', 'CD14']",8,10,0.8,34.51577353477478,34.51577353477478,1,cluster_4,gpt-4o,img_and_text,run_4
+Dendritic Cells,"['ITGAX', 'CD80', 'IRF8', 'CSF1R']","['CD1C', 'CD86', 'CCR7', 'FLT3', 'CLEC9A', 'CD11C']",4,10,0.4,24.26067543029785,12.130337715148926,2,cluster_4,gpt-4o,img_and_text,run_4
+Monocytes,"['CD33', 'ITGAX', 'LILRB2', 'CSF1R']","['CCR2', 'CD64', 'CD14', 'SELL', 'LRBA', 'MAPK8IP3']",4,10,0.4,28.26424503326416,9.421415011088053,3,cluster_4,gpt-4o,img_and_text,run_4
+Basophils,['CR1'],"['CCR3', 'IL3RA', 'CD123', 'TLR10', 'PROCR', 'GATA2', 'KIT', 'FCE1A', 'MS4A2']",1,10,0.1,19.348491668701172,4.837122917175293,4,cluster_4,gpt-4o,img_and_text,run_4
+Eosinophils,['CCR5'],"['IL5RA', 'PRG2', 'SIGLEC8', 'CRTH2', 'MBP', 'EPX', 'SPAG6', 'CD49d', 'CCR4']",1,10,0.1,3.8836116790771484,0.7767223358154297,5,cluster_4,gpt-4o,img_and_text,run_4

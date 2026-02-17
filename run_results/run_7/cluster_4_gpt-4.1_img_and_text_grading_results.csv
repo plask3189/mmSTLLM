@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage,"['CD163', 'VSIG4', 'MARCO', 'CLEC4D', 'HAVCR2', 'CD209', 'STAB1', 'LILRB4', 'CD300E', 'SIGLEC1']",[],10,10,1.0,29.75427188873291,29.75427188873291,1,cluster_4,gpt-4.1,img_and_text,run_7
+Monocyte,"['FCN1', 'CCR1', 'LY75', 'CLEC12A', 'SIGLEC7', 'SLAMF8', 'FCGR1A', 'CD300A', 'CD33']",['SELL'],9,10,0.9,17.400998883777195,8.700499441888597,2,cluster_4,gpt-4.1,img_and_text,run_7
+Dendritic Cell,"['ITGAX', 'CD209', 'CD86']","['CLEC9A', 'CD1C', 'LY9', 'CD1E', 'LAMP3', 'FCRL3', 'CCR7']",3,10,0.3,26.90068753560384,8.96689584520128,3,cluster_4,gpt-4.1,img_and_text,run_7
+CD4+ T cell,"['SATB1', 'IL2RA']","['CD40LG', 'CD28', 'TRAF1', 'ICOS', 'TCF7', 'FOXP3', 'CD3G', 'CD5']",2,10,0.2,6.0274012088775635,1.5068503022193909,4,cluster_4,gpt-4.1,img_and_text,run_7
+M2-polarized Macrophage,"['CD163', 'CCL18', 'FOLR2', 'CD209', 'VSIG4', 'CD1D', 'PPARG']","['MRC1', 'CCL22', 'CD101']",7,10,0.7,22.602827412741526,4.520565482548305,5,cluster_4,gpt-4.1,img_and_text,run_7

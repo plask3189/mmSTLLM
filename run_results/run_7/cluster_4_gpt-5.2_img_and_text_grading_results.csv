@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage (CD14+ monocyte-derived),"['CSF1R', 'FCGR1A', 'SIGLEC1', 'C5AR1', 'CCR1', 'AQP9', 'PLA2G7', 'CPVL']","['SLC11A1', 'MSR1']",8,10,0.8,34.123229682445526,34.123229682445526,1,cluster_4,gpt-5.2,img_and_text,run_7
+M2-like / tissue-resident macrophage (MRC1+),"['MERTK', 'FOLR2', 'VSIG4', 'STAB1', 'PPARG', 'LILRB4', 'TGFB1', 'PLTP']","['CD5L', 'HSD11B1']",8,10,0.8,19.73028838634491,9.865144193172455,2,cluster_4,gpt-5.2,img_and_text,run_7
+"Monocyte (classical, FCN1+)","['FCN1', 'CLEC12A', 'CSF3R', 'PTAFR', 'TLR2', 'TLR4', 'P2RY13']","['S100A8', 'S100A9', 'IL1RAP']",7,10,0.7,23.406385796410696,7.802128598803566,3,cluster_4,gpt-5.2,img_and_text,run_7
+Conventional dendritic cell (CD1C+ cDC2 / dermal DC),"['FCER1A', 'CLEC10A', 'CIITA', 'CD86']","['CD1C', 'CD1E', 'CD1B', 'FLT3', 'CCR7', 'LAMP3']",4,10,0.4,23.08445781469345,5.771114453673363,4,cluster_4,gpt-5.2,img_and_text,run_7
+CD4+ T cell,[],"['CD3G', 'LCK', 'TRAF3IP3', 'IL7R', 'LEF1', 'TCF7', 'ICOS', 'CTLA4', 'PDCD1', 'FOXP3']",0,10,0.0,,,5,cluster_4,gpt-5.2,img_and_text,run_7

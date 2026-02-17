@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanoma cell (pigmented tumor cell / malignant melanocyte),"['MITF', 'DCT', 'SOX10', 'MC1R', 'EDNRB', 'CSPG4']","['MAGEA1', 'MAGEC1', 'MAGEC2', 'GAGE1']",6,10,0.6,37.86210918426514,37.86210918426514,1,cluster_2,gpt-5.2,img_and_text,run_4
+Keratinocyte (basal/squamous epithelial cell; tumor-like epithelial program possible),"['CDH1', 'RIPK4', 'CARD14', 'TFAP2A']","['CLDN7', 'ITGA3', 'LAMC2', 'TMPRSS13', 'TGM3', 'CDCP1']",4,10,0.4,29.021280527114868,14.510640263557434,2,cluster_2,gpt-5.2,img_and_text,run_4
+Dermal fibroblast / myofibroblast (cancer-associated stroma),"['CCN3', 'FMN1', 'SYNM']","['BMPER', 'TFPI2', 'NR3C2', 'IGF1', 'PPARG', 'NEXN', 'LRRC3']",3,10,0.3,37.781773249308266,12.593924416436089,3,cluster_2,gpt-5.2,img_and_text,run_4
+Endothelial cell (microvascular),"['PLAT', 'SCARB1']","['CLEC4M', 'ESM1', 'VEGFD', 'ABCB1', 'FLT3LG', 'ADTRP', 'EPHA1', 'C5']",2,10,0.2,24.37511444091797,6.093778610229492,4,cluster_2,gpt-5.2,img_and_text,run_4
+Mononuclear phagocyte (macrophage / dendritic-like antigen-presenting cell),[],"['CSF1R', 'FCGR1A', 'C5AR1', 'MARCO', 'TREM2', 'VSIG4', 'SIGLEC1', 'FOLR2', 'ITGAX', 'CLEC7A']",0,10,0.0,,,5,cluster_2,gpt-5.2,img_and_text,run_4

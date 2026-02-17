@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Keratinocytes,[],"['DSG1', 'DSG3', 'JUP', 'CDH3', 'NECTIN1', 'DMKN', 'ANXA8', 'LAD1', 'ARG1', 'SPON2']",0,10,0.0,,,1,cluster_26,gpt-4o,text_only,run_5
+Melanocytes,"['EGFR', 'SPRYD7', 'P2RY2', 'KCNJ15']","['NECTIN1', 'NDRG1', 'HSPB8', 'SERPINF2', 'RECK', 'DAO']",4,10,0.4,11.828150153160095,5.914075076580048,2,cluster_26,gpt-4o,text_only,run_5
+Fibroblasts,['ANXA3'],"['JUP', 'DKK1', 'COL4A4', 'CTGF', 'THBS1', 'COL7A1', 'COL17A1', 'SPON1', 'FN1']",1,10,0.1,3.459294557571411,1.153098185857137,3,cluster_26,gpt-4o,text_only,run_5
+Endothelial cells,['EFNB2'],"['CDH3', 'LAMA3', 'PDGFRA', 'EPCAM', 'ANXA8', 'VWF', 'FLT1', 'TEK', 'KDR']",1,10,0.1,6.546499729156494,1.6366249322891235,4,cluster_26,gpt-4o,text_only,run_5
+Schwann cells,[],"['NECTIN1', 'CDH3', 'MPZ', 'PLP1', 'MBP', 'GAP43', 'EGR2', 'CD9', 'S100B', 'NDRG1']",0,10,0.0,,,5,cluster_26,gpt-4o,text_only,run_5

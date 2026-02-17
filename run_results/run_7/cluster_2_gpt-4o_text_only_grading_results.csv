@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte-like cells,['TSPAN10'],"['MELTF', 'MLPH', 'PRAME', 'TRPM1', 'BIRC7', 'NOTCH2NLA', 'AKT2', 'PABPC1L', 'CDK2']",1,10,0.1,8.48008918762207,8.48008918762207,1,cluster_2,gpt-4o,text_only,run_7
+Basal keratinocyte-like cells,['TSPAN10'],"['AKT2', 'CDK2', 'PABPC1L', 'BIRC7', 'TRPM1', 'NOTCH2NLA', 'PRAME', 'MELTF', 'MLPH']",1,10,0.1,8.48008918762207,4.240044593811035,2,cluster_2,gpt-4o,text_only,run_7
+Langerhans cell-like,['TSPAN10'],"['TRPM1', 'BIRC7', 'NOTCH2NLA', 'CDK2', 'MLPH', 'PRAME', 'AKT2', 'PABPC1L', 'MELTF']",1,10,0.1,8.48008918762207,2.8266963958740234,3,cluster_2,gpt-4o,text_only,run_7
+Merkel cell-like,['TSPAN10'],"['BIRC7', 'TRPM1', 'NOTCH2NLA', 'MLPH', 'AKT2', 'PABPC1L', 'PRAME', 'CDK2', 'MELTF']",1,10,0.1,8.48008918762207,2.1200222969055176,4,cluster_2,gpt-4o,text_only,run_7
+Dermal fibroblast-like cells,['TSPAN10'],"['PRAME', 'BIRC7', 'AKT2', 'PABPC1L', 'MLPH', 'TRPM1', 'NOTCH2NLA', 'CDK2', 'MELTF']",1,10,0.1,8.48008918762207,1.6960178375244142,5,cluster_2,gpt-4o,text_only,run_7

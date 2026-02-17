@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Differentiated Suprabasal Keratinocyte,"['KLF4', 'SERPINB5', 'CLDN1', 'TGFA']","['LAMB3', 'FST', 'DSG2', 'SLC1A3', 'GNRH1', 'GJA1']",4,10,0.4,13.450153827667236,13.450153827667236,1,cluster_28,gpt-4.1,img_and_text,run_5
+Granular Layer Keratinocyte,"['SERPINB4', 'TGM3', 'CD55', 'TJP2']","['GRHL2', 'CDCP1', 'SCN4B', 'RARRES1', 'MUC1', 'KRT6A']",4,10,0.4,11.167303562164307,5.583651781082153,2,cluster_28,gpt-4.1,img_and_text,run_5
+Stratum Corneum (Anucleate Cornified Cell),"['SERPINB2', 'ALOX12', 'WWC1']","['FILIP1L', 'KRT14', 'BNC1', 'HAS2', 'ENV', 'TGM2', 'PLD1']",3,10,0.3,10.177368005116781,3.3924560017055936,3,cluster_28,gpt-4.1,img_and_text,run_5
+Transition Zone Keratinocyte,"['EHF', 'HPGD']","['RNF43', 'DKK3', 'KCNK2', 'AR', 'GPR137', 'IGFBP2', 'NEK8', 'NOTCH2']",2,10,0.2,19.620123863220215,4.905030965805054,4,cluster_28,gpt-4.1,img_and_text,run_5
+Outer Root Sheath-Like Epithelial Cell,['NDRG4'],"['FAP', 'FOXN1', 'LPAR1', 'RUNX2', 'FGF7', 'PDGFRL', 'SFRP4', 'CBLB', 'FOXC1']",1,10,0.1,3.647020101547241,0.7294040203094483,5,cluster_28,gpt-4.1,img_and_text,run_5

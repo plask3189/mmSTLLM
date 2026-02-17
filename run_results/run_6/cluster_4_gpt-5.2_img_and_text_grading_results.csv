@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Dermal macrophage (CD163+ MRC1+ tissue-resident macrophage),"['CD163', 'MERTK', 'CSF1R', 'FOLR2', 'STAB1', 'VSIG4', 'SIGLEC1', 'MAFB', 'LILRB1']",['ABCA7'],9,10,0.9,34.13345771365695,34.13345771365695,1,cluster_4,gpt-5.2,img_and_text,run_6
+Monocyte / inflammatory macrophage (FCGR2A+ CD14+ TLR4+),"['FCN1', 'CCR2', 'TLR4', 'IL1B', 'AQP9', 'CLEC5A', 'C5AR1', 'FPR1']","['S100A8', 'S100A9']",8,10,0.8,13.372937500476837,6.686468750238419,2,cluster_4,gpt-5.2,img_and_text,run_6
+Conventional dendritic cell 2 (CD1C+ FCER1A+),"['CLEC10A', 'CIITA', 'CD83', 'CD40']","['CD1C', 'FCER1A', 'CD1E', 'CCR7', 'LAMP3', 'IRF4']",4,10,0.4,18.175315856933594,6.058438618977864,3,cluster_4,gpt-5.2,img_and_text,run_6
+Plasmacytoid dendritic cell (pDC),['TLR7'],"['FLT3', 'GPR183', 'IL3RA', 'IRF7', 'TLR9', 'GZMB', 'SPIB', 'PTCRA', 'SERPINF1']",1,10,0.1,20.449939727783203,5.112484931945801,4,cluster_4,gpt-5.2,img_and_text,run_6
+Neutrophil / granulocyte,"['CSF3R', 'FCGR3B', 'FPR2', 'NCF2', 'NCF4', 'ALOX5', 'MMP9', 'LILRB3', 'SIRPB1']",['SLC11A1'],9,10,0.9,17.558569378323025,3.511713875664605,5,cluster_4,gpt-5.2,img_and_text,run_6

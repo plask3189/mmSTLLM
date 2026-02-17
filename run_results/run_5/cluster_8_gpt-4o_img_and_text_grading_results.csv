@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Fibroblast,"['SPON1', 'FAP', 'PDGFRA', 'FST', 'CPXM2']","['COL7A1', 'FN1', 'THBS1', 'ENPEP', 'ACTA2']",5,10,0.5,13.945245027542114,13.945245027542114,1,cluster_8,gpt-4o,img_and_text,run_5
+Macrophage,"['FBLN5', 'MMP13', 'SPHK1']","['CD300E', 'TNFSF14', 'MRC1', 'HLA-DRA', 'CD68', 'CX3CL1', 'APOE']",3,10,0.3,9.563610235850016,4.781805117925008,2,cluster_8,gpt-4o,img_and_text,run_5
+Myofibroblast,[],"['ACTA2', 'MYH11', 'PDGFRB', 'CALD1', 'CNN1', 'TAGLN', 'MMP9', 'FBN1', 'POSTN', 'VCAN']",0,10,0.0,,,3,cluster_8,gpt-4o,img_and_text,run_5
+Endothelial Cell,[],"['PECAM1', 'CDH5', 'FLT1', 'NOS3', 'CLDN5', 'SOX17', 'ESAM', 'VWF', 'KDR', 'ENG']",0,10,0.0,,,4,cluster_8,gpt-4o,img_and_text,run_5
+Mesenchymal Stem Cell,['PDGFRA'],"['CD73', 'CD90', 'CD105', 'ENG', 'ALCAM', 'NANOG', 'SOX2', 'OCT4', 'ITGAV']",1,10,0.1,23.903871536254883,4.780774307250977,5,cluster_8,gpt-4o,img_and_text,run_5

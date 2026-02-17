@@ -1,0 +1,735 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Suprabasal differentiating keratinocytes (spinous/granular layer; barrier program),"['KLF4', 'TGM3', 'CRNN', 'IL36G', 'CARD14', 'SPINK7', 'SERPINB4', 'GSDMC', 'CLDN1']",['FGFR3'],9,10,0.9,11.9869176,11.9869176,1,cluster_28,gpt-5.2,img_and_text,run_5
+Outer root sheath / hair-follicle keratinocytes (isthmus/infundibulum-like),[],"['LGR6', 'LGR5', 'DLL1', 'SOX9', 'TPPP3', 'ITGB6', 'EGFR', 'LAMC2', 'LAMA3', 'LAMB3']",0,10,0,,,2,cluster_28,gpt-5.2,img_and_text,run_5
+Epidermal Langerhans cells (intraepidermal dendritic immune cells),['IL34'],"['IDO1', 'TLR3', 'TNFRSF8', 'TRAF3IP2', 'ZC3H12A', 'RELB', 'BATF3', 'IL15RA', 'S1PR5']",1,10,0.1,4.656407356,1.552135785,3,cluster_28,gpt-5.2,img_and_text,run_5
+Dermal macrophages / phagocytes near the epidermal interface,"['CDA', 'HMOX1']","['CSF1', 'CX3CL1', 'LACC1', 'CD300E', 'CTSG', 'PLA2G5', 'IL10', 'CH25H']",2,10,0.2,9.317298651,2.329324663,4,cluster_28,gpt-5.2,img_and_text,run_5
+Perivascular/periadnexal fibroblasts (dermal stromal cells adjacent to epidermis),[],"['PDGFRA', 'DPP4', 'SFRP1', 'SFRP4', 'FAP', 'PI16', 'COL7A1', 'WNT5A', 'CCN2', 'LOX']",0,10,0,,,5,cluster_28,gpt-5.2,img_and_text,run_5
+Basal keratinocyte,"['GRHL2', 'EGFR', 'LAMB3']","['CLDN1', 'LAMC2', 'FAP', 'CDKN2A', 'JUP', 'DSG2', 'MMP13']",3,10,0.3,13.46603489,13.46603489,1,cluster_20,gpt-4.1,img_and_text,run_5
+Suprabasal keratinocyte,[],"['KLF4', 'ICAM5', 'TGM2', 'RAR', 'FUT8', 'POU2F3', 'OCLN', 'PKD2', 'CD200', 'SERPINA3']",0,10,0,,,2,cluster_20,gpt-4.1,img_and_text,run_5
+Epidermal stem cell,"['FGFR2', 'BNC1']","['LGR5', 'FOXN1', 'TCIM', 'TP73', 'SATB1', 'EPCAM', 'PLAGL1', 'PKD1']",2,10,0.2,14.32535744,4.775119146,3,cluster_20,gpt-4.1,img_and_text,run_5
+Merkel cell,"['SOX21', 'POU3F1', 'KITLG']","['RORB', 'NTRK1', 'INSM1', 'LMO1', 'UCHL1', 'TRPV4', 'ENPP1']",3,10,0.3,6.662331502,1.665582875,4,cluster_20,gpt-4.1,img_and_text,run_5
+Early migrating keratinocyte (wound edge),"['CDCP1', 'SFRP1']","['FN1', 'VCL', 'SNAI1', 'SMAD3', 'WWTR1', 'SPRYD7', 'JAM2', 'TGM3']",2,10,0.2,10.43344879,2.086689758,5,cluster_20,gpt-4.1,img_and_text,run_5
+Granular/Spinous Layer Keratinocyte,[],"['DMKN', 'CDSN', 'KPRP', 'SERPINB7', 'HOPX', 'TMEM45A', 'IDE', 'CSNK2A2', 'ARG1', 'A2ML1']",0,10,0,,,1,cluster_28,gpt-4.1,text_only,run_5
+Basal Layer Keratinocyte,[],"['ITGB4', 'ITGA6', 'CXADR', 'TP63', 'JUP', 'NECTIN1', 'PRXL2A', 'ST14', 'CDH3', 'LAD1']",0,10,0,,,2,cluster_28,gpt-4.1,text_only,run_5
+Dermal Fibroblast,[],"['PRRX1', 'MRC2', 'ADAM12', 'CCDC80', 'THBS1', 'OLFML3', 'PDGFRB', 'SULF1', 'COL11A1', 'TUBB2A']",0,10,0,,,3,cluster_28,gpt-4.1,text_only,run_5
+Stratum Corneum (Cornified) Keratinocyte,[],"['TGM1', 'DSG1', 'DSG3', 'TMEM45A', 'COL17A1', 'ANXA8', 'CDKN2B', 'DSG1', 'TUBB2A', 'LAD1']",0,10,0,,,4,cluster_28,gpt-4.1,text_only,run_5
+Eccrine Sweat Gland Cell,[],"['ARG1', 'SERPINB7', 'TMEM45A', 'KPRP', 'IDE', 'CSNK2A2', 'HOPX', 'A2ML1', 'PRXL2A', 'ST14']",0,10,0,,,5,cluster_28,gpt-4.1,text_only,run_5
+Differentiated suprabasal keratinocyte (late epidermal differentiation / barrier program),['SPINK7'],"['DMKN', 'CDSN', 'KPRP', 'SERPINB7', 'TMEM45A', 'HOPX', 'TGM1', 'A2ML1', 'GJB6']",1,10,0.1,9.013969421,9.013969421,1,cluster_28,gpt-5.2,text_only,run_5
+Basal keratinocyte (adhesive hemidesmosome-rich basal layer),[],"['COL17A1', 'ITGA6', 'ITGB4', 'TP63', 'LAD1', 'LAMC2', 'LAMB3', 'LAMA3', 'EPCAM', 'DDR1']",0,10,0,,,2,cluster_28,gpt-5.2,text_only,run_5
+Dermal perivascular fibroblast / pericyte-like mesenchymal cell,[],"['PDGFRB', 'RGS4', 'ABCC9', 'KCNJ12', 'MCAM', 'RERG', 'CCDC80', 'THBS1', 'ADAM12', 'MRC2']",0,10,0,,,3,cluster_28,gpt-5.2,text_only,run_5
+Myofibroblast (activated dermal fibroblast / ECM-remodeling state),[],"['FAP', 'MMP11', 'LOXL2', 'CCN2', 'SERPINE1', 'COL10A1', 'INHBA', 'P4HA3', 'LRRC15', 'TGFB1I1']",0,10,0,,,4,cluster_28,gpt-5.2,text_only,run_5
+ARG1-high myeloid cell (anti-inflammatory macrophage-like / granulocytic program),['HCAR2'],"['ARG1', 'IL10', 'CSF1', 'LACC1', 'CTSG', 'CD177', 'CD300E', 'CX3CL1', 'C5']",1,10,0.1,5.144430161,1.028886032,5,cluster_28,gpt-5.2,text_only,run_5
+fibroblast,['FAP'],"['ADAM12', 'PDGFRB', 'MRC2', 'THBS1', 'OLFML3', 'CCDC80', 'CDH11', 'PRRX1', 'SULF1']",1,10,0.1,22.64146614,22.64146614,1,cluster_8,gpt-4o,text_only,run_5
+myofibroblast,"['PDGFRA', 'FBLN2', 'LOX', 'MMP11', 'PTGFR', 'ANGPTL2']","['ACTA2', 'COL4A3', 'ANXA3', 'VCAM1']",6,10,0.6,15.95303241,7.976516207,2,cluster_8,gpt-4o,text_only,run_5
+pericyte,"['ANGPT1', 'VEGFC', 'PDGFC', 'S1PR3', 'ITGA1', 'NR4A1']","['LAMA3', 'TGFBR2', 'CXCL12', 'HDAC9']",6,10,0.6,4.388051112,1.462683704,3,cluster_8,gpt-4o,text_only,run_5
+dermal papilla cell,"['PDGFRA', 'FGF7', 'INHBA']","['VEGFA', 'WNT5A', 'SOX2', 'KRT17', 'FRZB', 'LEF1', 'TGFA']",3,10,0.3,16.27665424,4.069163561,4,cluster_8,gpt-4o,text_only,run_5
+adipocyte,[],"['FABP4', 'PLIN1', 'LEP', 'ADIPOQ', 'CIDEA', 'PCK1', 'LPL', 'CPT1A', 'LIPE', 'PNPLA2']",0,10,0,,,5,cluster_8,gpt-4o,text_only,run_5
+Differentiated Suprabasal Keratinocyte,"['KLF4', 'SERPINB5', 'CLDN1', 'TGFA']","['LAMB3', 'FST', 'DSG2', 'SLC1A3', 'GNRH1', 'GJA1']",4,10,0.4,13.45015383,13.45015383,1,cluster_28,gpt-4.1,img_and_text,run_5
+Granular Layer Keratinocyte,"['SERPINB4', 'TGM3', 'CD55', 'TJP2']","['GRHL2', 'CDCP1', 'SCN4B', 'RARRES1', 'MUC1', 'KRT6A']",4,10,0.4,11.16730356,5.583651781,2,cluster_28,gpt-4.1,img_and_text,run_5
+Stratum Corneum (Anucleate Cornified Cell),"['SERPINB2', 'ALOX12', 'WWC1']","['FILIP1L', 'KRT14', 'BNC1', 'HAS2', 'ENV', 'TGM2', 'PLD1']",3,10,0.3,10.17736801,3.392456002,3,cluster_28,gpt-4.1,img_and_text,run_5
+Transition Zone Keratinocyte,"['EHF', 'HPGD']","['RNF43', 'DKK3', 'KCNK2', 'AR', 'GPR137', 'IGFBP2', 'NEK8', 'NOTCH2']",2,10,0.2,19.62012386,4.905030966,4,cluster_28,gpt-4.1,img_and_text,run_5
+Outer Root Sheath-Like Epithelial Cell,['NDRG4'],"['FAP', 'FOXN1', 'LPAR1', 'RUNX2', 'FGF7', 'PDGFRL', 'SFRP4', 'CBLB', 'FOXC1']",1,10,0.1,3.647020102,0.72940402,5,cluster_28,gpt-4.1,img_and_text,run_5
+Basal keratinocyte (interfollicular epidermis basal layer),"['COL7A1', 'LAMB3', 'LAMA3', 'DDR1', 'KLF5', 'ITGB6', 'CDCP1']","['LAMC2', 'CLDN1', 'EPCAM']",7,10,0.7,13.67352186,13.67352186,1,cluster_20,gpt-5.2,img_and_text,run_5
+Hair follicle bulge stem cell (basal epithelial stem/progenitor),"['WNT3A', 'SOX9', 'DLL1']","['LGR5', 'LGR6', 'WNT5A', 'FZD6', 'TCF7L2', 'AXIN2', 'SATB1']",3,10,0.3,7.032728831,3.516364415,2,cluster_20,gpt-5.2,img_and_text,run_5
+Sebaceous gland basal progenitor (sebaceous duct/gland basal epithelium),"['FGFR2', 'EGFR', 'GPRC5C']","['AR', 'RORB', 'SCD5A1', 'MUC1', 'KLF4', 'TMEM45B', 'UPK1A']",3,10,0.3,9.673547029,3.224515676,3,cluster_20,gpt-5.2,img_and_text,run_5
+Eccrine sweat gland/myoepithelial-like basal cell,[],"['SMTN', 'ACTA2', 'MYH11', 'TAGLN', 'PLN', 'RGS4', 'KCNJ12', 'ABCC9', 'PRDM6', 'PDE3A']",0,10,0,,,4,cluster_20,gpt-5.2,img_and_text,run_5
+"Epithelial progenitor / transit-amplifying keratinocyte (basal-like, proliferative)","['GRHL2', 'EHF']","['TPPP3', 'PTK6', 'ERBB2', 'CLDN7', 'HES1', 'TGFA', 'EREG', 'RNF43']",2,10,0.2,4.646023035,0.929204607,5,cluster_20,gpt-5.2,img_and_text,run_5
+Skin Keratinocyte,[],"['DMKN', 'CDSN', 'TMEM45A', 'SERPINB7', 'KPRP', 'IDE', 'HOPX', 'ARG1', 'CSNK2A2', 'COL17A1']",0,10,0,,,1,cluster_28,gpt-4o,text_only,run_5
+Fibroblast,[],"['COL11A1', 'PDGFRB', 'THBS1', 'MRC2', 'ADAM12', 'OLFML3', 'NDRG1', 'ANXA8', 'JUP', 'CCDC80']",0,10,0,,,2,cluster_28,gpt-4o,text_only,run_5
+Melanocyte,[],"['ANXA8', 'SLC2A1', 'TP63', 'CXADR', 'ITGA6', 'PRXL2A', 'COL17A1', 'DSG3', 'CDH3', 'NECTIN1']",0,10,0,,,3,cluster_28,gpt-4o,text_only,run_5
+Endothelial Cell,[],"['VEGFA', 'ANGPT1', 'PDGFRA', 'CD36', 'FBLN2', 'ESR1', 'KITLG', 'ANGPTL4', 'FGF2', 'LEPR']",0,10,0,,,4,cluster_28,gpt-4o,text_only,run_5
+Myofibroblast,[],"['TGM2', 'ACTA2', 'FAP', 'CCN2', 'TGFB3', 'CAV2', 'SERPINE1', 'PLAT', 'SPARC', 'ITGB4']",0,10,0,,,5,cluster_28,gpt-4o,text_only,run_5
+Dermal perivascular fibroblast / pericyte-like stromal cell (PDGFRB+),['CD248'],"['PDGFRB', 'CDH11', 'PRRX1', 'ADAM12', 'MRC2', 'CCDC80', 'THBS1', 'OLFML3', 'SULF1']",1,10,0.1,9.80807209,9.80807209,1,cluster_8,gpt-5.2,text_only,run_5
+"Activated myofibroblast / wound-response fibroblast (ECM-remodeling, TGF/WWTR1-associated)","['FAP', 'MMP11', 'CCN2', 'SERPINE1', 'LOXL2', 'TGFB1I1', 'HAS2', 'INHBA', 'COL10A1']",['WWTR1'],9,10,0.9,13.28323083,6.641615417,2,cluster_8,gpt-5.2,text_only,run_5
+Dermal papilla–like fibroblast (hair follicle–associated stromal niche),"['RSPO3', 'WNT2', 'SFRP4', 'LRRC15']","['WNT5A', 'SFRP1', 'FOXC1', 'BMP4', 'DLL1', 'TNXB']",4,10,0.4,13.07658964,4.358863215,3,cluster_8,gpt-5.2,text_only,run_5
+Dermal vascular endothelial cell (angiogenic/vascular lining program),"['ACVRL1', 'ANGPT1', 'VEGFC']","['THBD', 'DLL4', 'EFNB2', 'EPHB4', 'VEGFA', 'PGF', 'PROCR']",3,10,0.3,4.882621606,1.220655402,4,cluster_8,gpt-5.2,text_only,run_5
+Basal epidermal keratinocyte (junction/hemidesmosome-rich epithelial basal layer),[],"['COL17A1', 'ITGA6', 'ITGB4', 'TP63', 'DSG3', 'DSG1', 'JUP', 'LAMC2', 'LAMB3', 'LAMA3']",0,10,0,,,5,cluster_8,gpt-5.2,text_only,run_5
+Suprabasal differentiated keratinocyte (spinous/granular layer),"['KLF4', 'CLDN1', 'IL36G', 'CARD14', 'TMEM45B', 'TGM3', 'GSDMC']","['CRNN', 'SPINK7', 'LGR6']",7,10,0.7,17.58177894,17.58177894,1,cluster_27,gpt-5.2,img_and_text,run_5
+Infundibular/follicular keratinocyte (outer root sheath-like),"['EPHA2', 'TGFA']","['LGR5', 'SOX9', 'LRP5', 'WNT3A', 'WNT5A', 'FZD6', 'DLL1', 'EGFR']",2,10,0.2,9.744984627,4.872492313,2,cluster_27,gpt-5.2,img_and_text,run_5
+Sebaceous gland sebocyte / differentiating sebocyte,"['DHCR7', 'DHCR24', 'ACACA']","['CD200', 'LPL', 'ACACB', 'FADS2', 'APOB', 'LDLR', 'ABCG2']",3,10,0.3,12.27228928,4.090763092,3,cluster_27,gpt-5.2,img_and_text,run_5
+Keratinocyte undergoing terminal differentiation/cornification (late granular transition),"['IL1RN', 'ALOX12', 'FOXN1', 'EHF', 'GRHL2']","['TSLP', 'IL24', 'PTGS2', 'S100A3', 'VDR']",5,10,0.5,9.58919878,2.397299695,4,cluster_27,gpt-5.2,img_and_text,run_5
+Wound-edge/activated suprabasal keratinocyte (hyperproliferative program),"['TRAF3IP2', 'ZC3H12A']","['EREG', 'AXIN2', 'RNF43', 'ATF3', 'TNFRSF21', 'DKK1', 'SMAD7', 'NOD1']",2,10,0.2,6.886148691,1.377229738,5,cluster_27,gpt-5.2,img_and_text,run_5
+Dermal Fibroblast (Activated/Pro-fibrotic subtype),"['FAP', 'CD248', 'RBMS3', 'SFRP4', 'LOX', 'TMEM119', 'MMP13', 'PDGFRA']","['TNXB', 'IL34']",8,10,0.8,16.32562435,16.32562435,1,cluster_8,gpt-4.1,img_and_text,run_5
+Myofibroblast,"['FBLN2', 'SLIT2', 'EDIL3', 'RUNX2']","['ACTA2', 'TAGLN', 'VCL', 'FHL2', 'SMTN', 'COL4A3']",4,10,0.4,9.963391781,4.98169589,2,cluster_8,gpt-4.1,img_and_text,run_5
+Pericyte,['ANGPT1'],"['ABCC9', 'RGS4', 'KCNJ6', 'GPR1', 'CDHR1', 'NPR3', 'NOTCH3', 'PDE3A', 'SMAD3']",1,10,0.1,2.339986324,0.779995441,3,cluster_8,gpt-4.1,img_and_text,run_5
+Mesenchymal Stromal Cell,"['MSC', 'LPAR1', 'IGFBP2', 'PDGFC']","['ADAMTSL3', 'FHL1', 'SFRP1', 'VEGFA', 'MEIS1', 'BMPR1A']",4,10,0.4,4.583028793,1.145757198,4,cluster_8,gpt-4.1,img_and_text,run_5
+Dermal Dendritic Cell (Immature),['CD200'],"['IL18', 'TNFRSF21', 'IL36G', 'SATB1', 'CX3CL1', 'SLC20A2', 'IL1RN', 'CDKN2A', 'PML']",1,10,0.1,8.647052765,1.729410553,5,cluster_8,gpt-4.1,img_and_text,run_5
+Fibroblast,"['SPON1', 'FAP', 'PDGFRA', 'FST', 'CPXM2']","['COL7A1', 'FN1', 'THBS1', 'ENPEP', 'ACTA2']",5,10,0.5,13.94524503,13.94524503,1,cluster_8,gpt-4o,img_and_text,run_5
+Macrophage,"['FBLN5', 'MMP13', 'SPHK1']","['CD300E', 'TNFSF14', 'MRC1', 'HLA-DRA', 'CD68', 'CX3CL1', 'APOE']",3,10,0.3,9.563610236,4.781805118,2,cluster_8,gpt-4o,img_and_text,run_5
+Myofibroblast,[],"['ACTA2', 'MYH11', 'PDGFRB', 'CALD1', 'CNN1', 'TAGLN', 'MMP9', 'FBN1', 'POSTN', 'VCAN']",0,10,0,,,3,cluster_8,gpt-4o,img_and_text,run_5
+Endothelial Cell,[],"['PECAM1', 'CDH5', 'FLT1', 'NOS3', 'CLDN5', 'SOX17', 'ESAM', 'VWF', 'KDR', 'ENG']",0,10,0,,,4,cluster_8,gpt-4o,img_and_text,run_5
+Mesenchymal Stem Cell,['PDGFRA'],"['CD73', 'CD90', 'CD105', 'ENG', 'ALCAM', 'NANOG', 'SOX2', 'OCT4', 'ITGAV']",1,10,0.1,23.90387154,4.780774307,5,cluster_8,gpt-4o,img_and_text,run_5
+Differentiated Suprabasal Keratinocytes,"['KLF4', 'CLDN1', 'MALL']","['FAT4', 'GJB6', 'EPCAM', 'ST14', 'S100A3', 'LAMA3', 'DSG2']",3,10,0.3,23.023887,23.023887,1,cluster_27,gpt-4.1,img_and_text,run_5
+Stratum Granulosum Keratinocytes,"['TGM3', 'KLK10']","['LIPG', 'SERPINF2', 'CRNN', 'WFDC1', 'DSG1', 'PBX1', 'LAMC2', 'CDSN']",2,10,0.2,16.97198629,8.485993147,2,cluster_27,gpt-4.1,img_and_text,run_5
+Early Cornified Envelope Keratinocytes,"['SERPINB5', 'SERPINB4', 'TGFA']","['SPINK7', 'TGM2', 'TGM1', 'ANKS6', 'SERPINA3', 'DSG1', 'LGALSL']",3,10,0.3,12.75892766,4.252975888,3,cluster_27,gpt-4.1,img_and_text,run_5
+Spinous Layer Keratinocytes,"['REXO2', 'KLF5']","['JUP', 'CEMIP2', 'SATB1', 'HOPX', 'ATF3', 'SATB2', 'GJB6', 'A2ML1']",2,10,0.2,14.32416534,3.581041336,4,cluster_27,gpt-4.1,img_and_text,run_5
+Late Differentiating Keratinocytes,['HES1'],"['KRT1', 'KRT10', 'FGL2', 'SPRR1B', 'SPRR2B', 'INHBB', 'LGR6', 'MUC1', 'CEACAM6']",1,10,0.1,9.512578964,1.902515793,5,cluster_27,gpt-4.1,img_and_text,run_5
+Perivascular fibroblast / myofibroblast-like stromal cell,"['PDGFD', 'LRRC15', 'FAP', 'CCN2', 'COL10A1', 'LOXL2', 'SFRP4', 'ABI3BP', 'CD248']",['TFPI2'],9,10,0.9,15.33789788,15.33789788,1,cluster_8,gpt-5.2,img_and_text,run_5
+Pericyte (PDGFRB+ mural cell),['ITGA1'],"['RGS4', 'CSPG4', 'MCAM', 'ABCC9', 'KCNJ12', 'PDE3A', 'RERG', 'CDH13', 'NPR3']",1,10,0.1,2.916903973,1.458451986,2,cluster_8,gpt-5.2,img_and_text,run_5
+Vascular smooth muscle cell (contractile mural cell),[],"['SMTN', 'MYH11', 'ACTA2', 'TAGLN', 'CNN1', 'PLN', 'JPH2', 'KCNMB1', 'EDNRA', 'TPM2']",0,10,0,,,3,cluster_8,gpt-5.2,img_and_text,run_5
+Vascular endothelial cell,"['ACVRL1', 'ACKR3', 'PLXDC1', 'EGFL6']","['PROCR', 'EFNB2', 'DLL4', 'EPHB4', 'THBD', 'ADGRL4']",4,10,0.4,7.24691081,1.811727703,4,cluster_8,gpt-5.2,img_and_text,run_5
+Dermal papilla / specialized hair follicle fibroblast (mesenchymal niche cell),"['RSPO3', 'FGF7', 'FBLN5', 'ANGPT1', 'GREM1']","['BMP4', 'WNT5A', 'PTHLH', 'LEPR', 'NPNT']",5,10,0.5,6.549526548,1.30990531,5,cluster_8,gpt-5.2,img_and_text,run_5
+Dermal Fibroblast,['CD248'],"['PDGFRB', 'PRRX1', 'CDH11', 'ADAM12', 'MRC2', 'SULF1', 'OLFML3', 'CCDC80', 'THBS1']",1,10,0.1,9.80807209,9.80807209,1,cluster_8,gpt-4.1,text_only,run_5
+Basal Keratinocyte,[],"['ITGB4', 'ITGA6', 'TP63', 'LAMC2', 'ST14', 'CXADR', 'SLC2A1', 'COL17A1', 'CDH3', 'DSG3']",0,10,0,,,2,cluster_8,gpt-4.1,text_only,run_5
+Suprabasal Keratinocyte,[],"['DSG1', 'TGM1', 'JUP', 'DMKN', 'KPRP', 'SERPINB7', 'NECTIN1', 'A2ML1', 'GJB6', 'LAD1']",0,10,0,,,3,cluster_8,gpt-4.1,text_only,run_5
+Endothelial Cell,"['CD248', 'ANGPT1', 'PDGFC', 'PDGFD', 'JAM3']","['THBS1', 'SULF1', 'EFNB2', 'VWF', 'VEGFA']",5,10,0.5,4.851757336,1.212939334,4,cluster_8,gpt-4.1,text_only,run_5
+Pericyte,"['PDGFRL', 'MMP13', 'CD276', 'ADAMTS12', 'ANGPTL2', 'FBLN2']","['NOTCH3', 'RGS4', 'ABCC9', 'LAMA3']",6,10,0.6,13.36930744,2.673861488,5,cluster_8,gpt-4.1,text_only,run_5
+Basal Keratinocyte,['LAMA3'],"['COL17A1', 'DSG3', 'ITGB4', 'ITGA6', 'CXADR', 'SLC2A1', 'TP63', 'PRXL2A', 'ST14']",1,10,0.1,10.47706509,10.47706509,1,cluster_20,gpt-4.1,text_only,run_5
+Differentiated Spinous or Suprabasal Keratinocyte,[],"['DSG1', 'LAD1', 'JUP', 'CDH3', 'TGM1', 'ANXA8', 'NECTIN1', 'NDRG1', 'DMKN', 'A2ML1']",0,10,0,,,2,cluster_20,gpt-4.1,text_only,run_5
+Dermal Fibroblast,[],"['COL11A1', 'PDGFRB', 'MRC2', 'ADAM12', 'THBS1', 'OLFML3', 'CCDC80', 'PRRX1', 'CDH11', 'SULF1']",0,10,0,,,3,cluster_20,gpt-4.1,text_only,run_5
+Melanocyte,[],"['SERPINB7', 'FBLN5', 'LGR5', 'KIT', 'PALMD', 'WNT5A', 'MITF', 'FOXC1', 'NTRK1', 'KCNK2']",0,10,0,,,4,cluster_20,gpt-4.1,text_only,run_5
+Endothelial Cell,['CAV2'],"['CD36', 'PDGFRB', 'JUP', 'THBS1', 'VEGFA', 'ANGPT1', 'TEK', 'CDH5', 'ESM1']",1,10,0.1,10.84393501,2.168787003,5,cluster_20,gpt-4.1,text_only,run_5
+Keratinocytes,[],"['DSG1', 'DSG3', 'JUP', 'CDH3', 'NECTIN1', 'DMKN', 'ANXA8', 'LAD1', 'ARG1', 'SPON2']",0,10,0,,,1,cluster_26,gpt-4o,text_only,run_5
+Melanocytes,"['EGFR', 'SPRYD7', 'P2RY2', 'KCNJ15']","['NECTIN1', 'NDRG1', 'HSPB8', 'SERPINF2', 'RECK', 'DAO']",4,10,0.4,11.82815015,5.914075077,2,cluster_26,gpt-4o,text_only,run_5
+Fibroblasts,['ANXA3'],"['JUP', 'DKK1', 'COL4A4', 'CTGF', 'THBS1', 'COL7A1', 'COL17A1', 'SPON1', 'FN1']",1,10,0.1,3.459294558,1.153098186,3,cluster_26,gpt-4o,text_only,run_5
+Endothelial cells,['EFNB2'],"['CDH3', 'LAMA3', 'PDGFRA', 'EPCAM', 'ANXA8', 'VWF', 'FLT1', 'TEK', 'KDR']",1,10,0.1,6.546499729,1.636624932,4,cluster_26,gpt-4o,text_only,run_5
+Schwann cells,[],"['NECTIN1', 'CDH3', 'MPZ', 'PLP1', 'MBP', 'GAP43', 'EGR2', 'CD9', 'S100B', 'NDRG1']",0,10,0,,,5,cluster_26,gpt-4o,text_only,run_5
+Differentiated Keratinocyte,['PNPLA1'],"['DSG1', 'TMEM45A', 'TGM1', 'GJB6', 'JUP', 'A2ML1', 'LGALSL', 'DMKN', 'CD36']",1,10,0.1,5.336460114,5.336460114,1,cluster_27,gpt-4.1,text_only,run_5
+Basal Epidermal Cell,[],"['COL17A1', 'DSG3', 'ITGB4', 'ITGA6', 'CXADR', 'SLC2A1', 'TP63', 'PRXL2A', 'ST14', 'NECTIN1']",0,10,0,,,2,cluster_27,gpt-4.1,text_only,run_5
+Perivascular Fibroblast,[],"['THBS1', 'OLFML3', 'PDGFRB', 'SULF1', 'COL11A1', 'CCDC80', 'PRRX1', 'MRC2', 'ADAM12', 'CDH11']",0,10,0,,,3,cluster_27,gpt-4.1,text_only,run_5
+Dermal Papilla Cell,['BMP4'],"['LGR5', 'SOX9', 'DIO2', 'SFRP4', 'WNT5A', 'FGF7', 'SFRP1', 'SCN4B', 'GAS2L1']",1,10,0.1,4.850487709,1.212621927,4,cluster_27,gpt-4.1,text_only,run_5
+Melanocyte,[],"['WNT4', 'EDNRB', 'KIT', 'MLANA', 'GPR143', 'SLC45A2', 'TYRP1', 'SOX10', 'SLC24A5', 'FGF2']",0,10,0,,,5,cluster_27,gpt-4.1,text_only,run_5
+Differentiated Keratinocyte (Suprabasal Spinous/Germinative Layer),[],"['DSG1', 'DSG3', 'LAD1', 'JUP', 'CDH3', 'NDRG1', 'DMKN', 'NECTIN1', 'ANXA8', 'TMEM45A']",0,10,0,,,1,cluster_26,gpt-4.1,text_only,run_5
+Basal Epithelial Progenitor (Basal Keratinocyte-like),[],"['ITGB4', 'ITGA6', 'CXADR', 'SLC2A1', 'TP63', 'PRXL2A', 'ST14', 'CDH11', 'PRRX1', 'MRC2']",0,10,0,,,2,cluster_26,gpt-4.1,text_only,run_5
+Dermal Fibroblast,[],"['COL11A1', 'COL17A1', 'ADAM12', 'CCDC80', 'THBS1', 'OLFML3', 'PDGFRB', 'SULF1', 'ST14', 'MRC2']",0,10,0,,,3,cluster_26,gpt-4.1,text_only,run_5
+Early Epidermal Differentiation (Granular Layer Precursor),[],"['TGM1', 'CDSN', 'A2ML1', 'KPRP', 'LGALSL', 'SERPINB7', 'HOPX', 'IDE', 'GJB6', 'A2ML1']",0,10,0,,,4,cluster_26,gpt-4.1,text_only,run_5
+Perivascular Mesenchymal/Stromal Cell,[],"['PDGFRB', 'THBS1', 'MRC2', 'COL11A1', 'OLFML3', 'SULF1', 'CCDC80', 'PRRX1', 'CDH11', 'ADAM12']",0,10,0,,,5,cluster_26,gpt-4.1,text_only,run_5
+Differentiated suprabasal keratinocytes (spinous/granular epidermis),"['PNPLA1', 'IL36G']","['DSG1', 'TGM1', 'DMKN', 'TMEM45A', 'GJB6', 'JUP', 'A2ML1', 'S100A3']",2,10,0.2,9.188758373,9.188758373,1,cluster_27,gpt-5.2,text_only,run_5
+Basal epidermal keratinocytes (progenitor/adhesive basal layer),[],"['COL17A1', 'ITGA6', 'ITGB4', 'TP63', 'LAMC2', 'LAMB3', 'LAMA3', 'LAD1', 'ST14', 'CDH3']",0,10,0,,,2,cluster_27,gpt-5.2,text_only,run_5
+"Activated dermal fibroblasts / myofibroblast-like (matrix-remodeling, wound-response)",[],"['PDGFRA', 'PDGFRB', 'THBS1', 'CCN2', 'LOX', 'LOXL2', 'FAP', 'ADAM12', 'COL11A1', 'MMP11']",0,10,0,,,3,cluster_27,gpt-5.2,text_only,run_5
+Dermal adipocyte-lineage cells (adipocyte / dermal adipose-associated stromal),"['HCAR2', 'HCAR3']","['CD36', 'LPL', 'LEPR', 'FMO3', 'APOB', 'LCAT', 'LIPG', 'PLA2G5']",2,10,0.2,11.15330601,2.788326502,4,cluster_27,gpt-5.2,text_only,run_5
+Dermal vascular endothelial cells (angiogenic/vascular program),"['EFNB2', 'PGF']","['PROCR', 'ACVRL1', 'DLL4', 'VEGFC', 'ANGPT1', 'EDIL3', 'EPHB4', 'CX3CL1']",2,10,0.2,7.476881385,1.495376277,5,cluster_27,gpt-5.2,text_only,run_5
+Keratinocyte,[],"['DSG1', 'TGM1', 'JUP', 'DMKN', 'TMEM45A', 'LGALSL', 'GJB6', 'A2ML1', 'CD36', 'CSNK2A2']",0,10,0,,,1,cluster_27,gpt-4o,text_only,run_5
+Melanocyte,[],"['COL17A1', 'ITGA6', 'ITGB4', 'CXADR', 'CDH3', 'SLXN1', 'TP63', 'PRRX1', 'NDRG1', 'NECTIN1']",0,10,0,,,2,cluster_27,gpt-4o,text_only,run_5
+Fibroblast,[],"['SULF1', 'PDGFRB', 'THBS1', 'COL11A1', 'OLFML3', 'ARG1', 'PRXL2A', 'ST14', 'NDRG1', 'ANXA8']",0,10,0,,,3,cluster_27,gpt-4o,text_only,run_5
+Langerhans Cell,"['TMEM45B', 'EFNB2', 'CLDN1', 'IL1RN']","['CDKN2B', 'ADAM12', 'CXCL2', 'ZFHX4', 'TNFRSF12A', 'TNFSF15']",4,10,0.4,13.91130728,3.477826819,4,cluster_27,gpt-4o,text_only,run_5
+Sebocyte,[],"['SERPINB7', 'HOPX', 'IDE', 'CDH2', 'LAD1', 'MUC1', 'LTBP1', 'CCN4', 'IL6', 'SAA4']",0,10,0,,,5,cluster_27,gpt-4o,text_only,run_5
+Basal Keratinocytes,[],"['CYP19A1', 'CYP1B1', 'SERPINF2', 'CAPN1', 'IL10', 'HGF', 'SERPINA5', 'GREM1', 'VEGFA', 'TGFB1I1']",0,10,0,,,1,cluster_20,gpt-4o,img_and_text,run_5
+Suprabasal Keratinocytes,['SFRP1'],"['EFNB2', 'IL18R1', 'CBARP', 'CCN4', 'SLIT2', 'DIO2', 'FGF2', 'SMO', 'GPX8']",1,10,0.1,15.32305527,7.661527634,2,cluster_20,gpt-4o,img_and_text,run_5
+Merkel Cells,[],"['NEFL', 'IL24', 'GDNF', 'CHRDL2', 'CDH23', 'SPIN2A', 'HOXA11', 'DCLK1', 'LGALS1', 'GLDN']",0,10,0,,,3,cluster_20,gpt-4o,img_and_text,run_5
+Langerhans Cells,['CDH13'],"['TNFRSF21', 'LIPC', 'PTX3', 'SMAD3', 'RGPD1', 'PLD1', 'EPHA4', 'PDGFC', 'FOXP1']",1,10,0.1,7.785516262,1.946379066,4,cluster_20,gpt-4o,img_and_text,run_5
+Melanocytes,[],"['MITF', 'TYR', 'DCT', 'TRP1', 'SLC45A2', 'CDYOX', 'ATP7B', 'MC1R', 'PMEL', 'KIT']",0,10,0,,,5,cluster_20,gpt-4o,img_and_text,run_5
+Suprabasal/interfollicular keratinocyte (differentiating epidermal keratinocyte),[],"['LAD1', 'DSG1', 'DMKN', 'ANXA8', 'TGM1', 'CDSN', 'KPRP', 'SERPINB7', 'A2ML1', 'IL36G']",0,10,0,,,1,cluster_26,gpt-5.2,text_only,run_5
+Basal keratinocyte / epidermal progenitor (basement-membrane attached),"['EGFR', 'DDR1', 'CLDN1']","['COL17A1', 'ITGA6', 'ITGB4', 'LAMC2', 'LAMA3', 'LAMB3', 'EPCAM']",3,10,0.3,16.33893394,8.169466972,2,cluster_26,gpt-5.2,text_only,run_5
+Hair follicle outer root sheath keratinocyte (follicular keratinocyte program),"['SOX9', 'FZD6', 'GRHL2', 'TJP2']","['LGR6', 'WNT5A', 'RORB', 'DLL1', 'OCLN', 'NECTIN3']",4,10,0.4,15.49869466,5.166231553,3,cluster_26,gpt-5.2,text_only,run_5
+Dermal fibroblast / activated matrix-remodeling fibroblast,[],"['FAP', 'THBS1', 'ADAM12', 'MMP11', 'COL10A1', 'COL11A1', 'LOXL2', 'CCN2', 'PDGFRA', 'LRRC15']",0,10,0,,,4,cluster_26,gpt-5.2,text_only,run_5
+Perivascular mural cell (pericyte / vascular smooth muscle-like),['SMTN'],"['PDGFRB', 'ABCC9', 'KCNJ12', 'EDNRA', 'APLNR', 'RGS4', 'PLN', 'MYH11', 'PDE3A']",1,10,0.1,12.43576622,2.487153244,5,cluster_26,gpt-5.2,text_only,run_5
+Basal Keratinocytes,[],"['ITGB4', 'ITGA6', 'TP63', 'COL17A1', 'CXADR', 'SLC2A1', 'ST14', 'DSG3', 'PRXL2A', 'MRC2']",0,10,0,,,1,cluster_20,gpt-4o,text_only,run_5
+Epithelial Cells,[],"['DSG1', 'CDH3', 'JUP', 'NECTIN1', 'CDSN', 'ANXA8', 'CD36', 'TMEM45A', 'SERPINB7', 'A2ML1']",0,10,0,,,2,cluster_20,gpt-4o,text_only,run_5
+Fibroblasts,[],"['COL11A1', 'THBS1', 'CCDC80', 'OLFML3', 'PDGFRB', 'SULF1', 'ADAM12', 'PAPPA', 'SERPINB5', 'MMP11']",0,10,0,,,3,cluster_20,gpt-4o,text_only,run_5
+Melanocytes,[],"['ITGA1', 'EDNRA', 'KIT', 'DAL1', 'GPNMB', 'PMEL', 'SILV', 'MITF', 'DCT', 'TYR']",0,10,0,,,4,cluster_20,gpt-4o,text_only,run_5
+Endothelial Cells,[],"['ANGPTL4', 'VEGFA', 'ECSCR', 'CLDN5', 'PECAM1', 'PDGFRB', 'SEMA3G', 'TIE1', 'VCAM1', 'CDH5']",0,10,0,,,5,cluster_20,gpt-4o,text_only,run_5
+Basal epidermal keratinocytes (interfollicular basal layer),"['LAMA3', 'LAMB3']","['COL17A1', 'ITGA6', 'ITGB4', 'TP63', 'ST14', 'CXADR', 'SLC2A1', 'LAMC2']",2,10,0.2,16.23093843,16.23093843,1,cluster_20,gpt-5.2,text_only,run_5
+Hair follicle bulge / stem-like keratinocytes,['SOX9'],"['LGR5', 'LGR6', 'FZD6', 'TCF7L2', 'FOXN1', 'WNT5A', 'WNT4', 'DKK1', 'TJP2']",1,10,0.1,12.65018272,6.325091362,2,cluster_20,gpt-5.2,text_only,run_5
+Suprabasal / differentiating keratinocytes (spinous-granular trajectory),[],"['TGM1', 'CDSN', 'KPRP', 'CRNN', 'SERPINB7', 'A2ML1', 'TMEM45A', 'DMKN', 'LGALSL', 'GJB6']",0,10,0,,,3,cluster_20,gpt-5.2,text_only,run_5
+Dermal fibroblasts (activated / matrix-remodeling fibroblasts),[],"['COL11A1', 'ADAM12', 'MRC2', 'THBS1', 'CCDC80', 'OLFML3', 'SULF1', 'FAP', 'CCN2', 'LOX']",0,10,0,,,4,cluster_20,gpt-5.2,text_only,run_5
+Perivascular mural cells (pericyte / vascular smooth muscle-like),[],"['PDGFRB', 'SMTN', 'ABCC9', 'EDNRA', 'RGS4', 'KCNJ12', 'PDE3A', 'AGTR1', 'PALMD', 'JAM3']",0,10,0,,,5,cluster_20,gpt-5.2,text_only,run_5
+Spinous keratinocyte,"['KLF5', 'CLDN1', 'SATB1']","['EPCAM', 'DSG2', 'KRT1', 'FHL2', 'TP63', 'SMAD3', 'TGM3']",3,10,0.3,15.23304574,15.23304574,1,cluster_26,gpt-4.1,img_and_text,run_5
+Granular keratinocyte,['FOXN1'],"['SRPX2', 'KRT10', 'LIPG', 'ELF3', 'CEACAM1', 'SERPINB2', 'CDKN2A', 'ATF3', 'IL36G']",1,10,0.1,9.681113243,4.840556622,2,cluster_26,gpt-4.1,img_and_text,run_5
+Suprabasal transitional keratinocyte,"['SOX9', 'WWC1', 'IL22RA1', 'TGFA']","['SMAD7', 'INHBB', 'AXIN2', 'FAP', 'ADAMTS4', 'HSD11B1']",4,10,0.4,11.28148699,3.760495663,3,cluster_26,gpt-4.1,img_and_text,run_5
+Parakeratotic keratinocyte,"['SERPINB4', 'NDRG2']","['TGM2', 'PI16', 'HES4', 'SFRP4', 'CYP1B1', 'TBX3', 'TCIM', 'RELB']",2,10,0.2,16.92614985,4.231537461,4,cluster_26,gpt-4.1,img_and_text,run_5
+Wound-activated/Repair keratinocyte,"['EGFR', 'FGFR2']","['MMP13', 'HAS2', 'RUNX2', 'COL4A4', 'CXCL2', 'TIM3', 'ITGA5', 'ANGPTL2']",2,10,0.2,10.87166739,2.174333477,5,cluster_26,gpt-4.1,img_and_text,run_5
+Keratinocyte,"['CLDN1', 'CELSR2', 'MAPK7']","['JAM3', 'ITGA1', 'JDP2', 'ACVR1', 'FAM107A', 'PDGFRA', 'FHL1']",3,10,0.3,12.13298066,12.13298066,1,cluster_26,gpt-4o,img_and_text,run_5
+Melanocyte,"['ERCC6', 'NCS1', 'GRHL2']","['CRNN', 'PCSK9', 'UBP1', 'MMP11', 'TSPAN18', 'TGFB3', 'MAP3K20']",3,10,0.3,8.601813634,4.300906817,2,cluster_26,gpt-4o,img_and_text,run_5
+Langerhans cell,"['SEMA4B', 'S1PR5', 'DDX21', 'BAIAP2']","['IL24', 'ROBO1', 'RUNX2', 'STK32C', 'TFF3', 'CNST']",4,10,0.4,12.36872303,4.122907678,3,cluster_26,gpt-4o,img_and_text,run_5
+Merkel cell,['MAP7'],"['SLC1A3', 'NTF3', 'GAL', 'MAOB', 'GPRC5C', 'STMN2', 'FOXJ1', 'HES4', 'EGR2']",1,10,0.1,19.6946125,4.923653126,4,cluster_26,gpt-4o,img_and_text,run_5
+Fibroblast,['EPHA2'],"['COL4A3', 'RGS9', 'PDGFRA', 'SLC1A1', 'MEST', 'NXN', 'RUNX2', 'KCNJ2', 'SDC4']",1,10,0.1,9.081624031,1.816324806,5,cluster_26,gpt-4o,img_and_text,run_5
+Langerhans cells,"['IL34', 'KLF4']","['TNFRSF21', 'CD200', 'CCR7', 'HLA-DRA', 'LAMP3', 'XCR1', 'IRF4', 'CD1A']",2,10,0.2,11.31690168,11.31690168,1,cluster_28,gpt-4o,img_and_text,run_5
+Melanocytes,[],"['MITF', 'DCT', 'PMEL', 'S100B', 'SOLEA', 'GPNMB', 'MAGEA1', 'TYR', 'MLANA', 'ZNF281']",0,10,0,,,2,cluster_28,gpt-4o,img_and_text,run_5
+Merkel cells,[],"['EN1', 'SOX2', 'POU2F3', 'KRT20', 'ASCL1', 'GCK', 'P2RY1', 'TPH1', 'RAB3C', 'ZNF395']",0,10,0,,,3,cluster_28,gpt-4o,img_and_text,run_5
+Fibroblasts,[],"['PDGFRB', 'FAP', 'COL1A1', 'ACTA2', 'FN1', 'THY1', 'VIM', 'CSPG4', 'TNC', 'IL10']",0,10,0,,,4,cluster_28,gpt-4o,img_and_text,run_5
+Keratinocytes,[],"['KRT1', 'KRT10', 'DSG1', 'TIMMDC1', 'KRT5', 'IVL', 'FLG', 'KLK7', 'RARRES1', 'PDPN']",0,10,0,,,5,cluster_28,gpt-4o,img_and_text,run_5
+Suprabasal differentiating keratinocytes (spinous layer),"['KLF4', 'GRHL2', 'CLDN1', 'TJP2', 'TMPRSS13', 'SERPINB4']","['OCLN', 'TGM3', 'CRNN', 'SPINK7']",6,10,0.6,16.15467532,16.15467532,1,cluster_26,gpt-5.2,img_and_text,run_5
+Outer root sheath keratinocytes (hair follicle infundibulum/isthmus-like),"['SOX9', 'FZD6', 'EPHA2', 'FGFR2', 'GATA3']","['LGR6', 'LGR5', 'DLL1', 'AXIN2', 'WNT5A']",5,10,0.5,11.15728493,5.578642464,2,cluster_26,gpt-5.2,img_and_text,run_5
+Basal-like keratinocytes (activated/repair basal program),"['EGFR', 'ITGB6', 'PTK6', 'TSLP', 'GSDMC']","['LAMC2', 'LAMB3', 'LAMA3', 'IL36G', 'TNFRSF12A']",5,10,0.5,14.20202756,4.734009186,3,cluster_26,gpt-5.2,img_and_text,run_5
+Keratinocytes undergoing terminal differentiation (granular/early cornified program),"['PNPLA1', 'FGFR3', 'IL22RA1', 'CARD14', 'TRAF3IP2', 'F2RL1', 'IL1RN']","['ALOX12', 'S100A3', 'IL24']",7,10,0.7,10.83026883,2.707567206,4,cluster_26,gpt-5.2,img_and_text,run_5
+Epithelial (sweat duct / glandular duct-like) cells,"['MAL2', 'TPPP3', 'SCNN1A']","['EPCAM', 'MUC1', 'CLDN7', 'AQP5', 'SLC9A3', 'UPK1A', 'ABCG2']",3,10,0.3,11.83630292,2.367260583,5,cluster_26,gpt-5.2,img_and_text,run_5
+Stratum Corneum Keratinocytes,"['IL22RA1', 'VAV3', 'CNKSR3']","['DIO2', 'SPON2', 'ANGPT1', 'EGFL6', 'PTGFR', 'HOXA10', 'FAP']",3,10,0.3,4.986246109,4.986246109,1,cluster_27,gpt-4o,img_and_text,run_5
+Cytotoxic T cell,"['GZMB', 'IFNG', 'CD3G', 'CD7', 'ITK', 'EOMES']","['CCR7', 'TXK', 'RUNX3', 'STAT5A']",6,10,0.6,11.81318855,11.81318855,1,cluster_3,gpt-4o,img_and_text,run_4
+CD8+ Cytotoxic T Cell,"['GZMB', 'CRTAM', 'CD8B', 'ICOS', 'LCK', 'PRF1', 'CD3G', 'CXCR3', 'SATB1']",['CCL5'],9,10,0.9,11.84787292,11.84787292,1,cluster_3,gpt-4.1,img_and_text,run_4
+CD4+ Helper T Cell,"['IL16', 'CD5', 'IKZF2', 'TCF7', 'CD7']","['LEF1', 'ICOSLG', 'NUP93', 'GIMAP8', 'BACH2']",5,10,0.5,9.059423542,4.529711771,2,cluster_3,gpt-4.1,img_and_text,run_4
+Gamma Delta (γδ) T Cell,"['TRDC', 'CD247', 'GZMK', 'CD28', 'LAT', 'ITGAE', 'RHOH', 'ITK', 'SELL']",['CD1D'],9,10,0.9,13.77829954,4.592766515,3,cluster_3,gpt-4.1,img_and_text,run_4
+Natural Killer (NK) Cell,"['KLRD1', 'KLRC1', 'KLRK1', 'LY9', 'GZMH', 'IKZF3']","['NCR1', 'FGFBP2', 'SIGLEC7', 'FCGR1A']",6,10,0.6,15.16098634,3.790246586,4,cluster_3,gpt-4.1,img_and_text,run_4
+Memory T Cell,"['SELL', 'CD6', 'ZAP70', 'IL21R', 'IL2RA', 'CD27', 'BTLA']","['RUNX3', 'CD58', 'CD44']",7,10,0.7,8.80984572,1.761969144,5,cluster_3,gpt-4.1,img_and_text,run_4
+Melanocyte,"['MITF', 'DCT', 'MC1R']","['ADAMTS5', 'OCA2', 'TYR', 'SLC24A5', 'ATP7A', 'GPR143', 'SLA']",3,10,0.3,23.99814669,23.99814669,1,cluster_2,gpt-4o,img_and_text,run_4
+Merkel Cell,['CAMK2A'],"['KRT20', 'KRT18', 'TRPC4', 'POU4F3', 'CALCA', 'PAX6', 'EDN1', 'ISL1', 'WNT10A']",1,10,0.1,6.091564655,3.045782328,2,cluster_2,gpt-4o,img_and_text,run_4
+Dendritic Cell,[],"['CD1C', 'CD209', 'ITGAM', 'CD40', 'CD86', 'CLEC9A', 'FLT3', 'ITGAE', 'PTPRC', 'IL15']",0,10,0,,,3,cluster_2,gpt-4o,img_and_text,run_4
+Keratinocyte,['CDH3'],"['KRT5', 'KRT14', 'KRT1', 'KRT10', 'FLG', 'LOR', 'TGM1', 'DSP', 'ITGB1']",1,10,0.1,31.9269371,7.981734276,4,cluster_2,gpt-4o,img_and_text,run_4
+Endothelial Cell,[],"['PECAM1', 'VEGFR2', 'CD34', 'VWF', 'CDH5', 'NOS3', 'ESM1', 'ANGPT1', 'TIE1', 'ICAM2']",0,10,0,,,5,cluster_2,gpt-4o,img_and_text,run_4
+"Keratinocyte (basal/suprabasal, tumor-like epithelial cells)",[],"['CDH1', 'ITGA3', 'CLDN7', 'LAMC2', 'MUC1', 'CDCP1', 'RIPK4', 'TFAP2A', 'GSDMB', 'TGM3']",0,10,0,,,1,cluster_11,gpt-5.2,img_and_text,run_4
+Melanocyte / melanoma-like cell,[],"['MITF', 'SOX10', 'DCT', 'MC1R', 'PAX3', 'EDNRB', 'CSPG4', 'TRPM3', 'SLC24A4', 'ABCB1']",0,10,0,,,2,cluster_11,gpt-5.2,img_and_text,run_4
+Monocyte-derived macrophage (dermal macrophage),[],"['CSF1R', 'CD163', 'MERTK', 'VSIG4', 'SIGLEC1', 'MARCO', 'CHIT1', 'C5AR1', 'FCGR1A', 'FOLR2']",0,10,0,,,3,cluster_11,gpt-5.2,img_and_text,run_4
+Conventional dendritic cell (cDC2 / CD1C+ DC),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'CD1B', 'CCR7', 'LAMP3', 'ICOSLG', 'CIITA', 'BATF3']",0,10,0,,,4,cluster_11,gpt-5.2,img_and_text,run_4
+Natural killer (NK) cell / cytotoxic lymphocyte,[],"['NCR1', 'KLRD1', 'KLRK1', 'PRF1', 'FGFBP2', 'GZMB', 'GZMH', 'SIGLEC7', 'S1PR5', 'KLRF1']",0,10,0,,,5,cluster_11,gpt-5.2,img_and_text,run_4
+CD8+ cytotoxic T cell (CTL),"['CD8B', 'GZMB', 'PRF1', 'KLRD1', 'KLRK1', 'ZAP70', 'LCK']","['FGFBP2', 'NKG7', 'TRAC']",7,10,0.7,14.99744592,14.99744592,1,cluster_3,gpt-5.2,img_and_text,run_4
+Natural killer (NK) cell,"['TRDC', 'KLRC1', 'KLRC2', 'XCL2', 'GZMH']","['NCR1', 'FCGR3A', 'SIGLEC7', 'KLRF1', 'S1PR5']",5,10,0.5,8.877029943,4.438514972,2,cluster_3,gpt-5.2,img_and_text,run_4
+Regulatory T cell (Treg),"['FOXP3', 'IL2RA', 'CTLA4', 'TIGIT', 'TNFRSF18', 'CCR4', 'IKZF2', 'LAG3', 'PDCD1']",['IL10'],9,10,0.9,9.037632333,3.012544111,3,cluster_3,gpt-5.2,img_and_text,run_4
+T helper / memory T cell (non-cytotoxic T cell),"['TCF7', 'ICOS', 'CD40LG', 'GATA3']","['CCR7', 'IL7R', 'LTB', 'LEF1', 'CXCR5', 'BACH2']",4,10,0.4,6.934827566,1.733706892,4,cluster_3,gpt-5.2,img_and_text,run_4
+Myeloid dendritic cell (conventional DC),"['LAMP3', 'LY75']","['CD1C', 'FCER1A', 'CLEC10A', 'FLT3', 'SPIB', 'CIITA', 'CD80', 'CD40']",2,10,0.2,6.207256794,1.241451359,5,cluster_3,gpt-5.2,img_and_text,run_4
+Melanocyte,"['MITF', 'MC1R', 'MAL', 'DCT', 'SOX10']","['MAGEC2', 'TYR', 'GPR143', 'RAB27A', 'SLC24A5']",5,10,0.5,37.71535339,37.71535339,1,cluster_1,gpt-4o,img_and_text,run_4
+Keratinocyte,[],"['CCL20', 'PRKG2', 'LOR', 'KRT10', 'FLG', 'DSP', 'IVL', 'PPL', 'CSTA', 'LCE3E']",0,10,0,,,2,cluster_1,gpt-4o,img_and_text,run_4
+Langerhans Cell,[],"['CD207', 'HLA-DRA', 'TGM3', 'CD1A', 'ITGAE', 'FCER1A', 'CD1C', 'LCN2', 'ITGA6', 'CD83']",0,10,0,,,3,cluster_1,gpt-4o,img_and_text,run_4
+Fibroblast,[],"['FAP', 'PDGFRB', 'VIM', 'FN1', 'THY1', 'ACTA2', 'SPARC', 'COL1A1', 'S100A4', 'DDR2']",0,10,0,,,4,cluster_1,gpt-4o,img_and_text,run_4
+Merkel Cell,['NCAM1'],"['POU2F3', 'CD200', 'TSHR', 'CALCA', 'KRT20', 'CHGA', 'ENO2', 'SYN1', 'TPH1']",1,10,0.1,10.59463978,2.118927956,5,cluster_1,gpt-4o,img_and_text,run_4
+Keratinocyte (Basal/Proliferative),[],"['CDH1', 'LAMC2', 'WNT4', 'CDCP1', 'TPPP', 'SOX2', 'MC1R', 'PROM1', 'TSPAN10', 'CLDN7']",0,10,0,,,1,cluster_11,gpt-4.1,img_and_text,run_4
+Melanocyte,[],"['MITF', 'DCT', 'MC1R', 'SOX10', 'PMEL', 'TYR', 'TYRP1', 'CST1', 'SLC45A2', 'ATP6V1H']",0,10,0,,,2,cluster_11,gpt-4.1,img_and_text,run_4
+Fibroblast,[],"['COL25A1', 'TGFB1', 'FDFT1', 'MMP12', 'CDH23', 'WNT4', 'DKK3', 'CSPG4', 'HPSE', 'TFPI2']",0,10,0,,,3,cluster_11,gpt-4.1,img_and_text,run_4
+Endothelial cell,[],"['ESM1', 'PECAM1', 'VWF', 'FLT3LG', 'VEGFD', 'ADGRE1', 'MC1R', 'ICAM3', 'SLCO2B1', 'KDR']",0,10,0,,,4,cluster_11,gpt-4.1,img_and_text,run_4
+Merkel cell,[],"['KCNMA1', 'KCNQ4', 'AQP9', 'UCHL1', 'KCNH1', 'ENKUR', 'ADCY2', 'PCSK9', 'RYR1', 'KCNJ10']",0,10,0,,,5,cluster_11,gpt-4.1,img_and_text,run_4
+CD14+ monocyte / inflammatory macrophage,"['FCGR1A', 'FCN1', 'IL1B', 'C5AR1', 'FPR1', 'AQP9', 'CSF1R', 'INPP5D', 'SPI1']",['S100A1'],9,10,0.9,19.64081915,19.64081915,1,cluster_4,gpt-5.2,img_and_text,run_4
+MRC1+ CD163+ tissue macrophage (M2-like / TAM),"['CD163', 'MERTK', 'STAB1', 'VSIG4', 'FOLR2', 'PPARG', 'LILRB4', 'CCL18']","['CYP27A1', 'TGFB1']",8,10,0.8,27.35243511,13.67621756,2,cluster_4,gpt-5.2,img_and_text,run_4
+Conventional dendritic cell type 2 (cDC2; CD1C+),"['FCER1A', 'CLEC10A', 'ITGAX', 'CIITA', 'CD80', 'ICOSLG', 'IRF8']","['CD1C', 'CD1E', 'CD1B']",7,10,0.7,16.70643336,5.568811121,3,cluster_4,gpt-5.2,img_and_text,run_4
+Plasmacytoid dendritic cell (pDC),"['TLR7', 'IRF5']","['CLEC4C', 'LILRA4', 'GPR183', 'TCL1A', 'SPIB', 'TLR10', 'IL3RA', 'PARP15']",2,10,0.2,17.30513,4.326282501,4,cluster_4,gpt-5.2,img_and_text,run_4
+Neutrophil / granulocytic infiltrate,"['CSF3R', 'ADAM8', 'PTAFR', 'FPR2', 'OLR1', 'NCF4']","['MPO', 'RNASE3', 'CEACAM1', 'CAMP']",6,10,0.6,17.67633526,3.535267051,5,cluster_4,gpt-5.2,img_and_text,run_4
+Macrophages,"['MERTK', 'SIGLEC1', 'CD163', 'LILRB1', 'FCGR1A', 'ITGAM', 'CLEC7A', 'C5AR1']","['CD68', 'CD14']",8,10,0.8,34.51577353,34.51577353,1,cluster_4,gpt-4o,img_and_text,run_4
+Dendritic Cells,"['ITGAX', 'CD80', 'IRF8', 'CSF1R']","['CD1C', 'CD86', 'CCR7', 'FLT3', 'CLEC9A', 'CD11C']",4,10,0.4,24.26067543,12.13033772,2,cluster_4,gpt-4o,img_and_text,run_4
+Monocytes,"['CD33', 'ITGAX', 'LILRB2', 'CSF1R']","['CCR2', 'CD64', 'CD14', 'SELL', 'LRBA', 'MAPK8IP3']",4,10,0.4,28.26424503,9.421415011,3,cluster_4,gpt-4o,img_and_text,run_4
+Basophils,['CR1'],"['CCR3', 'IL3RA', 'CD123', 'TLR10', 'PROCR', 'GATA2', 'KIT', 'FCE1A', 'MS4A2']",1,10,0.1,19.34849167,4.837122917,4,cluster_4,gpt-4o,img_and_text,run_4
+Eosinophils,['CCR5'],"['IL5RA', 'PRG2', 'SIGLEC8', 'CRTH2', 'MBP', 'EPX', 'SPAG6', 'CD49d', 'CCR4']",1,10,0.1,3.883611679,0.776722336,5,cluster_4,gpt-4o,img_and_text,run_4
+Melanocyte Precursor,"['DCT', 'MITF', 'SOX10', 'MC1R']","['MLPH', 'PRAME', 'TRPM1', 'ADGRE5', 'TNFRSF18', 'DLX4']",4,10,0.4,31.01826334,31.01826334,1,cluster_2,gpt-4o,text_only,run_4
+Skin Fibroblast,['FDFT1'],"['AKT2', 'CDK2', 'ITGA3', 'FYN', 'PIK3CD', 'ITGB1BP2', 'PDZD7', 'WDR37', 'HCK']",1,10,0.1,36.47869492,18.23934746,2,cluster_2,gpt-4o,text_only,run_4
+Keratinocyte,['CDH1'],"['NOTCH2NLA', 'BIRC7', 'LAMB3', 'DSP', 'GJA1', 'PVRL4', 'SOX9', 'LRRN1', 'TRIM29']",1,10,0.1,35.4615097,11.82050323,3,cluster_2,gpt-4o,text_only,run_4
+Immune-associated Skin Cell,[],"['PRAME', 'TNFSF15', 'CSF1R', 'TLR2', 'CD80', 'CCR7', 'CD83', 'CD274', 'IRF8', 'SIRPG']",0,10,0,,,4,cluster_2,gpt-4o,text_only,run_4
+Endothelial-like Skin Cell,[],"['MELTF', 'PECAM1', 'CD180', 'FLT1', 'VCAM1', 'ICAM1', 'MCAM', 'S1PR1', 'SELE', 'EPCAM']",0,10,0,,,5,cluster_2,gpt-4o,text_only,run_4
+Cytotoxic T cell,['LCK'],"['CD3E', 'CD8A', 'GZMA', 'CD2', 'IL2RG', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",1,10,0.1,23.7878685,23.7878685,1,cluster_3,gpt-4o,text_only,run_4
+Regulatory T cell,"['LCK', 'CTLA4', 'PDCD1']","['IKZF1', 'CD3E', 'IL2RG', 'CD96', 'CD2', 'GIMAP4', 'ITGAL']",3,10,0.3,14.19282595,7.096412977,2,cluster_3,gpt-4o,text_only,run_4
+Helper T cell,"['LCK', 'STAT4']","['CD3E', 'IL2RG', 'GZMA', 'CD2', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",2,10,0.2,16.60970974,5.536569913,3,cluster_3,gpt-4o,text_only,run_4
+Memory T cell,"['LCK', 'CXCR3', 'CXCR6']","['CD3E', 'CD8A', 'GZMA', 'ITGAL', 'IKZF1', 'CD96', 'GIMAP4']",3,10,0.3,14.33921814,3.584804535,4,cluster_3,gpt-4o,text_only,run_4
+Natural Killer T cell,"['LCK', 'ZAP70']","['CD3E', 'ITGAL', 'GZMA', 'CD2', 'IL2RG', 'IKZF1', 'CD96', 'GIMAP4']",2,10,0.2,20.01677132,4.003354263,5,cluster_3,gpt-4o,text_only,run_4
+Macrophage,"['STAB1', 'ALOX5']","['ITGB2', 'CD14', 'CTSC', 'CYBB', 'MRC1', 'FCGR2A', 'GRN', 'CD68']",2,10,0.2,40.06650066,40.06650066,1,cluster_4,gpt-4o,text_only,run_4
+Dendritic Cell,"['CSF1R', 'CD80', 'CLEC10A']","['ITGB2', 'CD4', 'CD1C', 'CCR6', 'CCR7', 'ITGAE', 'CD207']",3,10,0.3,25.99453513,12.99726756,2,cluster_4,gpt-4o,text_only,run_4
+Monocyte,['CD33'],"['FCGR2A', 'CD14', 'MRC1', 'CCR2', 'ITGAL', 'CXCR4', 'S100A8', 'S100A9', 'PTPRC']",1,10,0.1,7.593093872,2.531031291,3,cluster_4,gpt-4o,text_only,run_4
+T Helper Cell,['IL2RA'],"['CD4', 'CD40LG', 'PDCD1', 'CD28', 'ICOS', 'CCR4', 'CXCR5', 'GATA3', 'TBX21']",1,10,0.1,9.030822754,2.257705688,4,cluster_4,gpt-4o,text_only,run_4
+Natural Killer Cell,[],"['ITGB2', 'KLRC1', 'NCAM1', 'FCRL6', 'FCGR3A', 'KLRF1', 'PRF1', 'GZMB', 'NCR3', 'CD244']",0,10,0,,,5,cluster_4,gpt-4o,text_only,run_4
+Macrophage,"['CD163', 'CSF1R', 'CX3CR1', 'ITGAM', 'TREM2', 'STAB1', 'MARCO', 'CD33', 'SIGLEC1', 'CLEC7A']",[],10,10,1,35.02078543,35.02078543,1,cluster_4,gpt-4.1,img_and_text,run_4
+Monocyte-derived Dendritic Cell,"['CD209', 'FCER1A', 'CLEC4A', 'TLR2']","['CD1C', 'CLEC9A', 'CD1B', 'CD1E', 'LILRA4', 'CD86']",4,10,0.4,22.0007602,11.0003801,2,cluster_4,gpt-4.1,img_and_text,run_4
+Classical Monocyte,"['CCR1', 'FCN1', 'SIGLEC9', 'C5AR1', 'CSF3R', 'HCK']","['CCR2', 'SELL', 'S100A8', 'S100A9']",6,10,0.6,20.57280227,6.857600755,3,cluster_4,gpt-4.1,img_and_text,run_4
+CD4+ T cell (rare subset expression overlap),"['IL2RA', 'SATB1']","['CD4', 'ICOS', 'CD28', 'LCK', 'TIGIT', 'CTLA4', 'CCR7', 'CD5']",2,10,0.2,5.88161242,1.470403105,4,cluster_4,gpt-4.1,img_and_text,run_4
+Inflammatory/M1 Macrophage,"['IL1B', 'CXCL10', 'CCR5', 'CD80', 'NLRP3']","['TNF', 'CCR7', 'CD86', 'HLA-DRA', 'TLR4']",5,10,0.5,8.447151375,1.689430275,5,cluster_4,gpt-4.1,img_and_text,run_4
+Fibroblast,[],"['ATP1A1', 'CD44', 'ADGRG1', 'LMO2', 'FOXE1', 'DLX4', 'SMOC2', 'TPPPP3', 'ICAM3', 'C3']",0,10,0,,,1,cluster_11,gpt-4o,text_only,run_4
+Melanocyte,[],"['FBL', 'EEF1G', 'S100A1', 'VGF', 'ZAP70', 'LAMP3', 'KRT5', 'TLR5', 'JAG1', 'WNT4']",0,10,0,,,2,cluster_11,gpt-4o,text_only,run_4
+Keratinocyte,[],"['LDHA', 'S100A1', 'SLC2A9', 'TRIB1', 'SPINK5', 'IVL', 'CD58', 'GALNT5', 'KRT14', 'PKP1']",0,10,0,,,3,cluster_11,gpt-4o,text_only,run_4
+Schwann cell,[],"['MME', 'ATP1A1', 'TMEFF2', 'PMP22', 'DHH', 'MBP', 'NCAM1', 'MAG', 'EGR2', 'SOX10']",0,10,0,,,4,cluster_11,gpt-4o,text_only,run_4
+Skin-derived dendritic cell,[],"['CD44', 'ADGRG1', 'CCR7', 'CD83', 'FOLR2', 'ITGAX', 'CLEC4C', 'BTN3A2', 'FCER1A', 'CLIC2']",0,10,0,,,5,cluster_11,gpt-4o,text_only,run_4
+Melanocyte,[],"['MLANA', 'ERBB3', 'S100A1', 'ADGRG1', 'ATP1A1', 'FBL', 'EEF1G', 'CD59', 'LAPTM4B', 'CLEC10A']",0,10,0,,,1,cluster_1,gpt-4o,text_only,run_4
+Keratinocyte,"['CDH3', 'SLC16A4']","['ATP1A1', 'S100A1', 'EEF1A2', 'FGFR4', 'KLRF1', 'RHOBTB1', 'PKP1', 'CD59']",2,10,0.2,45.22470093,22.61235046,2,cluster_1,gpt-4o,text_only,run_4
+Fibroblast,"['HCN2', 'MSI2']","['ADGRG1', 'CD59', 'TGFB1', 'PTPN6', 'CAMK1', 'VEGFD', 'LAMA4', 'F2']",2,10,0.2,17.46966708,5.823222359,3,cluster_1,gpt-4o,text_only,run_4
+Langerhans Cell,[],"['ATP1A1', 'CD84', 'P2RY2', 'RIPK3', 'CYFIP2', 'ZBTB49', 'ITGAL', 'IL18RAP', 'CD7', 'CIITA']",0,10,0,,,4,cluster_1,gpt-4o,text_only,run_4
+Merkel Cell,"['SNX27', 'CPS1', 'CPEB2']","['S100A1', 'ERBB3', 'RAB27A', 'SPAG17', 'PLTP', 'CXCL11', 'NLRP3']",3,10,0.3,23.30849044,4.661698087,5,cluster_1,gpt-4o,text_only,run_4
+Melanoma cell (pigmented tumor cell / malignant melanocyte),"['MITF', 'DCT', 'SOX10', 'MC1R', 'EDNRB', 'CSPG4']","['MAGEA1', 'MAGEC1', 'MAGEC2', 'GAGE1']",6,10,0.6,37.86210918,37.86210918,1,cluster_2,gpt-5.2,img_and_text,run_4
+Keratinocyte (basal/squamous epithelial cell; tumor-like epithelial program possible),"['CDH1', 'RIPK4', 'CARD14', 'TFAP2A']","['CLDN7', 'ITGA3', 'LAMC2', 'TMPRSS13', 'TGM3', 'CDCP1']",4,10,0.4,29.02128053,14.51064026,2,cluster_2,gpt-5.2,img_and_text,run_4
+Dermal fibroblast / myofibroblast (cancer-associated stroma),"['CCN3', 'FMN1', 'SYNM']","['BMPER', 'TFPI2', 'NR3C2', 'IGF1', 'PPARG', 'NEXN', 'LRRC3']",3,10,0.3,37.78177325,12.59392442,3,cluster_2,gpt-5.2,img_and_text,run_4
+Endothelial cell (microvascular),"['PLAT', 'SCARB1']","['CLEC4M', 'ESM1', 'VEGFD', 'ABCB1', 'FLT3LG', 'ADTRP', 'EPHA1', 'C5']",2,10,0.2,24.37511444,6.09377861,4,cluster_2,gpt-5.2,img_and_text,run_4
+Mononuclear phagocyte (macrophage / dendritic-like antigen-presenting cell),[],"['CSF1R', 'FCGR1A', 'C5AR1', 'MARCO', 'TREM2', 'VSIG4', 'SIGLEC1', 'FOLR2', 'ITGAX', 'CLEC7A']",0,10,0,,,5,cluster_2,gpt-5.2,img_and_text,run_4
+Merkel Cell-like Neuroendocrine Precursor,[],"['VGF', 'S100A1', 'CD44', 'ATP1A1', 'EEF1G', 'FBL', 'LDHA', 'MME', 'ADGRG1', 'PABPC1L']",0,10,0,,,1,cluster_11,gpt-4.1,text_only,run_4
+Keratinocyte Early Differentiation State,[],"['LDHA', 'EEF1G', 'FBL', 'NOTCH2NLA', 'MLANA', 'CD59', 'LAPTM4B', 'ERBB3', 'BACE2', 'AKT2']",0,10,0,,,2,cluster_11,gpt-4.1,text_only,run_4
+Melanocyte,[],"['MLANA', 'MLPH', 'PRAME', 'MELTF', 'TRPM1', 'BIRC7', 'CDK2', 'TNFRSF14', 'PABPC1L', 'AKT2']",0,10,0,,,3,cluster_11,gpt-4.1,text_only,run_4
+T Cell (CD8+ Cytotoxic subtype),[],"['CD3E', 'CD8A', 'CD2', 'IL2RG', 'GZMA', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL', 'MIAT']",0,10,0,,,4,cluster_11,gpt-4.1,text_only,run_4
+Monocyte/Macrophage,[],"['CD14', 'CYBB', 'MRC1', 'FCGR2A', 'GRN', 'CD68', 'LIPA', 'CTSC', 'ITGB2', 'TNFRSF14']",0,10,0,,,5,cluster_11,gpt-4.1,text_only,run_4
+Schwann cell / peripheral glial cell (cutaneous nerve-associated),[],"['MPZ', 'GJB1', 'SOX10', 'PLP1', 'SLC6A1', 'PMP22', 'S100B', 'FABP7', 'GFAP', 'ERBB3']",0,10,0,,,1,cluster_11,gpt-5.2,text_only,run_4
+Pericyte / vascular mural cell (contractile support cell),[],"['CSPG4', 'RGS8', 'KCNMA1', 'KCNMB1', 'RYR1', 'CASQ2', 'EDNRB', 'EPHA1', 'ADRA2B', 'TRPV4']",0,10,0,,,2,cluster_11,gpt-5.2,text_only,run_4
+Melanocyte / melanocytic lineage cell,[],"['MLANA', 'MITF', 'DCT', 'MC1R', 'TRPM1', 'MELTF', 'MLPH', 'BACE2', 'PRAME', 'PAX3']",0,10,0,,,3,cluster_11,gpt-5.2,text_only,run_4
+T cell (cytotoxic/activated T/NK-like program),[],"['CD3G', 'LCK', 'ZAP70', 'TRAC', 'PRF1', 'GZMB', 'NCR1', 'KLRD1', 'TRDC', 'EOMES']",0,10,0,,,4,cluster_11,gpt-5.2,text_only,run_4
+Monocyte/macrophage lineage (tissue phagocyte),[],"['FCGR1A', 'CSF1R', 'C5AR1', 'LILRB4', 'SIGLEC1', 'MARCO', 'TREM2', 'CHIT1', 'FCN1', 'SLC11A1']",0,10,0,,,5,cluster_11,gpt-5.2,text_only,run_4
+"Melanocytes (proliferative or malignant, e.g., melanoma cells)","['MITF', 'DCT', 'SOX10', 'MC1R', 'CDH1', 'CSPG4']","['MAGEC2', 'PMEL', 'TYRP1', 'FES']",6,10,0.6,33.72174231,33.72174231,1,cluster_2,gpt-4.1,img_and_text,run_4
+Keratinocytes,['CDH3'],"['MUC1', 'KRT10', 'KRT14', 'KRT5', 'CLDN7', 'CLDN1', 'TP63', 'LOR', 'DSG3']",1,10,0.1,31.9269371,15.96346855,2,cluster_2,gpt-4.1,img_and_text,run_4
+Melanoma-associated macrophages,[],"['CD163', 'MERTK', 'TREM2', 'CSF1R', 'FCGR1A', 'CLEC5A', 'CD14', 'MARCO', 'SIGLEC1', 'VSIG4']",0,10,0,,,3,cluster_2,gpt-4.1,img_and_text,run_4
+Melanoma cancer stem-like cells,['TSPAN10'],"['PROM1', 'ABCG1', 'CD44', 'LGR5', 'FZD7', 'CD133', 'ALCAM', 'CXCR6', 'CD24']",1,10,0.1,11.84572315,2.961430788,4,cluster_2,gpt-4.1,img_and_text,run_4
+Dendritic cells,[],"['CD1C', 'CLEC9A', 'CD209', 'LAMP3', 'CD1E', 'FCER1A', 'ITGAX', 'CD86', 'CD80', 'SPI1']",0,10,0,,,5,cluster_2,gpt-4.1,img_and_text,run_4
+Dermal macrophage (MRC1+ phagocytic macrophage),"['CSF1R', 'FOLR2', 'STAB1', 'VSIG4', 'CD163', 'SIGLEC1']","['MRC1', 'CD68', 'CTSC', 'CYBB']",6,10,0.6,46.48529657,46.48529657,1,cluster_4,gpt-5.2,text_only,run_4
+Inflammatory monocyte / monocyte-derived macrophage (CD14+ FCGR2A+),"['FCN1', 'AQP9', 'C5AR1', 'CCR1', 'FPR1', 'P2RY13', 'IL1B']","['CD14', 'FCGR2A', 'SLC11A1']",7,10,0.7,17.66772655,8.833863275,2,cluster_4,gpt-5.2,text_only,run_4
+Conventional dendritic cell 2 (CD1C+ / FCER1A+ DC),"['FCER1A', 'CLEC10A', 'CD1D', 'CLEC4A', 'CIITA']","['CD1C', 'CD1E', 'CD1B', 'CCR7', 'LAMP3']",5,10,0.5,20.702633,6.900877666,3,cluster_4,gpt-5.2,text_only,run_4
+Plasmacytoid dendritic cell (TLR7/TLR10/LILRA4+ pDC),"['TLR7', 'IRF8', 'PTPN6', 'IL10RA', 'GPR34']","['LILRA4', 'CLEC4C', 'TLR10', 'SPIB', 'SIGIRR']",5,10,0.5,18.98018856,4.74504714,4,cluster_4,gpt-5.2,text_only,run_4
+Dermal antigen-presenting macrophage/DC-like (CD274+ CD80+ costimulatory myeloid APC),"['CD274', 'CD80', 'CD40', 'INPP5D', 'PLCG2', 'SYK', 'HCK', 'ITGAM']","['TNF', 'TGFB1']",8,10,0.8,14.2283532,2.84567064,5,cluster_4,gpt-5.2,text_only,run_4
+Melanocyte / melanocytic lineage (pigmented skin cell),"['MITF', 'DCT', 'MC1R', 'SLC24A4', 'EDNRB', 'SOX10', 'PAX3', 'TSPAN10']","['CLIC3', 'TRPM1']",8,10,0.8,29.86633241,29.86633241,1,cluster_2,gpt-5.2,text_only,run_4
+Cycling/proliferative melanocytic tumor-like cells,[],"['PRAME', 'MELTF', 'CDK2', 'CCNB3', 'BIRC7', 'MAGEA1', 'MAGEC1', 'MAGEC2', 'GAGE1', 'CTAG1B']",0,10,0,,,2,cluster_2,gpt-5.2,text_only,run_4
+Cytotoxic T cell (CD8-like effector),[],"['CD3E', 'CD8A', 'ZAP70', 'LCK', 'CD247', 'TRAC', 'PRF1', 'GZMB', 'FGFBP2', 'KLRD1']",0,10,0,,,3,cluster_2,gpt-5.2,text_only,run_4
+"Macrophage / dermal macrophage (phagocytic, lipid-handling)",[],"['CSF1R', 'MERTK', 'VSIG4', 'MARCO', 'CD163', 'C5AR1', 'SIGLEC1', 'LILRB4', 'TREM2', 'FOLR2']",0,10,0,,,4,cluster_2,gpt-5.2,text_only,run_4
+Monocyte / inflammatory myeloid cell,[],"['FCN1', 'CCR1', 'CLEC12A', 'SLC11A1', 'BST1', 'AQP9', 'ADAM8', 'IRF8', 'INPP5D', 'LILRB2']",0,10,0,,,5,cluster_2,gpt-5.2,text_only,run_4
+CD8+ cytotoxic T cell,"['LCK', 'ZAP70', 'PRKCQ', 'ITK', 'TRAF3IP3']","['CD3E', 'CD8A', 'CD2', 'GZMA', 'TRAC']",5,10,0.5,14.25838146,14.25838146,1,cluster_3,gpt-5.2,text_only,run_4
+Natural killer (NK) cell,"['KLRD1', 'KLRK1', 'KLRC1', 'KLRC2', 'PRF1', 'GZMB']","['NCR1', 'FCGR3A', 'KLRF1', 'FGFBP2']",6,10,0.6,10.82148663,5.410743316,2,cluster_3,gpt-5.2,text_only,run_4
+Regulatory T cell (Treg),"['FOXP3', 'IL2RA', 'CTLA4', 'TIGIT', 'TNFRSF18', 'IKZF2', 'CCR4', 'PDCD1', 'LAG3']",['CCR8'],9,10,0.9,9.037632333,3.012544111,3,cluster_3,gpt-5.2,text_only,run_4
+Memory/naive-like T cell (CCR7+ TCF7+),"['TCF7', 'SELL', 'S1PR1', 'SATB1']","['CCR7', 'LEF1', 'IL7R', 'BACH2', 'MAL', 'HNRNPLL']",4,10,0.4,6.073538303,1.518384576,4,cluster_3,gpt-5.2,text_only,run_4
+MAIT-like innate-like T cell,"['CXCR6', 'IL18R1', 'IL18RAP', 'KLRB1', 'GZMK', 'EOMES', 'TBX21', 'ADORA2A']","['RUNX3', 'S1PR5']",8,10,0.8,7.173351109,1.434670222,5,cluster_3,gpt-5.2,text_only,run_4
+Melanocyte,"['MITF', 'DCT', 'MC1R', 'SOX10', 'TSPAN10']","['MAGEC1', 'LURAP1', 'LAMC2', 'CLIC3', 'PNPLA1']",5,10,0.5,34.26041946,34.26041946,1,cluster_1,gpt-4.1,img_and_text,run_4
+Keratinocyte,"['CDH1', 'MC1R', 'GJB1']","['CLDN7', 'MUC1', 'KCNQ1', 'MAP3K14', 'CEACAM1', 'HPSE', 'FBXO33']",3,10,0.3,30.40723546,15.20361773,2,cluster_1,gpt-4.1,img_and_text,run_4
+Eccrine Sweat Gland Cell,[],"['SLITRK5', 'SLC16A9', 'PROM1', 'ABCC12', 'CYP2D6', 'FGFR4', 'KCNH1', 'ENKUR', 'TGM3', 'SCARB1']",0,10,0,,,3,cluster_1,gpt-4.1,img_and_text,run_4
+Naevus (Benign Melanocytic Tumor) Cell,"['MC1R', 'MITF']","['MAGEA1', 'PAX3', 'CD44', 'TPP', 'SOX2', 'ASCL1', 'CDCP1', 'FOLR2']",2,10,0.2,33.60869694,8.402174234,4,cluster_1,gpt-4.1,img_and_text,run_4
+Merkel Cell,"['SYP', 'GABRA3', 'MAPT']","['KCNQ4', 'SNAP25', 'CBLN1', 'SOX5', 'NEFH', 'CHRM3', 'RSPO3']",3,10,0.3,6.520554304,1.304110861,5,cluster_1,gpt-4.1,img_and_text,run_4
+Epidermal Keratinocyte,[],"['KCNQ1', 'ADGRG5', 'PRRG2', 'STAB1', 'CYP27B1', 'IGSF8', 'LRBA', 'ZSWIM6', 'CCRL2', 'TRIM21']",0,10,0,,,1,cluster_11,gpt-4o,img_and_text,run_4
+Melanocyte,[],"['GPR34', 'CYP2J2', 'ZFP57', 'NLRP3', 'FCER1A', 'CD1B', 'LPXN', 'RIPK3', 'LILRA6', 'TGFA']",0,10,0,,,2,cluster_11,gpt-4o,img_and_text,run_4
+Fibroblast,[],"['FES', 'GPR135', 'NLRP11', 'PTGDR', 'CYP27A1', 'TRAF5', 'CD1C', 'SLAMF6', 'CCR4', 'SYNGR3']",0,10,0,,,3,cluster_11,gpt-4o,img_and_text,run_4
+Langerhans Cell,[],"['LILRB1', 'ITGAD', 'IL17D', 'CST7', 'KIR2DL1', 'SYK', 'CD209', 'CCR6', 'SIGLEC7', 'CLEC4D']",0,10,0,,,4,cluster_11,gpt-4o,img_and_text,run_4
+Merkel Cell,[],"['CUBN', 'CD8B', 'BFSP1', 'STX11', 'IL1B', 'ATP6V1H', 'IL6R', 'FOXD2', 'ADCY2', 'FGFR4']",0,10,0,,,5,cluster_11,gpt-4o,img_and_text,run_4
+Melanocyte / melanocytic lineage cell,"['MITF', 'MC1R', 'DCT', 'EDNRB']","['MLANA', 'TRPM1', 'MELTF', 'MLPH', 'PAX3', 'PRAME']",4,10,0.4,42.5553031,42.5553031,1,cluster_1,gpt-5.2,text_only,run_4
+Schwann cell / peripheral glial cell,"['SOX10', 'MPZ', 'GJB1', 'PTPRZ1', 'BCAN']","['SLC6A1', 'KCNJ10', 'TRPV4', 'SCN8A', 'PLP1']",5,10,0.5,26.57702103,13.28851051,2,cluster_1,gpt-5.2,text_only,run_4
+Keratinocyte (basal/epithelial program),"['CDH1', 'ITGA3', 'MET']","['CLDN7', 'LAMC2', 'RIPK4', 'TMPRSS13', 'TGFA', 'CDCP1', 'TRPS1']",3,10,0.3,53.76910146,17.92303382,3,cluster_1,gpt-5.2,text_only,run_4
+Skin-resident macrophage (CD163/VSIG4/MERTK axis),[],"['CD163', 'VSIG4', 'MERTK', 'MARCO', 'C5AR1', 'SIGLEC1', 'CSF1R', 'LILRB4', 'FOLR2', 'CHIT1']",0,10,0,,,4,cluster_1,gpt-5.2,text_only,run_4
+Cytotoxic T/NK-like lymphocyte,['FGFBP2'],"['CD3E', 'CD3G', 'CD8A', 'CD8B', 'PRF1', 'GZMB', 'NCR1', 'KLRD1', 'TRDC']",1,10,0.1,10.10333252,2.020666504,5,cluster_1,gpt-5.2,text_only,run_4
+Melanocyte,['MC1R'],"['MLANA', 'ERBB3', 'ATP1A1', 'LAPTM4B', 'CD59', 'ADGRG1', 'EEF1G', 'FBL', 'S100A1']",1,10,0.1,16.5743618,16.5743618,1,cluster_1,gpt-4.1,text_only,run_4
+Cytotoxic T Cell,[],"['CD3E', 'CD2', 'GZMA', 'CD8A', 'CD96', 'IL2RG', 'GIMAP4', 'IKZF1', 'ITGAL', 'NOTCH2NLA']",0,10,0,,,2,cluster_1,gpt-4.1,text_only,run_4
+Skin Macrophage,[],"['CD14', 'CYBB', 'MRC1', 'FCGR2A', 'CTSC', 'CD68', 'GRN', 'LIPA', 'TNFRSF14', 'VGF']",0,10,0,,,3,cluster_1,gpt-4.1,text_only,run_4
+Skin Fibroblast-like Progenitor,[],"['LAPTM4B', 'EEF1G', 'FBL', 'S100A1', 'LDHA', 'PABPC1L', 'AKT2', 'CD44', 'CDK2', 'MLPH']",0,10,0,,,4,cluster_1,gpt-4.1,text_only,run_4
+Undifferentiated Neural Crest-like Cell,['SOX10'],"['ADGRG1', 'S100A1', 'FBL', 'EGR2', 'AKT2', 'CD44', 'MIAT', 'EEF1G', 'LDHA']",1,10,0.1,56.58659744,11.31731949,5,cluster_1,gpt-4.1,text_only,run_4
+Melanocyte,"['MITF', 'SOX10', 'MC1R', 'DCT', 'CDH3']","['TRPM1', 'MLPH', 'MELTF', 'PRAME', 'CLIC3']",5,10,0.5,31.19999809,31.19999809,1,cluster_2,gpt-4.1,text_only,run_4
+Melanoma cell,[],"['AKT2', 'CDK2', 'BIRC7', 'NOTCH2NLA', 'GZMA', 'ERBB3', 'LDHA', 'LAPTM4B', 'ATP1A1', 'VGF']",0,10,0,,,2,cluster_2,gpt-4.1,text_only,run_4
+Melanocyte Progenitor/Stem-like cell,[],"['PABPC1L', 'NOTCH2NLA', 'FBL', 'EEF1G', 'CD59', 'BACE2', 'CYBB', 'FGR', 'PKIA', 'ADGRG1']",0,10,0,,,3,cluster_2,gpt-4.1,text_only,run_4
+Skin-derived non-immune progenitor cell,"['RIPK4', 'HEATR6', 'MC1R', 'CPEB1']","['CDK2', 'BIRC7', 'APEX2', 'CLDN7', 'ADGRG5', 'DISC1']",4,10,0.4,13.9557023,3.488925576,4,cluster_2,gpt-4.1,text_only,run_4
+Cutaneous tumor-initiating cell,[],"['AKT2', 'CDK2', 'BIRC7', 'PRAME', 'NOTCH2NLA', 'TRPM1', 'MLPH', 'PABPC1L', 'MELTF', 'PKIA']",0,10,0,,,5,cluster_2,gpt-4.1,text_only,run_4
+Cytotoxic T Lymphocyte (CD8+ T Cell),['ZAP70'],"['CD3E', 'CD8A', 'CD2', 'IL2RG', 'GZMA', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",1,10,0.1,16.24567413,16.24567413,1,cluster_3,gpt-4.1,text_only,run_4
+Helper T Cell (CD4+ T Cell),"['LCK', 'CTLA4', 'ICOS', 'ZAP70', 'CD27', 'IKZF3', 'BATF', 'CD28']","['IL21', 'LEF1']",8,10,0.8,16.47918224,8.239591122,2,cluster_3,gpt-4.1,text_only,run_4
+Gamma Delta T Cell,"['TRDC', 'CD247', 'GZMK', 'ITK', 'PRF1', 'RHOH', 'LAT', 'CD7']","['TRPM2', 'TRIB3']",8,10,0.8,14.20704621,4.73568207,3,cluster_3,gpt-4.1,text_only,run_4
+Natural Killer T Cell,"['CD3G', 'GZMH', 'NCR3', 'PRF1', 'IFNG', 'KLRK1', 'ITGAE', 'SELL', 'CD244']",['TNF'],9,10,0.9,11.01165454,2.752913634,4,cluster_3,gpt-4.1,text_only,run_4
+Plasmacytoid Dendritic Cell (pDC),"['IL2RB', 'CD84']","['BATF3', 'IRF8', 'SPIB', 'LILRB1', 'SIGLEC1', 'LAIR1', 'CLEC4C', 'IL3RA']",2,10,0.2,9.750608087,1.950121617,5,cluster_3,gpt-4.1,text_only,run_4
+Skin Monocyte-Derived Macrophage,['INPP5D'],"['ITGB2', 'CD14', 'MRC1', 'FCGR2A', 'CYBB', 'CTSC', 'CD4', 'GRN', 'CD68']",1,10,0.1,6.415723801,6.415723801,1,cluster_4,gpt-4.1,text_only,run_4
+Skin Plasmacytoid Dendritic Cell,"['TLR7', 'IRF8', 'IL1B', 'CD33', 'ITGAX', 'FCGR1A', 'VSIG4', 'LILRB4', 'LY75']",['CD101'],9,10,0.9,16.16001431,8.080007156,2,cluster_4,gpt-4.1,text_only,run_4
+Skin Non-classical Monocyte,"['VSIG4', 'ITGAM', 'FCN1', 'SLAMF8', 'CLEC4D', 'FPR2', 'MARCO', 'CD300E']","['CCR2', 'LBP']",8,10,0.8,13.49649003,4.49883001,3,cluster_4,gpt-4.1,text_only,run_4
+"Dermal Macrophage, M2-like Polarization","['MERTK', 'PPARG', 'CD163', 'SIGLEC1', 'TREM2', 'FOLR2', 'STAB1']","['MSR1', 'C1QA', 'ITGB7']",7,10,0.7,35.14582634,8.786456585,4,cluster_4,gpt-4.1,text_only,run_4
+Skin-resident Conventional Dendritic Cell,"['CLEC7A', 'CIITA']","['CD1C', 'LAMP3', 'CD1E', 'CCR7', 'HLA-DQA1', 'CD86', 'ICAM3', 'SPP1']",2,10,0.2,36.86768532,7.373537064,5,cluster_4,gpt-4.1,text_only,run_4
+Melanoma cells (MITF/MLANA+ melanocytic tumor),"['MITF', 'DCT', 'SOX10', 'MC1R', 'EDNRB']","['MLANA', 'PMEL', 'PAX3', 'MAGEA1', 'MAGEC2']",5,10,0.5,45.36156197,45.36156197,1,cluster_1,gpt-5.2,img_and_text,run_4
+Keratinocytes / epithelial tumor cells (basaloid/squamoid-like),['CDH1'],"['EPCAM', 'KRT5', 'KRT14', 'KRT15', 'KRT17', 'TP63', 'CLDN7', 'LAMC2', 'RIPK4']",1,10,0.1,58.71092224,29.35546112,2,cluster_1,gpt-5.2,img_and_text,run_4
+Dermal fibroblasts / myofibroblasts (CAF-like),[],"['COL1A1', 'COL1A2', 'COL3A1', 'DCN', 'LUM', 'TAGLN', 'ACTA2', 'PDGFRB', 'FAP', 'MYL9']",0,10,0,,,3,cluster_1,gpt-5.2,img_and_text,run_4
+Endothelial cells (blood/lymphatic vascular lining),[],"['PECAM1', 'VWF', 'KDR', 'EMCN', 'ESAM', 'RAMP2', 'PLVAP', 'CD34', 'CLEC4M', 'ESM1']",0,10,0,,,4,cluster_1,gpt-5.2,img_and_text,run_4
+Melanophages / tissue macrophages with pigment handling,[],"['CSF1R', 'SPI1', 'FCGR1A', 'MARCO', 'MERTK', 'TREM2', 'C5AR1', 'SIGLEC1', 'FOLR2', 'CHIT1']",0,10,0,,,5,cluster_1,gpt-5.2,img_and_text,run_4
+Cytotoxic T cell,"['CD8B', 'GZMB', 'PRF1', 'ITGAL', 'ZAP70', 'KLRG1', 'JAK3', 'EOMES', 'CD247']",['PTGER4'],9,10,0.9,12.91614935,12.91614935,1,cluster_3,gpt-4o,img_and_text,run_3
+T helper cell,"['CD5', 'CD7', 'APOBEC3G', 'ICOS']","['CD4', 'IL2RA', 'STAT3', 'IL7', 'RORC', 'MAF']",4,10,0.4,11.5728848,5.786442399,2,cluster_3,gpt-4o,img_and_text,run_3
+Natural killer cell,"['KLRB1', 'KLRK1', 'GZMH', 'PRF1']","['NCF2', 'IL18RAP', 'NCR3', 'IFI30', 'CD94', 'NKG7']",4,10,0.4,13.17309701,4.391032338,3,cluster_3,gpt-4o,img_and_text,run_3
+Regulatory T cell,"['FOXP3', 'TCF7', 'IKZF2', 'CTLA4']","['CD4', 'IL2RA', 'GITR', 'IL10', 'STAT5B', 'CD62L']",4,10,0.4,8.951935768,2.237983942,4,cluster_3,gpt-4o,img_and_text,run_3
+Dendritic cell,['IFNG'],"['ITGAX', 'CD80', 'CD86', 'HLA-DRA', 'IL12B', 'CCR7', 'CD40', 'FCGR2A', 'NFKB2']",1,10,0.1,4.46857214,0.893714428,5,cluster_3,gpt-4o,img_and_text,run_3
+Cytotoxic T lymphocyte (CD8+ T cell),"['CD8B', 'CD3G', 'GZMB', 'PRF1', 'ZAP70', 'CD5', 'ITK', 'CD247', 'TCF7', 'TBX21']",[],10,10,1,11.63277383,11.63277383,1,cluster_3,gpt-4.1,img_and_text,run_3
+Helper T lymphocyte (CD4+ T cell),"['CD6', 'ICOS', 'CD28', 'CTLA4', 'CD40LG', 'CD27', 'BATF', 'IKZF2']","['IL7', 'TCF7L2']",8,10,0.8,9.457418799,4.7287094,2,cluster_3,gpt-4.1,img_and_text,run_3
+Natural Killer T cell (NKT cell),"['KLRK1', 'TRDC', 'GZMH', 'SLAMF6', 'CRTAM', 'EOMES']","['NCR3', 'CD244', 'CD160', 'CD1D']",6,10,0.6,12.26629349,4.088764495,3,cluster_3,gpt-4.1,img_and_text,run_3
+Memory T lymphocyte,"['SELL', 'CD7', 'CXCR3', 'CD226', 'BCL2', 'STAT4']","['IL7R', 'CD84', 'S1PR1', 'TCIM']",6,10,0.6,7.150093953,1.787523488,4,cluster_3,gpt-4.1,img_and_text,run_3
+Activated cytotoxic T cell,"['FASLG', 'IFNG', 'CASP8', 'SLAMF1', 'GZMK', 'SIRPG', 'FCRL3', 'LAMP3']","['CD70', 'CD96']",8,10,0.8,8.161787212,1.632357442,5,cluster_3,gpt-4.1,img_and_text,run_3
+Fibroblast,['LOXL2'],"['POSTN', 'COL5A1', 'COL5A2', 'CTHRC1', 'FSTL1', 'THY1', 'PDGFRB', 'SERPINH1', 'TGFB1']",1,10,0.1,21.26403809,21.26403809,1,cluster_8,gpt-4o,text_only,run_3
+Myofibroblast,"['PDGFRL', 'SERPINE1']","['AEBP1', 'THY1', 'ACTA2', 'MYH9', 'LIMK1', 'RHBDF1', 'FHL3', 'SRPX']",2,10,0.2,11.94696045,5.973480225,2,cluster_8,gpt-4o,text_only,run_3
+Mesenchymal Stem Cell,"['COL10A1', 'VCAM1', 'LOX', 'PDPN']","['CXCL12', 'ITGA5', 'CD44', 'FN1', 'S100A4', 'ENG']",4,10,0.4,20.62975693,6.876585642,3,cluster_8,gpt-4o,text_only,run_3
+Osteoblast,"['MMP13', 'ALPL']","['FSTL1', 'COL5A1', 'BGLAP', 'SPARC', 'MDK', 'ANXA2', 'IGF1', 'FGF2']",2,10,0.2,16.5442605,4.136065125,4,cluster_8,gpt-4o,text_only,run_3
+Chondrocyte,['COL11A1'],"['COL5A1', 'ACAN', 'COMP', 'SOX9', 'MATN1', 'TNMD', 'CHD2', 'BMP2', 'HAPLN1']",1,10,0.1,38.2469902,7.649398041,5,cluster_8,gpt-4o,text_only,run_3
+CD8+ cytotoxic T cell,"['CD8B', 'PRF1', 'GZMB', 'GZMH', 'KLRD1', 'CXCR3', 'KLRK1', 'ZAP70', 'LCK']",['NCR3'],9,10,0.9,13.35033973,13.35033973,1,cluster_3,gpt-5.2,img_and_text,run_3
+Natural killer (NK) cell,"['KLRC1', 'KLRC2', 'CST7', 'XCL2']","['SIGLEC7', 'S1PR5', 'FCER1G', 'FPR1', 'FPR2', 'ADGRG5']",4,10,0.4,5.241782129,2.620891064,2,cluster_3,gpt-5.2,img_and_text,run_3
+Regulatory T cell (Treg),"['FOXP3', 'CTLA4', 'TIGIT', 'IKZF2', 'LAG3', 'TNFRSF9']","['IL2RA', 'TNFRSF18', 'CCR8', 'IL10']",6,10,0.6,10.88663292,3.62887764,3,cluster_3,gpt-5.2,img_and_text,run_3
+Gamma delta T cell,"['TRDC', 'CD247', 'CD3G', 'TRAF3IP3', 'THEMIS', 'RHOH', 'ITK']","['TXK', 'GIMAP5', 'GIMAP8']",7,10,0.7,12.55451802,3.138629505,4,cluster_3,gpt-5.2,img_and_text,run_3
+T follicular helper-like / activated helper T cell,"['ICOS', 'CCR4', 'CD40LG', 'CD27', 'CD28', 'SLAMF6']","['CXCL13', 'BCL6', 'CCR6', 'TOX2']",6,10,0.6,8.941233317,1.788246663,5,cluster_3,gpt-5.2,img_and_text,run_3
+"Activated dermal fibroblast / myofibroblast (ECM-remodeling, POSTN+)","['DPT', 'FMOD', 'LOX']","['POSTN', 'CTHRC1', 'FSTL1', 'COL5A1', 'COL5A2', 'AEBP1', 'THY1']",3,10,0.3,29.8668232,29.8668232,1,cluster_8,gpt-5.2,text_only,run_3
+Perivascular fibroblast / adventitial stromal cell (CXCL12-high niche cell),"['ACKR3', 'VCAM1', 'RSPO3', 'PDGFRA', 'GREM1']","['CXCL12', 'PI16', 'AOC3', 'ANGPT1', 'ENPEP']",5,10,0.5,14.65551605,7.327758026,2,cluster_8,gpt-5.2,text_only,run_3
+Dermal pericyte / vascular smooth muscle-like mural cell,['MYLK'],"['PDGFRB', 'RGS5', 'NOTCH3', 'ABCC9', 'KCNJ8', 'SMTN', 'MCAM', 'PROCR', 'EDNRA']",1,10,0.1,11.85705566,3.952351888,3,cluster_8,gpt-5.2,text_only,run_3
+Monocyte-derived macrophage (CD14/FCGR/C1Q-lineage inflammatory phagocyte),[],"['CD14', 'FCGR1A', 'FCGR2A', 'CYBB', 'ITGB2', 'CD68', 'CSF1R', 'C3AR1', 'FPR1', 'LIPA']",0,10,0,,,4,cluster_8,gpt-5.2,text_only,run_3
+Cytotoxic T / NK-like lymphocyte,[],"['CD3E', 'CD2', 'CD8A', 'PRF1', 'GZMB', 'GZMH', 'KLRD1', 'KLRK1', 'TRAC', 'NCR3']",0,10,0,,,5,cluster_8,gpt-5.2,text_only,run_3
+Dermal macrophage (CD163+ / MRC1+; alternatively activated macrophage),"['CD163', 'FOLR2', 'VSIG4', 'MERTK', 'STAB1', 'LILRB4', 'CSF1R', 'CPVL']","['MRC1', 'C1RL']",8,10,0.8,31.3386631,31.3386631,1,cluster_4,gpt-5.2,img_and_text,run_3
+Inflammatory monocyte (CD14+ FCGR2A+),"['FCN1', 'CCR2', 'LILRB3', 'CLEC12A', 'CSF3R', 'FPR1', 'AOAH', 'TICAM2']","['S100A8', 'S100A9']",8,10,0.8,14.4132885,7.206644252,2,cluster_4,gpt-5.2,img_and_text,run_3
+Monocyte-derived dendritic cell / inflammatory DC (CD1C-related myeloid APC),"['CLEC10A', 'CIITA', 'CD80', 'CD86', 'ICOSLG']","['CD1C', 'CD1E', 'FCER1A', 'LAMP3', 'CCR7']",5,10,0.5,16.95489149,5.651630497,3,cluster_4,gpt-5.2,img_and_text,run_3
+Conventional dendritic cell type 1 (cDC1; cross-presenting DC),"['IRF8', 'ITGAX', 'WDFY4']","['BATF3', 'XCR1', 'CLEC9A', 'CCR7L', 'TLR3', 'CADM1', 'DNASE1L3']",3,10,0.3,13.90193351,3.475483378,4,cluster_4,gpt-5.2,img_and_text,run_3
+Dermal monocyte/macrophage lineage with oxidative burst (CYBB/NCF complex-high; 'activated phagocyte'),"['NCF2', 'NCF4', 'C5AR1', 'FPR2', 'CLEC7A', 'TREM2', 'SIGLEC1', 'MARCO', 'HCK']",['INPP5D'],9,10,0.9,23.14885145,4.62977029,5,cluster_4,gpt-5.2,img_and_text,run_3
+Myofibroblast,"['FMOD', 'FAP', 'TGFB1I1', 'FBLN2', 'LOXL1', 'COL11A1']","['ACTA2', 'ITGA5', 'PDGFA', 'FN1']",6,10,0.6,26.41988683,26.41988683,1,cluster_8,gpt-4.1,img_and_text,run_3
+Fibroblast,"['PDGFRA', 'DPT', 'FBLN5', 'LOX', 'CCN2', 'CCN1', 'MFAP5', 'SMOC2', 'RBMS3', 'VCAM1']",[],10,10,1,20.39347944,10.19673972,2,cluster_8,gpt-4.1,img_and_text,run_3
+Perivascular Stromal Cell,"['PDGFRL', 'JAM3', 'FBLN2', 'CD248', 'EDIL3']","['RGS5', 'NG2', 'SMTN', 'ANGPT2', 'LGR5']",5,10,0.5,11.84315424,3.94771808,3,cluster_8,gpt-4.1,img_and_text,run_3
+Mesenchymal Progenitor Cell,"['MSC', 'SULF2', 'ALPL']","['CD105', 'LEPR', 'NTN4', 'CD90', 'SERPINH1', 'LBH', 'SMAD7']",3,10,0.3,12.17320935,3.043302337,4,cluster_8,gpt-4.1,img_and_text,run_3
+Activated Fibroblast (Inflammatory Phenotype),"['IL1R1', 'FAP', 'PLAU', 'MMP11']","['CCL8', 'IL6', 'PTGS2', 'PTX3', 'TNFSF13', 'IL10RA']",4,10,0.4,21.03248811,4.206497622,5,cluster_8,gpt-4.1,img_and_text,run_3
+Macrophage,"['CD163', 'FUT4', 'SIGLEC1', 'VSIG4', 'MARCO', 'CLEC5A', 'ITGAX', 'CSF1R', 'TLR4']",['MS4A1'],9,10,0.9,30.07626634,30.07626634,1,cluster_4,gpt-4o,img_and_text,run_3
+Monocyte,"['CCR2', 'CD33', 'ITGAM', 'TLR2', 'FPR1']","['CD14', 'SELL', 'CX3CR1', 'ADGRE1', 'S1PR3']",5,10,0.5,19.06660128,9.533300638,2,cluster_4,gpt-4o,img_and_text,run_3
+Dendritic Cell,"['CD86', 'CD209', 'CLEC4A', 'TICAM2', 'CD40']","['LAMP3', 'CCR7', 'FCER1A', 'CCR6', 'ITGAE']",5,10,0.5,15.74563828,5.248546092,3,cluster_4,gpt-4o,img_and_text,run_3
+Mast Cell,"['ACE', 'FES', 'ADGRE2']","['KITLG', 'IL1R1', 'IL18R1', 'IL4R', 'MAOB', 'PTGER2', 'CD200R1']",3,10,0.3,11.5066824,2.876670599,4,cluster_4,gpt-4o,img_and_text,run_3
+Fibroblast,['MMP9'],"['PDPN', 'COL4A3', 'VCAM1', 'THBS2', 'SPARC', 'TGFB1', 'FN1', 'POSTN', 'LOXL1']",1,10,0.1,16.61408424,3.322816849,5,cluster_4,gpt-4o,img_and_text,run_3
+Fibroblast,[],"['COL4A1', 'COL4A2', 'COL18A1', 'THY1', 'PDGFRB', 'NOTCH3', 'TFPI', 'MYH9', 'EPAS1', 'PDGFRA']",0,10,0,,,1,cluster_14,gpt-4o,text_only,run_3
+Pericyte,"['ANGPT2', 'JAG1']","['PDGFRB', 'NOTCH3', 'EPAS1', 'ADAM12', 'VEGFC', 'CXCR6', 'EFNB2', 'VEGFA']",2,10,0.2,17.42068052,8.710340261,2,cluster_14,gpt-4o,text_only,run_3
+Myofibroblast,[],"['MYH9', 'ACTA2', 'TGFB1', 'LUM', 'POSTN', 'EDIL3', 'ITGB1', 'FAP', 'LOX', 'CCN2']",0,10,0,,,3,cluster_14,gpt-4o,text_only,run_3
+Mesenchymal Stem Cell,[],"['THY1', 'PDGFRL', 'CD44', 'ALCAM', 'MSX1', 'VCAM1', 'WNT5A', 'GREM1', 'COL11A1', 'NANOG']",0,10,0,,,4,cluster_14,gpt-4o,text_only,run_3
+Smooth Muscle Cell,['SMTN'],"['MYH9', 'ACTA2', 'TAGLN', 'VCAM1', 'FLNA', 'MYL9', 'MYH10', 'CNN1', 'DES']",1,10,0.1,8.310835838,1.662167168,5,cluster_14,gpt-4o,text_only,run_3
+Fibroblast,"['FBLN5', 'FMOD', 'HGF', 'IGFBP2', 'GREM1', 'PDGFRA', 'FAP']","['ENPP2', 'LUM', 'ITGA1']",7,10,0.7,17.9230767,17.9230767,1,cluster_8,gpt-4o,img_and_text,run_3
+T-cell,['ITGAL'],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'CCND2', 'IKZF1', 'SH2D1A']",1,10,0.1,22.92628479,22.92628479,1,cluster_3,gpt-4o,text_only,run_3
+Fibroblast,[],"['COL5A1', 'COL5A2', 'THBS1', 'AEBP1', 'THY1', 'PDGFRB', 'FAP', 'ITGA1', 'DPP4', 'VCAM1']",0,10,0,,,2,cluster_3,gpt-4o,text_only,run_3
+Dendritic cell,['CTLA4'],"['FCER1A', 'CD74', 'CLEC4A', 'ITGAX', 'IRF8', 'CD86', 'HLA-DRA', 'LILRB1', 'CCR7']",1,10,0.1,13.23844147,4.412813822,3,cluster_3,gpt-4o,text_only,run_3
+Macrophage,['CCR5'],"['CD14', 'CD68', 'FCGR2A', 'MSR1', 'ITGAM', 'MARCO', 'CD163', 'CSF1R', 'FCGR3A']",1,10,0.1,4.703480721,1.17587018,4,cluster_3,gpt-4o,text_only,run_3
+Endothelial cell,[],"['PECAM1', 'VWF', 'CD34', 'ICAM2', 'KDR', 'FLT1', 'CDH5', 'ESAM', 'NOS3', 'TEK']",0,10,0,,,5,cluster_3,gpt-4o,text_only,run_3
+Activated dermal fibroblast (POSTN+ myofibroblast / CAF-like),"['FAP', 'LRRC15', 'COL11A1', 'CCN2', 'ADAM12', 'LOXL2', 'PDPN', 'FBLN2']","['CEMIP2', 'DPP4']",8,10,0.8,28.95226836,28.95226836,1,cluster_8,gpt-5.2,img_and_text,run_3
+Dermal pericyte / vascular smooth muscle cell (mural cell),['MYLK'],"['RGS5', 'CSPG4', 'MCAM', 'ABCC9', 'KCNJ8', 'KCNMA1', 'KCNMB1', 'SMTN', 'EDNRA']",1,10,0.1,11.85705566,5.928527832,2,cluster_8,gpt-5.2,img_and_text,run_3
+Inflammatory monocyte / macrophage,[],"['FCGR1A', 'FCN1', 'CCR2', 'S100A8', 'S100A9', 'LILRB3', 'CSF1R', 'C5AR1', 'FPR1', 'ITGAM']",0,10,0,,,3,cluster_8,gpt-5.2,img_and_text,run_3
+Dermal dendritic cell (CD1C+ conventional DC2),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'BATF3', 'LAMP3', 'CIITA', 'CD80', 'CD86', 'CCR7']",0,10,0,,,4,cluster_8,gpt-5.2,img_and_text,run_3
+Cytotoxic T / NK cell,[],"['TRAC', 'CD3G', 'CD7', 'NKG7', 'KLRD1', 'PRF1', 'GZMB', 'GZMH', 'TRBC1', 'ZAP70']",0,10,0,,,5,cluster_8,gpt-5.2,img_and_text,run_3
+Macrophage,['NCF2'],"['FCGR2A', 'CYBB', 'CD14', 'MRC1', 'CD68', 'LIPA', 'ITGB2', 'CTSC', 'GRN']",1,10,0.1,24.52788734,24.52788734,1,cluster_4,gpt-4o,text_only,run_3
+Dendritic Cell,"['CD86', 'CLEC7A', 'CCR2', 'CD209', 'HCK', 'FGR', 'CSF2RA']","['FCGR2A', 'ITGB2', 'PRKCB']",7,10,0.7,18.34481321,9.172406605,2,cluster_4,gpt-4o,text_only,run_3
+Monocyte,"['FCGR1A', 'ITGAM', 'CCR1', 'TLR2', 'LILRB2', 'SIGLEC1', 'CD93', 'IL1B']","['CD14', 'CXCL13']",8,10,0.8,24.66423154,8.221410513,3,cluster_4,gpt-4o,text_only,run_3
+Neutrophil,"['TLR4', 'CSF3R', 'FPR1', 'MMP9']","['CYBB', 'ITGB2', 'RAI2', 'CXCR1', 'CXCR2', 'ELANE']",4,10,0.4,20.8019824,5.200495601,4,cluster_4,gpt-4o,text_only,run_3
+Fibroblast,['PLAU'],"['COL5A1', 'COL5A2', 'THY1', 'FAP', 'PDGFRA', 'FMOD', 'FBLN2', 'MMP13', 'POSTN']",1,10,0.1,14.94050026,2.988100052,5,cluster_4,gpt-4o,text_only,run_3
+Macrophage,"['CD163', 'VSIG4', 'FCGR1A', 'MERTK', 'CSF1R', 'CD86', 'SIGLEC1', 'MARCO']","['P2RY12', 'CD14']",8,10,0.8,30.68805408,30.68805408,1,cluster_4,gpt-4.1,img_and_text,run_3
+Monocyte-derived Dendritic Cell,"['CCR2', 'CD209', 'ITGAX', 'CLEC7A', 'CD80', 'PDCD1LG2', 'CD86']","['HLA-DRA', 'CD1C', 'CD101']",7,10,0.7,18.35636405,9.178182023,2,cluster_4,gpt-4.1,img_and_text,run_3
+Classical Monocyte,"['FCN1', 'CCR1', 'CD33', 'TLR4', 'CSF3R']","['CX3CR1', 'HLA-DRB1', 'SELL', 'S100A8', 'S100A9']",5,10,0.5,18.91777768,6.305925894,3,cluster_4,gpt-4.1,img_and_text,run_3
+Inflammatory Dendritic Cell,"['CD86', 'SLAMF8', 'TLR2', 'SPI1', 'CD40', 'CD84']","['IDO1', 'CCR7', 'BATF3', 'CD1E']",6,10,0.6,19.82261554,4.955653886,4,cluster_4,gpt-4.1,img_and_text,run_3
+Dermal Histiocyte,"['CD163', 'FOLR2', 'SIGLEC11', 'SIRPB1', 'TREM2', 'CLEC4A']","['MRC2', 'APOBEC3G', 'SLIT3', 'PLXDC1']",6,10,0.6,22.61607003,4.523214006,5,cluster_4,gpt-4.1,img_and_text,run_3
+Dermal Fibroblast (ECM-remodeling subtype),['FMOD'],"['POSTN', 'COL5A1', 'COL5A2', 'AEBP1', 'CTHRC1', 'THY1', 'FSTL1', 'CXCL12', 'ELN']",1,10,0.1,33.56359482,33.56359482,1,cluster_8,gpt-4.1,text_only,run_3
+Myofibroblast (Activated Fibrotic Subtype),"['FAP', 'LOX']","['CTSK', 'THBS1', 'CCDC80', 'COMP', 'SERPINH1', 'PDGFRB', 'ITGB2', 'TGFBI']",2,10,0.2,24.54860878,12.27430439,2,cluster_8,gpt-4.1,text_only,run_3
+Mesenchymal Stromal Cell (MSC-like subpopulation),['MMP13'],"['IL6', 'MRC1', 'GRN', 'CTSC', 'LIPA', 'SLCO2B1', 'FCGR2A', 'TNFRSF1B', 'LPXN']",1,10,0.1,20.22484016,6.741613388,3,cluster_8,gpt-4.1,text_only,run_3
+Perivascular Fibroblast (Vascular-associated subtype),"['ANGPTL2', 'SERPINE1', 'VCAM1']","['COL4A1', 'COL4A2', 'PDGFRB', 'NOTCH3', 'TFPI', 'MYH9', 'EPAS1']",3,10,0.3,17.94086488,4.48521622,4,cluster_8,gpt-4.1,text_only,run_3
+Fibroblast-derived Pro-inflammatory Macrophage-like Cell,[],"['CD14', 'CD68', 'CYBB', 'HIF1A', 'FCGR2A', 'IL2RG', 'GRN', 'CD3E', 'CD8A', 'CD2']",0,10,0,,,5,cluster_8,gpt-4.1,text_only,run_3
+Dermal Fibroblast,['SMOC2'],"['COL5A1', 'COL5A2', 'AEBP1', 'THBS1', 'CCDC80', 'THY1', 'IL6', 'CTSK', 'COMP']",1,10,0.1,46.45693207,46.45693207,1,cluster_17,gpt-4.1,text_only,run_3
+Myofibroblast,[],"['POSTN', 'CXCL12', 'CTHRC1', 'FSTL1', 'SERPINH1', 'PDGFRB', 'NOTCH3', 'TFPI', 'MYH9', 'EPAS1']",0,10,0,,,2,cluster_17,gpt-4.1,text_only,run_3
+Macrophage/Monocyte,[],"['CD14', 'MRC1', 'GRN', 'CTSC', 'LIPA', 'ITGB2', 'CD68', 'SLCO2B1', 'FCGR2A', 'CYBB']",0,10,0,,,3,cluster_17,gpt-4.1,text_only,run_3
+Endothelial Cell,['SERPINA5'],"['COL4A1', 'COL4A2', 'COL18A1', 'PDGFRB', 'NOTCH3', 'SERPINH1', 'TFPI', 'MYH9', 'EPAS1']",1,10,0.1,4.642682552,1.160670638,4,cluster_17,gpt-4.1,text_only,run_3
+T Lymphocyte,[],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'CCND2', 'IKZF1', 'SH2D1A', 'IKZF3']",0,10,0,,,5,cluster_17,gpt-4.1,text_only,run_3
+Dermal Pericyte,['JAM3'],"['COL4A1', 'COL4A2', 'COL18A1', 'PDGFRB', 'NOTCH3', 'EPAS1', 'MYH9', 'THY1', 'TFPI']",1,10,0.1,3.957782269,3.957782269,1,cluster_14,gpt-4.1,text_only,run_3
+Fibroblast (Adventitial subtype),[],"['COL5A1', 'COL5A2', 'AEBP1', 'THBS1', 'CCDC80', 'POSTN', 'CXCL12', 'CTSK', 'COMP', 'FSTL1']",0,10,0,,,2,cluster_14,gpt-4.1,text_only,run_3
+Monocyte-derived Macrophage,[],"['FCGR2A', 'CYBB', 'CD14', 'MRC1', 'GRN', 'CTSC', 'LIPA', 'ITGB2', 'CD68', 'SLCO2B1']",0,10,0,,,3,cluster_14,gpt-4.1,text_only,run_3
+T Lymphocyte (Activated Cytotoxic subtype),[],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'CCND2', 'IKZF1', 'SH2D1A', 'IKZF3']",0,10,0,,,4,cluster_14,gpt-4.1,text_only,run_3
+Chondrocyte-like Mesenchymal Cell,[],"['SERPINH1', 'CCDC80', 'HIF1A', 'AEBP1', 'CTHRC1', 'FSTL1', 'COMP', 'CTSK', 'THY1', 'COL5A2']",0,10,0,,,5,cluster_14,gpt-4.1,text_only,run_3
+Perivascular Fibroblast,"['RGS5', 'JAM3', 'ACVRL1']","['ACE', 'SULF2', 'PDGFD', 'FBLN2', 'CCN2', 'MFAP5', 'COL23A1']",3,10,0.3,7.539215406,7.539215406,1,cluster_14,gpt-4.1,img_and_text,run_3
+Vascular Smooth Muscle Cell (vSMC),"['MYLK', 'CNTNAP1', 'VCL', 'SMTN']","['TAGLN', 'LOXL1', 'SPON1', 'ABI3BP', 'FBLN5', 'NEXN']",4,10,0.4,10.79236174,5.396180868,2,cluster_14,gpt-4.1,img_and_text,run_3
+Pericyte,"['ITGA1', 'ANGPT2', 'PALLD']","['FAP', 'NRP1', 'RAPGEF6', 'SULF1', 'GLDN', 'RGS4', 'LPAR1']",3,10,0.3,10.66009665,3.553365548,3,cluster_14,gpt-4.1,img_and_text,run_3
+Vascular Endothelial Cell,['EGFL6'],"['ICAM3', 'PECAM1', 'VWF', 'PDGFRL', 'CDH5', 'ANGPTL2', 'ESAM', 'VCAM1', 'THBD']",1,10,0.1,5.143194675,1.285798669,4,cluster_14,gpt-4.1,img_and_text,run_3
+Adventitial Fibroblast,[],"['PI16', 'FMOD', 'MKX', 'DPT', 'CEMIP2', 'NOX4', 'COL11A1', 'FBLN2', 'TCF7L2', 'PLAGL1']",0,10,0,,,5,cluster_14,gpt-4.1,img_and_text,run_3
+Fibroblast,['SULF2'],"['PTGDR', 'RASSF5', 'CD163', 'MAP1A', 'SH2D3C', 'SERPINB9', 'KCNJ2', 'IL2RA', 'CLEC6A']",1,10,0.1,17.89867973,17.89867973,1,cluster_17,gpt-4o,img_and_text,run_3
+Macrophage,"['ADAMTS4', 'PLA2R1', 'IGF2']","['RIPK3', 'CXCR6', 'TLR2', 'GZMB', 'C5AR1', 'CCR6', 'GZMH']",3,10,0.3,12.04305458,6.02152729,2,cluster_17,gpt-4o,img_and_text,run_3
+Endothelial Cell,"['JAM3', 'VCAM1', 'CCBE1', 'PTGES']","['FLYWCH1', 'SLFN5', 'EDRF1', 'BTLA', 'CX3CR1', 'RARBG5']",4,10,0.4,15.91906679,5.306355596,3,cluster_17,gpt-4o,img_and_text,run_3
+Smooth Muscle Cell,"['TMEM200A', 'CXCL2', 'COL10A1']","['IL21R', 'CLEC5A', 'CLEC12A', 'THY1', 'GZMK', 'PEG10', 'LPXN']",3,10,0.3,11.88021421,2.970053554,4,cluster_17,gpt-4o,img_and_text,run_3
+Fibrocyte,['LGR5'],"['VEGFC', 'TRIM21', 'KCNJ8', 'ZBP1', 'RASSF4', 'GZMH', 'PLA2G7', 'TNFSF8', 'IRF5']",1,10,0.1,16.71030235,3.342060471,5,cluster_17,gpt-4o,img_and_text,run_3
+Fibroblast,"['LIF', 'FMOD']","['COL5A1', 'COL5A2', 'THBS1', 'CCDC80', 'IL6', 'THY1', 'COMP', 'AEBP1']",2,10,0.2,26.53266978,26.53266978,1,cluster_17,gpt-4o,text_only,run_3
+Mesenchymal Stem Cell,"['LIF', 'PDGFRA', 'C1QTNF6', 'SULF2', 'FST']","['COL5A1', 'AEBP1', 'THY1', 'ITGA1', 'FN1']",5,10,0.5,23.52879553,11.76439776,2,cluster_17,gpt-4o,text_only,run_3
+Macrophage,[],"['THY1', 'IL6', 'CTSK', 'CD68', 'CD14', 'MRC1', 'FCGR2A', 'SLCO2B1', 'ITGAM', 'ITGA1']",0,10,0,,,3,cluster_17,gpt-4o,text_only,run_3
+Dendritic Cell,['C1QTNF6'],"['IL6', 'THY1', 'FCGR2A', 'ITGB2', 'CCL18', 'CD86', 'CLEC4A', 'IRF8', 'CCR7']",1,10,0.1,34.5689888,8.6422472,4,cluster_17,gpt-4o,text_only,run_3
+Smooth Muscle Cell,[],"['THBS1', 'IL6', 'COL5A2', 'FN1', 'ACTA2', 'MYH11', 'TAGLN', 'SM22', 'CNN1', 'MYOZ1']",0,10,0,,,5,cluster_17,gpt-4o,text_only,run_3
+Pericyte (vascular mural cell),"['RGS5', 'ABCC9', 'CD248', 'MYLK', 'KCNJ8', 'RERG']","['CSPG4', 'MCAM', 'PDGFRB', 'NOTCH3']",6,10,0.6,13.14957329,13.14957329,1,cluster_14,gpt-5.2,img_and_text,run_3
+Vascular endothelial cell (blood vessel endothelium),"['ACVRL1', 'CD93']","['PROCR', 'PECAM1', 'VWF', 'KDR', 'ENG', 'FLT1', 'JAM2', 'PLVAP']",2,10,0.2,5.587011099,2.793505549,2,cluster_14,gpt-5.2,img_and_text,run_3
+Vascular smooth muscle cell (arteriolar/venular SMC),"['SMTN', 'GUCY1A2', 'EDNRA', 'FHL1']","['ACTA2', 'TAGLN', 'MYH11', 'CNN1', 'CALD1', 'KCNMB1']",4,10,0.4,9.708392322,3.236130774,3,cluster_14,gpt-5.2,img_and_text,run_3
+Adventitial fibroblast / perivascular fibroblast,['APCDD1'],"['PI16', 'DPT', 'CD34', 'PDGFRA', 'COL14A1', 'LUM', 'DCN', 'C7', 'SFRP1']",1,10,0.1,7.584187031,1.896046758,4,cluster_14,gpt-5.2,img_and_text,run_3
+Lymphatic endothelial cell,"['ANGPT2', 'NTN4']","['PDPN', 'LYVE1', 'PROX1', 'FLT4', 'CCBE1', 'TBX1', 'FOXC2', 'C11orf44']",2,10,0.2,9.430852532,1.886170506,5,cluster_14,gpt-5.2,img_and_text,run_3
+Pericytes (vascular mural cells),"['RGS5', 'ABCC9', 'KCNJ8', 'MYLK', 'PDE5A']","['PDGFRB', 'NOTCH3', 'CSPG4', 'MCAM', 'TAGLN']",5,10,0.5,15.51620407,15.51620407,1,cluster_14,gpt-5.2,text_only,run_3
+Vascular endothelial cells (capillary/venous-like),"['ACVRL1', 'CD93']","['PROCR', 'THBD', 'KDR', 'PECAM1', 'VWF', 'ENG', 'RAMP2', 'APLNR']",2,10,0.2,5.587011099,2.793505549,2,cluster_14,gpt-5.2,text_only,run_3
+Vascular smooth muscle cells (arteriolar mural cells),"['SMTN', 'GUCY1A2', 'EDNRA']","['ACTA2', 'KCNMA1', 'KCNMB1', 'AGTR1', 'CALD1', 'MYH11', 'CNN1']",3,10,0.3,12.06008212,4.020027373,3,cluster_14,gpt-5.2,text_only,run_3
+Adventitial fibroblasts / perivascular stromal cells,[],"['PI16', 'DPP4', 'CXCL12', 'COL5A1', 'COL5A2', 'AEBP1', 'CCDC80', 'POSTN', 'LRRC15', 'FAP']",0,10,0,,,4,cluster_14,gpt-5.2,text_only,run_3
+Mesenchymal stromal cells (skin dermal MSC-like),['PRRX1'],"['TWIST1', 'TWIST2', 'RUNX2', 'ALPL', 'PDGFRA', 'SPON1', 'MFAP5', 'FBLN2', 'SFRP1']",1,10,0.1,9.517660141,1.903532028,5,cluster_14,gpt-5.2,text_only,run_3
+THY1+ dermal fibroblast (ECM-remodeling / inflammatory fibroblast),"['PI16', 'DPT', 'FBLN2', 'SOD3']","['COL5A1', 'COL5A2', 'AEBP1', 'CCDC80', 'COMP', 'THBS1']",4,10,0.4,26.09713584,26.09713584,1,cluster_17,gpt-5.2,text_only,run_3
+Perivascular smooth muscle cell / pericyte-like mural cell,['SMTN'],"['RGS5', 'PDGFRB', 'NOTCH3', 'CSPG4', 'MCAM', 'ABCC9', 'KCNJ8', 'MYLK', 'PDE5A']",1,10,0.1,3.381622314,1.690811157,2,cluster_17,gpt-5.2,text_only,run_3
+CXCL12+ dermal stromal fibroblast (adventitial/reticular-like),"['ACKR3', 'LTBP1', 'SFRP1', 'WNT2', 'GREM1', 'MFAP5']","['CXCL12', 'FSTL1', 'SERPINH1', 'C7']",6,10,0.6,21.43374443,7.144581477,3,cluster_17,gpt-5.2,text_only,run_3
+Monocyte-derived macrophage (phagocytic/innate immune),['C1RL'],"['FCGR2A', 'CYBB', 'CD14', 'MRC1', 'CD68', 'CSF1R', 'C3AR1', 'FPR2', 'TREM2']",1,10,0.1,21.44027901,5.360069752,4,cluster_17,gpt-5.2,text_only,run_3
+Cytotoxic T cell (CD8-like effector T/NK-like program),[],"['CD3E', 'CD2', 'CD8A', 'TRAC', 'TRBC1', 'LCK', 'ZAP70', 'PRF1', 'GZMB', 'KLRD1']",0,10,0,,,5,cluster_17,gpt-5.2,text_only,run_3
+Smooth Muscle Cells,"['SMTN', 'MYLK', 'SYNPO2']","['TAGLN', 'ACTA2', 'MYH11', 'DES', 'CNN1', 'ITGA7', 'ACTG2']",3,10,0.3,11.93033457,11.93033457,1,cluster_14,gpt-4o,img_and_text,run_3
+Fibroblasts,[],"['VIM', 'THY1', 'S100A4', 'FAP', 'POSTN', 'PDGFRA', 'PDGFRB', 'FN1', 'SPARC', 'MMP2']",0,10,0,,,2,cluster_14,gpt-4o,img_and_text,run_3
+Pericytes,"['RGS5', 'ANGPT2', 'S1PR1']","['PDGFRB', 'ACTA2', 'NOTCH3', 'CD146', 'CD13', 'DES', 'NG2']",3,10,0.3,10.43899655,3.479665518,3,cluster_14,gpt-4o,img_and_text,run_3
+Endothelial Cells,[],"['PECAM1', 'VEGFA', 'CDH5', 'VWF', 'CD34', 'KDR', 'TIE1', 'ESAM', 'TIE2', 'ENG']",0,10,0,,,4,cluster_14,gpt-4o,img_and_text,run_3
+Mesenchymal Stem Cells,[],"['CD105', 'NT5E', 'ENG', 'THY1', 'ITGB1', 'ALCAM', 'IL6', 'CD44', 'CXCL12', 'PDGFRB']",0,10,0,,,5,cluster_14,gpt-4o,img_and_text,run_3
+CD14+ inflammatory monocyte,"['FCN1', 'CCR2', 'LILRB3', 'CLEC5A', 'FPR1', 'AOAH', 'P2RY6', 'CSF3R']","['S100A8', 'S100A9']",8,10,0.8,14.29811826,14.29811826,1,cluster_4,gpt-5.2,text_only,run_3
+MRC1+ (CD206+) tissue macrophage / alternatively activated macrophage,"['CD163', 'MERTK', 'FOLR2', 'VSIG4', 'STAB1', 'SIGLEC1', 'COLEC12', 'CPVL', 'IL10RA']",['C1RL'],9,10,0.9,29.98201889,14.99100945,2,cluster_4,gpt-5.2,text_only,run_3
+Conventional dendritic cell (FCER1A/CD1C-like cDC2),"['CLEC10A', 'CIITA', 'CD80', 'CD86', 'ICOSLG']","['FCER1A', 'CD1C', 'CD1E', 'CCR7', 'LAMP3']",5,10,0.5,16.95489149,5.651630497,3,cluster_4,gpt-5.2,text_only,run_3
+CX3CR1+ mononuclear phagocyte (patrolling/skin macrophage-like),"['FCGR1A', 'CR1', 'C5AR1', 'PLCG2', 'SYK', 'HCK', 'FGR', 'LILRB2']","['CX3CR1', 'INPP5D']",8,10,0.8,15.64578003,3.911445007,4,cluster_4,gpt-5.2,text_only,run_3
+CLEC7A+ inflammatory macrophage / monocyte-derived macrophage,"['CLEC7A', 'TREM2', 'IRF8', 'IL1B', 'NLRP3', 'TLR2', 'TLR4']","['GBP5', 'TNF', 'ABCA7']",7,10,0.7,17.44500388,3.489000777,5,cluster_4,gpt-5.2,text_only,run_3
+THY1+ activated fibroblast (COL5A1/COL5A2-rich dermal fibroblast),"['DPP4', 'PI16', 'COL11A1', 'FAP', 'LRRC15', 'ADAMTS2', 'ADAM12', 'LOX', 'LTBP1', 'SFRP4']",[],10,10,1,29.54721758,29.54721758,1,cluster_17,gpt-5.2,img_and_text,run_3
+Perivascular mural cell (pericyte / vascular smooth muscle-like),"['SMTN', 'PDGFRL']","['RGS5', 'CSPG4', 'MCAM', 'ABCC9', 'KCNJ8', 'MYLK', 'KCNMB1', 'AOC3']",2,10,0.2,10.73343754,5.366718769,2,cluster_17,gpt-5.2,img_and_text,run_3
+Inflammatory monocyte / macrophage,['C1RL'],"['CSF1R', 'FCGR1A', 'C3AR1', 'LILRB4', 'FPR1', 'FCN1', 'CLEC12A', 'CCR2', 'SLC40A1']",1,10,0.1,21.44027901,7.146759669,3,cluster_17,gpt-5.2,img_and_text,run_3
+Conventional dendritic cell (cDC2-like),[],"['FCER1A', 'CD1C', 'CLEC10A', 'CD209', 'CIITA', 'CD80', 'CD86', 'LY75', 'CCR6', 'LAMP3']",0,10,0,,,4,cluster_17,gpt-5.2,img_and_text,run_3
+Cytotoxic T / NK-like lymphocyte,[],"['CD3G', 'CD247', 'TRAC', 'LCK', 'ZAP70', 'KLRD1', 'NCR3', 'PRF1', 'GZMB', 'TRBC1']",0,10,0,,,5,cluster_17,gpt-5.2,img_and_text,run_3
+CD8+ cytotoxic T cell,"['CD8B', 'PRF1', 'GZMB', 'GZMH', 'KLRD1', 'KLRK1', 'EOMES']","['NKG7', 'CX3CR1', 'FGFR1']",7,10,0.7,11.59844283,11.59844283,1,cluster_3,gpt-5.2,text_only,run_3
+Regulatory T cell (Treg),"['FOXP3', 'CTLA4', 'CCR4', 'TIGIT', 'LAG3', 'IKZF2']","['IL2RA', 'TNFRSF18', 'CCR8', 'IL10']",6,10,0.6,10.57455126,5.287275632,2,cluster_3,gpt-5.2,text_only,run_3
+Th1-polarized effector/memory CD4 T cell,"['TBX21', 'IFNG', 'CXCR3', 'STAT4', 'CCR5', 'TRAF1']","['IL12RB1', 'TNF', 'TXK', 'RUNX1']",6,10,0.6,5.429077625,1.809692542,3,cluster_3,gpt-5.2,text_only,run_3
+Gamma-delta T cell,"['TRDC', 'TRAF3IP3', 'THEMIS', 'LAT', 'LCK', 'ZAP70', 'ITK', 'PRKCQ', 'RHOH']",['TRAT1'],9,10,0.9,11.965335,2.99133375,4,cluster_3,gpt-5.2,text_only,run_3
+Natural killer (NK) cell,"['KLRC1', 'KLRC2', 'FASLG', 'CST7']","['SIGLEC7', 'NCR3', 'S1PR5', 'ADORA2A', 'SERPINB9', 'CD160']",4,10,0.4,6.479465246,1.295893049,5,cluster_3,gpt-5.2,text_only,run_3
+Cytotoxic CD8+ T Cell,['CD3G'],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'CCND2', 'IKZF1', 'SH2D1A']",1,10,0.1,20.60080338,20.60080338,1,cluster_3,gpt-4.1,text_only,run_3
+Fibroblast,[],"['COL5A2', 'COL5A1', 'COL4A1', 'COL4A2', 'COL18A1', 'CCDC80', 'THBS1', 'COMP', 'POSTN', 'AEBP1']",0,10,0,,,2,cluster_3,gpt-4.1,text_only,run_3
+Monocyte-derived Macrophage,[],"['CD14', 'MRC1', 'CD68', 'ITGB2', 'FCGR2A', 'CTSC', 'LIPA', 'GRN', 'SLCO2B1', 'SERPINH1']",0,10,0,,,3,cluster_3,gpt-4.1,text_only,run_3
+Vascular Smooth Muscle Cell/Pericyte,[],"['PDGFRB', 'NOTCH3', 'TFPI', 'MYH9', 'EPAS1', 'COL4A3', 'PDGFRL', 'TSC1', 'PDGFRA', 'MYO1F']",0,10,0,,,4,cluster_3,gpt-4.1,text_only,run_3
+Mesenchymal Stromal Cell,[],"['THY1', 'IL6', 'FSTL1', 'CTHRC1', 'CXCL12', 'FN1', 'COL23A1', 'LIF', 'LAMB1', 'DCN']",0,10,0,,,5,cluster_3,gpt-4.1,text_only,run_3
+Monocyte/Macrophage,['FUT4'],"['FCGR2A', 'CYBB', 'CD14', 'MRC1', 'GRN', 'CTSC', 'LIPA', 'ITGB2', 'CD68']",1,10,0.1,3.405022144,3.405022144,1,cluster_4,gpt-4.1,text_only,run_3
+Tissue-Resident Dendritic Cell (Immature/Monocyte-derived),"['CD33', 'FCGR1A', 'MARCO', 'CLEC7A', 'FOLR2', 'CD163', 'LILRB2', 'SIGLEC1', 'PLAU', 'SLAMF8']",[],10,10,1,23.97317719,11.9865886,2,cluster_4,gpt-4.1,text_only,run_3
+M2-polarized (anti-inflammatory) Macrophage,"['CD209', 'STAB1', 'VSIG4', 'CD163', 'CD302', 'FOLR2']","['MRC2', 'C1QTNF1', 'LILRA2', 'GPNMB']",6,10,0.6,31.27861516,10.42620505,3,cluster_4,gpt-4.1,text_only,run_3
+Inflammatory (M1-like) Macrophage,"['NCF2', 'HCK', 'CSF1R', 'FCGR1A', 'TLR2', 'ITGAX', 'CD86', 'IL1B', 'C5AR1']",['INPP5D'],9,10,0.9,23.59713883,5.899284707,4,cluster_4,gpt-4.1,text_only,run_3
+Classical Monocyte,"['CCR2', 'CSF3R', 'FCN1', 'CD93', 'ALOX5']","['SELL', 'S100A8', 'LYZ', 'CXCR1', 'CXCR2']",5,10,0.5,12.78947959,2.557895918,5,cluster_4,gpt-4.1,text_only,run_3
+Fibroblast (Activated/ECM-remodeling subtype),"['FMOD', 'DPT', 'SMOC2', 'FBLN2', 'MFAP5', 'FAP', 'MKX', 'LOXL2', 'ADAMTS2']",['TINAGL1'],9,10,0.9,30.05511438,30.05511438,1,cluster_17,gpt-4.1,img_and_text,run_3
+Myofibroblast,"['FHL1', 'SMTN', 'COL11A1', 'VCAM1']","['TAGLN', 'ACTA2', 'CNN1', 'FHL3', 'MYLK', 'ITGA5']",4,10,0.4,19.92653412,9.963267058,2,cluster_17,gpt-4.1,img_and_text,run_3
+Pericyte-like mural cell,"['PDGFRL', 'JAM3', 'VCL', 'ADAM12']","['RGS5', 'MYH9', 'NOTCH3', 'LAMB1', 'ANGPT2', 'NEXN']",4,10,0.4,16.95500755,5.651669184,3,cluster_17,gpt-4.1,img_and_text,run_3
+Mesenchymal stem/stromal cell (MSC-like),"['MSC', 'RUNX1T1', 'SULF2', 'MEIS1', 'GREM1']","['SPATA18', 'JAK2', 'LBH', 'PBX3', 'PPARG']",5,10,0.5,12.64759159,3.161897898,4,cluster_17,gpt-4.1,img_and_text,run_3
+Matrix-remodeling inflammatory fibroblast,"['IL1R1', 'TNFSF14', 'RELB', 'IL15RA']","['IL18BP', 'TLR2', 'NLRP3', 'CCL13', 'CCR1', 'TNFSF10A']",4,10,0.4,12.09669346,2.419338691,5,cluster_17,gpt-4.1,img_and_text,run_3
+Cytotoxic T Cell,"['CD247', 'TBX21', 'PRF1', 'GZMB', 'ZAP70', 'LCK', 'CD3G', 'STAT4', 'IFNG']",['IL18RAP'],9,10,0.9,12.38525679,12.38525679,1,cluster_3,gpt-4o,img_and_text,run_6
+Natural Killer Cell,"['KLRD1', 'GZMH', 'KLRK1', 'PRF1', 'SH2D1A', 'IKZF2', 'KLRB1']","['FCGR3A', 'NCAM1', 'NCR1']",7,10,0.7,12.57944325,6.289721625,2,cluster_3,gpt-4o,img_and_text,run_6
+Memory T Cell,"['SELL', 'CD28', 'FASLG', 'ICOS', 'PDCD1', 'BCL2']","['CCR7', 'CD4', 'TNFRSF4', 'IL7R']",6,10,0.6,6.743792693,2.247930898,3,cluster_3,gpt-4o,img_and_text,run_6
+Regulatory T Cell,"['CTLA4', 'IKZF2', 'LAG3']","['FOXP3', 'CD25', 'GITR', 'CD4', 'IL2RA', 'TNFRSF18', 'IKAROS']",3,10,0.3,10.77436384,2.693590959,4,cluster_3,gpt-4o,img_and_text,run_6
+Helper T Cell,"['STAT5B', 'CD40LG', 'TBX21']","['CD4', 'STAT5A', 'IL17RA', 'CXCR5', 'BCL6', 'IL21R', 'TNF']",3,10,0.3,3.943352779,0.788670556,5,cluster_3,gpt-4o,img_and_text,run_6
+CD8+ Cytotoxic T Lymphocyte,"['CD8B', 'LCK', 'PRF1', 'ZAP70', 'BATF', 'EOMES', 'TCF7', 'CD3G', 'RUNX3', 'LAT']",[],10,10,1,12.07892079,12.07892079,1,cluster_3,gpt-4.1,img_and_text,run_6
+CD4+ T Lymphocyte (Helper T cell),"['IL2RB', 'ICOS', 'CD28', 'LAG3', 'SELL', 'CTLA4', 'STAT5B']","['FOXP1', 'CD4', 'SATB1']",7,10,0.7,9.923143523,4.961571762,2,cluster_3,gpt-4.1,img_and_text,run_6
+NK T cell,"['KLRK1', 'IFNG', 'SH2D1A', 'GZMH', 'CRTAM', 'KLRD1']","['NCR1', 'TRIM21', 'FCGR3A', 'FGFBP2']",6,10,0.6,12.67300558,4.224335194,3,cluster_3,gpt-4.1,img_and_text,run_6
+"Activated T cell (Effector T cell, cycling)","['CD5', 'CD27', 'PDCD1', 'CD40LG', 'CD6', 'BTLA', 'CD247']","['CD69', 'CD84', 'IL7']",7,10,0.7,9.589469637,2.397367409,4,cluster_3,gpt-4.1,img_and_text,run_6
+Memory T cell,"['SELL', 'BCL2', 'FOXO1', 'LTA', 'CXCR3', 'SLAMF6']","['CCR7', 'CD62L', 'IL15RA', 'CD160']",6,10,0.6,6.403695345,1.280739069,5,cluster_3,gpt-4.1,img_and_text,run_6
+Macrophage (Inflammatory),[],"['SIGLEC1', 'CD163', 'VSIR', 'ITGAM', 'LY96', 'CD33', 'CD300E', 'CD36', 'TLR4', 'FCGR1A']",0,10,0,,,1,cluster_7,gpt-4.1,img_and_text,run_6
+Monocyte-derived Dendritic Cell,[],"['CD1C', 'CLEC9A', 'CD209', 'CD1E', 'FCGR3A', 'CD86', 'CD80', 'ITGAX', 'SLAMF8', 'LY75']",0,10,0,,,2,cluster_7,gpt-4.1,img_and_text,run_6
+Foam Cell,[],"['OLR1', 'LPL', 'CD36', 'PPARG', 'FABP3', 'SCARB1', 'ALOX5', 'PLA2G6', 'SLC40A1', 'APOBEC3G']",0,10,0,,,3,cluster_7,gpt-4.1,img_and_text,run_6
+Activated Neutrophil,[],"['IL1B', 'MMP9', 'FCGR3B', 'TLR2', 'SELL', 'CXCR1', 'S100A9', 'FPR2', 'S100A8', 'CD177']",0,10,0,,,4,cluster_7,gpt-4.1,img_and_text,run_6
+Inflammatory Fibroblast,[],"['COL1A1', 'PDGFB', 'FGFR2', 'TGFB1', 'CD90', 'PDPN', 'CDH11', 'POSTN', 'S100A4', 'MMP12']",0,10,0,,,5,cluster_7,gpt-4.1,img_and_text,run_6
+CD8+ cytotoxic T cell (CTL),"['CD8B', 'ZAP70', 'LCK', 'PRF1', 'GZMB', 'KLRD1', 'EOMES', 'RUNX3']","['FGFBP2', 'NCR1']",8,10,0.8,10.69868088,10.69868088,1,cluster_3,gpt-5.2,img_and_text,run_6
+Regulatory T cell (Treg),"['CTLA4', 'IKZF2', 'CCR4', 'ICOS', 'LAG3', 'TIGIT', 'BATF']","['IL2RA', 'CCR8', 'TNFRSF18']",7,10,0.7,9.960144384,4.980072192,2,cluster_3,gpt-5.2,img_and_text,run_6
+Memory/naive CD4+ T cell,"['TCF7', 'SELL', 'S1PR1', 'LEPROTL1', 'RHOH', 'ITGAL']","['CD4', 'IL7', 'CXCR4', 'SATB1']",6,10,0.6,8.184125026,2.728041675,3,cluster_3,gpt-5.2,img_and_text,run_6
+Natural killer (NK) cell,"['KLRK1', 'KLRC1', 'KLRC2', 'TRAF1']","['SIGLEC7', 'S1PR5', 'KLRF1', 'XCL2', 'CD244', 'CX3CR1']",4,10,0.4,8.423887193,2.105971798,4,cluster_3,gpt-5.2,img_and_text,run_6
+Conventional dendritic cell type 1 (cDC1),[],"['CLEC9A', 'BATF3', 'ITGAX', 'FLT3', 'CIITA', 'CCR7', 'CD83', 'IRF8', 'WDFY4', 'IDO1']",0,10,0,,,5,cluster_3,gpt-5.2,img_and_text,run_6
+Inflammatory monocytes (CD14+ FCGR2A+ TREM1+),[],"['FCN1', 'S100A8', 'S100A9', 'CCR2', 'IL1B', 'TLR4', 'LY96', 'LILRB3', 'CSF3R', 'CLEC5A']",0,10,0,,,1,cluster_7,gpt-5.2,img_and_text,run_6
+Monocyte-derived macrophages (lipid-associated / phagocytic),[],"['C3AR1', 'CSF1R', 'MERTK', 'MARCO', 'VSIG4', 'CD163', 'FOLR2', 'STAB1', 'SIGLEC1', 'LPL']",0,10,0,,,2,cluster_7,gpt-5.2,img_and_text,run_6
+Conventional dendritic cells type 2 (cDC2; CD1C+),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'CCR7', 'CD83', 'CIITA', 'CD86', 'ICOSLG', 'LAMP3']",0,10,0,,,3,cluster_7,gpt-5.2,img_and_text,run_6
+Neutrophils (activated/infiltrating),[],"['FCGR3B', 'FPR1', 'FPR2', 'MMP9', 'CXCR4', 'TBXAS1', 'ADAM8', 'SLC11A1', 'AQP9', 'NCF2']",0,10,0,,,4,cluster_7,gpt-5.2,img_and_text,run_6
+Natural killer (NK) cells / cytotoxic lymphocytes,[],"['NCR1', 'KLRD1', 'FCGR3A', 'PRF1', 'GZMB', 'FGFBP2', 'XCL2', 'TRDC', 'ZAP70', 'CST7']",0,10,0,,,5,cluster_7,gpt-5.2,img_and_text,run_6
+Neural Stem Cell,[],"['PTGS1', 'NT5C2', 'EGR2', 'STAT5B', 'CLEC9A', 'RFX1', 'FLT3', 'P2RY12', 'HHEX', 'SATB1']",0,10,0,,,1,cluster_5,gpt-4o,img_and_text,run_6
+Mesenchymal Stem Cell,[],"['FGFR2', 'COL1A1', 'SLC1A3', 'ZBTB33', 'GZMH', 'SDC2', 'ITGA10', 'RUNX2', 'SOX11', 'CD276']",0,10,0,,,2,cluster_5,gpt-4o,img_and_text,run_6
+Epidermal Stem Cell,[],"['IRF5', 'APOBEC3G', 'ZBTB25', 'KRT19', 'SELL', 'ITGB6', 'TGFA', 'VAV1', 'RAB11FIP5', 'ETS1']",0,10,0,,,3,cluster_5,gpt-4o,img_and_text,run_6
+Induced Pluripotent Stem Cell,[],"['NANOG', 'OUF1', 'REX1', 'TAL1', 'CXCR4', 'MYC', 'KLF4', 'LIN28', 'DPPA5', 'CD133']",0,10,0,,,4,cluster_5,gpt-4o,img_and_text,run_6
+Melanocyte,[],"['MITF', 'TYR', 'DCT', 'PMEL', 'MC1R', 'MAGEA3', 'SOX10', 'KIT', 'PAX3', 'CDKN2A']",0,10,0,,,5,cluster_5,gpt-4o,img_and_text,run_6
+Dermal macrophage (CD163+ MRC1+ tissue-resident macrophage),"['CD163', 'MERTK', 'CSF1R', 'FOLR2', 'STAB1', 'VSIG4', 'SIGLEC1', 'MAFB', 'LILRB1']",['ABCA7'],9,10,0.9,34.13345771,34.13345771,1,cluster_4,gpt-5.2,img_and_text,run_6
+Monocyte / inflammatory macrophage (FCGR2A+ CD14+ TLR4+),"['FCN1', 'CCR2', 'TLR4', 'IL1B', 'AQP9', 'CLEC5A', 'C5AR1', 'FPR1']","['S100A8', 'S100A9']",8,10,0.8,13.3729375,6.68646875,2,cluster_4,gpt-5.2,img_and_text,run_6
+Conventional dendritic cell 2 (CD1C+ FCER1A+),"['CLEC10A', 'CIITA', 'CD83', 'CD40']","['CD1C', 'FCER1A', 'CD1E', 'CCR7', 'LAMP3', 'IRF4']",4,10,0.4,18.17531586,6.058438619,3,cluster_4,gpt-5.2,img_and_text,run_6
+Plasmacytoid dendritic cell (pDC),['TLR7'],"['FLT3', 'GPR183', 'IL3RA', 'IRF7', 'TLR9', 'GZMB', 'SPIB', 'PTCRA', 'SERPINF1']",1,10,0.1,20.44993973,5.112484932,4,cluster_4,gpt-5.2,img_and_text,run_6
+Neutrophil / granulocyte,"['CSF3R', 'FCGR3B', 'FPR2', 'NCF2', 'NCF4', 'ALOX5', 'MMP9', 'LILRB3', 'SIRPB1']",['SLC11A1'],9,10,0.9,17.55856938,3.511713876,5,cluster_4,gpt-5.2,img_and_text,run_6
+Macrophage,"['CD33', 'SIGLEC1', 'CD163', 'MMP9', 'FCGR1A', 'TLR4', 'CD84', 'ITGAM', 'CD86']",['IL10'],9,10,0.9,26.58689059,26.58689059,1,cluster_4,gpt-4o,img_and_text,run_6
+Dendritic Cell,"['CD209', 'FCGR2B', 'CD80', 'CD86', 'ITGAX']","['CD1E', 'ITGAL', 'CCR7', 'HLA-DRA', 'CCR6']",5,10,0.5,19.61579905,9.807899523,2,cluster_4,gpt-4o,img_and_text,run_6
+Monocyte,"['CCR2', 'TLR2', 'CD36', 'LY96', 'CD33', 'CD300A', 'FCGR3A']","['CD14', 'CCR5', 'SELL']",7,10,0.7,21.94646706,7.31548902,3,cluster_4,gpt-4o,img_and_text,run_6
+Kupffer Cell,"['STAB1', 'ITGAM', 'MAFB', 'FCN1', 'MERTK', 'CD163']","['CD68', 'TREML4', 'OSM', 'CLEC4F']",6,10,0.6,31.91560296,7.978900741,4,cluster_4,gpt-4o,img_and_text,run_6
+Microglia,"['CX3CR1', 'TREM2', 'CLEC7A']","['ITGB5', 'CD11B', 'FCRLS', 'TMEM119', 'P2RY12', 'CR3', 'HLA-DRA']",3,10,0.3,16.17372123,3.234744247,5,cluster_4,gpt-4o,img_and_text,run_6
+Neural Crest-Derived Cell,[],"['SOX2-OT', 'DUX4', 'LGR5', 'WNT1', 'NRP1', 'CD24', 'CDH7', 'CDH11', 'NCAM1', 'FABP7']",0,10,0,,,1,cluster_5,gpt-4o,text_only,run_6
+Melanocyte,[],"['ADRB1', 'PRICKLE1', 'MC1R', 'OCA2', 'TYR', 'DCT', 'MITF', 'SLC24A5', 'KIT', 'TRPM1']",0,10,0,,,2,cluster_5,gpt-4o,text_only,run_6
+Fibroblast,[],"['OSGIN1', 'PDGFRA', 'PDGFRB', 'ACTA2', 'VIM', 'COL1A1', 'COL3A1', 'FN1', 'SERPINE1', 'THY1']",0,10,0,,,3,cluster_5,gpt-4o,text_only,run_6
+Vascular Smooth Muscle Cell,[],"['F7', 'SM22', 'MYH11', 'ACTA2', 'CNN1', 'TAGLN', 'VCL', 'CALD1', 'MYL9', 'ELN']",0,10,0,,,4,cluster_5,gpt-4o,text_only,run_6
+Keratinocyte,[],"['ALG11', 'KRT5', 'KRT14', 'IVL', 'FLG', 'TP63', 'LOR', 'KRT1', 'KRT10', 'DSP']",0,10,0,,,5,cluster_5,gpt-4o,text_only,run_6
+Cytotoxic T Cells,[],"['CD8A', 'CD3E', 'PRF1', 'GZMB', 'GZMH', 'LAG3', 'CTLA4', 'IFNG', 'IL2RA', 'ICOS']",0,10,0,,,1,cluster_13,gpt-4o,text_only,run_6
+Regulatory T Cells,[],"['FOXP3', 'CD3E', 'CTLA4', 'IL2RA', 'CD4', 'TGFB1', 'CD28', 'CD27', 'ICOS', 'JAK3']",0,10,0,,,2,cluster_13,gpt-4o,text_only,run_6
+B Cells,[],"['MS4A1', 'CD79B', 'CD19', 'CD22', 'CD83', 'CD86', 'CD74', 'BANK1', 'BLNK', 'FCER1A']",0,10,0,,,3,cluster_13,gpt-4o,text_only,run_6
+Plasma Cells,[],"['TNFRSF17', 'PRDM1', 'XBP1', 'JCHAIN', 'IRF4', 'CD38', 'SDC1', 'MZB1', 'PAX5', 'SPIB']",0,10,0,,,4,cluster_13,gpt-4o,text_only,run_6
+Dendritic Cells,[],"['P2RY12', 'CD86', 'HLA-DRA', 'CD80', 'CCR7', 'FCGR2A', 'CD40', 'IL12B', 'CD83', 'CLEC10A']",0,10,0,,,5,cluster_13,gpt-4o,text_only,run_6
+T_cell_Cytotoxic,"['CD247', 'PRF1', 'EOMES', 'LAG3', 'SELL']","['CD3E', 'CD8A', 'GZMA', 'CD96', 'IKZF4']",5,10,0.5,10.51082182,10.51082182,1,cluster_3,gpt-4o,text_only,run_6
+T_cell_Helpers,"['TBX21', 'CD28', 'CD5', 'CCR5', 'CD40LG', 'ICOS']","['CD3E', 'IL2RG', 'CD4', 'IKZF1']",6,10,0.6,7.071476738,3.535738369,2,cluster_3,gpt-4o,text_only,run_6
+Treg,"['CTLA4', 'IKZF2', 'SELL', 'TIGIT']","['CD3E', 'CD2', 'FOXP1', 'IL10', 'CCR8', 'CD96']",4,10,0.4,9.968998313,3.322999438,3,cluster_3,gpt-4o,text_only,run_6
+Natural_Killer_T_Cell,"['GZMB', 'KLRD1', 'PRF1', 'ZAP70']","['CD3E', 'CD8A', 'FCGR3A', 'NCAM1', 'TNF', 'IL2RG']",4,10,0.4,10.66134071,2.665335178,4,cluster_3,gpt-4o,text_only,run_6
+Effector_Memory_T_Cell,"['IFNG', 'GZMB', 'CD27', 'SELL']","['CD3E', 'CD8A', 'IL2', 'IL2RG', 'CCR7', 'CD62L']",4,10,0.4,9.305098772,1.861019754,5,cluster_3,gpt-4o,text_only,run_6
+Macrophage,[],"['CD163', 'TLR4', 'SIGLEC1', 'CD36', 'MSR1', 'MMP9', 'CD68', 'FCGR3A', 'LILRA5', 'ITGAM']",0,10,0,,,1,cluster_7,gpt-4o,img_and_text,run_6
+Dendritic Cell,[],"['CD209', 'FCER1A', 'IL18RAP', 'CD1E', 'CCR7', 'CXCR4', 'CD83', 'CD86', 'CD40', 'ICAM3']",0,10,0,,,2,cluster_7,gpt-4o,img_and_text,run_6
+Monocyte,[],"['CCR2', 'SELL', 'CD84', 'CSF1R', 'CD93', 'CX3CR1', 'CLEC12A', 'CCR5', 'CD11b', 'LYZ']",0,10,0,,,3,cluster_7,gpt-4o,img_and_text,run_6
+Adipocyte,[],"['FABP3', 'LPL', 'LEP', 'ADIPOR1', 'PPARG', 'SLC2A4', 'ADRB3', 'PLIN1', 'INSR', 'LIPE']",0,10,0,,,4,cluster_7,gpt-4o,img_and_text,run_6
+Fibroblast,[],"['COL1A1', 'FAP', 'FSP1', 'DPP4', 'TEK', 'PDGFRB', 'CHODL', 'THY1', 'SPARC', 'LOXL2']",0,10,0,,,5,cluster_7,gpt-4o,img_and_text,run_6
+Macrophage,"['CD163', 'TLR4', 'SIGLEC1', 'FCGR1A']","['MRC1', 'CD14', 'CD68', 'CYBB', 'LIPA', 'SLC11A1']",4,10,0.4,38.07913685,38.07913685,1,cluster_4,gpt-4o,text_only,run_6
+Dendritic Cell,"['TREM2', 'CD86', 'CLEC7A', 'ITGAX', 'CD209', 'ITGAM', 'CD80', 'CD83']","['FCGR2A', 'HLA-DRA']",8,10,0.8,18.96259671,9.481298357,2,cluster_4,gpt-4o,text_only,run_6
+Monocyte,"['CD36', 'CCR1', 'FCGR3A', 'NCF1', 'TLR2', 'TLR8', 'CCRL2']","['CD14', 'ITGAL', 'S100A9']",7,10,0.7,22.0473796,7.349126532,3,cluster_4,gpt-4o,text_only,run_6
+Langerhans Cell,[],"['CD1C', 'FCER1A', 'CD207', 'CD1A', 'LSP1', 'SIRPA', 'CD11C', 'CD54', 'HLA-DPB1', 'EPCAM']",0,10,0,,,4,cluster_4,gpt-4o,text_only,run_6
+Kupffer Cell,"['MARCO', 'ALOX5', 'ITGAM', 'VSIG4', 'CSF1R', 'TLR5', 'CD163']","['CLEC4F', 'CD68', 'TREM1']",7,10,0.7,25.84420879,5.168841757,5,cluster_4,gpt-4o,text_only,run_6
+Macrophage,"['CD163', 'CSF1R', 'SIGLEC1', 'VSIG4', 'CLEC4D', 'MERTK', 'MARCO', 'PPARG', 'NR1H3', 'FOLR2']",[],10,10,1,23.72581091,23.72581091,1,cluster_4,gpt-4.1,img_and_text,run_6
+Monocyte-derived Dendritic Cell,"['TREM2', 'TLR4', 'CD86']","['CD1E', 'CD1C', 'REL', 'BATF3', 'FCER1A', 'CLEC9A', 'CCR7']",3,10,0.3,23.80456988,11.90228494,2,cluster_4,gpt-4.1,img_and_text,run_6
+Classical Monocyte,"['FCN1', 'CCR2', 'CD33', 'NCF2', 'LY96', 'CLEC12A', 'LILRB4', 'MMP9', 'CD300E']",['SELL'],9,10,0.9,14.52988193,4.843293976,3,cluster_4,gpt-4.1,img_and_text,run_6
+Inflammatory Neutrophil,"['FCGR3B', 'FPR1', 'OLR1', 'C5AR1', 'TLR2']","['S100A9', 'S100A8', 'CXCR1', 'MMP12', 'CD177']",5,10,0.5,23.42946434,5.857366085,4,cluster_4,gpt-4.1,img_and_text,run_6
+Tissue-Resident Histiocyte,"['CD84', 'LILRB1', 'CCL18', 'CD300A', 'ITGAM', 'CD93', 'STAB1', 'ITGB2']","['CD68', 'RNASEL']",8,10,0.8,26.65739799,5.331479597,5,cluster_4,gpt-4.1,img_and_text,run_6
+Regulatory T cell (Treg),[],"['FOXP3', 'CD3E', 'CD8A', 'LAG3', 'IL2RA', 'IKZF4', 'PDCD1', 'CTLA4', 'CCR4', 'GPR174']",0,10,0,,,1,cluster_13,gpt-4.1,text_only,run_6
+Cytotoxic CD8+ T cell,[],"['CD3G', 'CD8B', 'PRF1', 'GZMB', 'EOMES', 'GNLY', 'LAT', 'ZAP70', 'GZMH', 'IFNG']",0,10,0,,,2,cluster_13,gpt-4.1,text_only,run_6
+B cell,[],"['MS4A1', 'CD79B', 'BLNK', 'BANK1', 'FCRL3', 'CD19', 'PAX5', 'SPIB', 'PRDM1', 'FCMR']",0,10,0,,,3,cluster_13,gpt-4.1,text_only,run_6
+Plasma cell,[],"['TNFRSF17', 'PRDM1', 'IRF4', 'XBP1', 'CD72', 'CD38', 'SLAMF7', 'FCRL5', 'CD27', 'CIITA']",0,10,0,,,4,cluster_13,gpt-4.1,text_only,run_6
+Skin fibroblast (dermal),[],"['SELENBP1', 'FGFR2', 'GDA', 'FAP', 'LUM', 'COL1A2', 'DCN', 'PDGFRA', 'VIM', 'ITGA1']",0,10,0,,,5,cluster_13,gpt-4.1,text_only,run_6
+Regulatory T cell (FOXP3+ Treg),[],"['FOXP3', 'IL2RA', 'CTLA4', 'TIGIT', 'ICOS', 'CCR4', 'TNFRSF18', 'IKZF2', 'PDCD1', 'IL10']",0,10,0,,,1,cluster_13,gpt-5.2,text_only,run_6
+Cytotoxic CD8 T cell (effector/activated),[],"['CD8A', 'CD8B', 'TRAC', 'ZAP70', 'LCK', 'PRF1', 'GZMB', 'GZMH', 'FGFBP2', 'IFNG']",0,10,0,,,2,cluster_13,gpt-5.2,text_only,run_6
+Memory/naive T cell (TCF7+ IL7R+),[],"['TCF7', 'IL7', 'CCR7', 'LTA', 'CD247', 'ITK', 'CD28', 'TRAC', 'LTB4R', 'SATB1']",0,10,0,,,3,cluster_13,gpt-5.2,text_only,run_6
+B cell (MS4A1+ CD79B+),[],"['MS4A1', 'CD79B', 'CD19', 'CD22', 'BLNK', 'BANK1', 'BTK', 'POU2F2', 'FCRL3', 'FCMR']",0,10,0,,,4,cluster_13,gpt-5.2,text_only,run_6
+Plasmablast / plasma cell (TNFRSF17+),[],"['TNFRSF17', 'TNFRSF8', 'CD27', 'TNFSF13B', 'RELB', 'MZB1', 'SDC1', 'JCHAIN', 'DERL3', 'FKBP11']",0,10,0,,,5,cluster_13,gpt-5.2,text_only,run_6
+Macrophage,[],"['PLIN2', 'FCGR2A', 'CD14', 'MSR1', 'TREM1', 'CCL7', 'ANGPTL4', 'CD163', 'SIGLEC1', 'TLR4']",0,10,0,,,1,cluster_7,gpt-4o,text_only,run_6
+Neutrophil,[],"['CTSL', 'CCL7', 'ANGPTL4', 'CXCL10', 'FCGR3A', 'IFIT2', 'MMP9', 'TLR7', 'RSAD2', 'CEBPA']",0,10,0,,,2,cluster_7,gpt-4o,text_only,run_6
+Monocyte,[],"['TREM1', 'MSR1', 'CD14', 'CD300C', 'CD180', 'LILRB1', 'ITGAM', 'SIGLEC9', 'CCR1', 'CCR5']",0,10,0,,,3,cluster_7,gpt-4o,text_only,run_6
+Dermal dendritic cell,[],"['PLIN2', 'MSR1', 'FCGR2A', 'CLEC4M', 'CD209', 'TLR3', 'SIGLEC7', 'ITGAX', 'FSCN1', 'LILRA1']",0,10,0,,,4,cluster_7,gpt-4o,text_only,run_6
+Inflammatory macrophage,[],"['TREM1', 'CCL7', 'ANGPTL4', 'TNF', 'IL1B', 'PTGS1', 'HAMP', 'IL10', 'SOCS1', 'NOS2']",0,10,0,,,5,cluster_7,gpt-4o,text_only,run_6
+Inflammatory monocytes / monocyte-derived macrophages (TREM1+),[],"['TREM1', 'FCN1', 'CCR2', 'S100A8', 'S100A9', 'IL1B', 'AQP9', 'LILRB3', 'FPR1', 'PTAFR']",0,10,0,,,1,cluster_7,gpt-5.2,text_only,run_6
+Resident / alternative-like macrophages (MRC1/CSF1R/VSIG4 axis),[],"['CSF1R', 'MRC1', 'VSIG4', 'STAB1', 'CD163', 'SIGLEC1', 'MARCO', 'MERTK', 'FOLR2', 'COLEC12']",0,10,0,,,2,cluster_7,gpt-5.2,text_only,run_6
+CD1C+ conventional dendritic cells (cDC2-like),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD83', 'CCR7', 'LAMP3', 'CIITA', 'IRF4', 'ICOSLG', 'CD86']",0,10,0,,,3,cluster_7,gpt-5.2,text_only,run_6
+CLEC9A+ conventional dendritic cells (cDC1-like),[],"['CLEC9A', 'BATF3', 'IRF8', 'XCL2', 'CCR7', 'PDCD1LG2', 'WDFY4', 'TLR3', 'CD274', 'FSCN1']",0,10,0,,,4,cluster_7,gpt-5.2,text_only,run_6
+Cytotoxic NK cells (KLRD1/PRF1/FGFBP2 program),[],"['KLRD1', 'NCR1', 'PRF1', 'FGFBP2', 'GZMB', 'KLRC1', 'KLRK1', 'S1PR5', 'TRDC', 'CST7']",0,10,0,,,5,cluster_7,gpt-5.2,text_only,run_6
+Ectodermal stem/progenitor cells,[],"['EZH1', 'RUNX3', 'SOX2-OT', 'CDKN2A', 'CBX7', 'STIL', 'FZD5', 'PADI2', 'PCBD2', 'REST']",0,10,0,,,1,cluster_5,gpt-4.1,img_and_text,run_6
+Merkel cells,[],"['KCNK6', 'CREB5', 'LINS1', 'PAX8', 'KCNJ10', 'PHLDB3', 'AQP9', 'TFEB', 'GDF11', 'DPF3']",0,10,0,,,2,cluster_5,gpt-4.1,img_and_text,run_6
+Dermal fibroblast progenitors,[],"['SMAD7', 'EZH1', 'CPEB3', 'MAFB', 'LAMC1', 'PGAP1', 'TICAM2', 'FOLR2', 'VAMP5', 'TSS4C']",0,10,0,,,3,cluster_5,gpt-4.1,img_and_text,run_6
+Neural crest-derived melanocyte precursors,[],"['MITF', 'RHOH', 'BATF', 'WDR81', 'F5', 'NAAA', 'SMARCA2', 'PTP4A2', 'CYP1B1', 'TCF7']",0,10,0,,,4,cluster_5,gpt-4.1,img_and_text,run_6
+Pericytes,[],"['PDGFB', 'ICAM3', 'LPL', 'PTGER2', 'CD36', 'FES', 'RELB', 'FERMT3', 'CD302', 'GATA6']",0,10,0,,,5,cluster_5,gpt-4.1,img_and_text,run_6
+Cycling/mitotic immune cell contaminant (proliferating leukocyte),[],"['MKI67', 'KIF11', 'CKAP2', 'NPAT', 'POLD1', 'POLE', 'MCM9', 'HELLS', 'BRCA2', 'FANCD2']",0,10,0,,,1,cluster_5,gpt-5.2,text_only,run_6
+Conventional CD8 T cell (cytotoxic/effector-leaning),[],"['CD3E', 'CD8A', 'CD2', 'LCK', 'TRAC', 'ZAP70', 'GZMA', 'NKG7', 'PRF1', 'TRBC1']",0,10,0,,,2,cluster_5,gpt-5.2,text_only,run_6
+Regulatory T cell (Treg),[],"['FOXP3', 'IL2RA', 'CTLA4', 'IKZF2', 'CCR4', 'TNFRSF18', 'TIGIT', 'ICOS', 'IL10', 'RTKN2']",0,10,0,,,3,cluster_5,gpt-5.2,text_only,run_6
+B cell (mature/naive-like),[],"['MS4A1', 'CD79B', 'CD19', 'CD22', 'BANK1', 'BLNK', 'POU2F2', 'FCER2', 'FCRL3', 'FCMR']",0,10,0,,,4,cluster_5,gpt-5.2,text_only,run_6
+"Monocyte/Macrophage (inflammatory, FCGR/CD14/TREM1 axis)",[],"['CD14', 'FCGR2A', 'TREM1', 'MSR1', 'CYBB', 'CD68', 'CTSL', 'LIPA', 'C5AR1', 'SLC11A1']",0,10,0,,,5,cluster_5,gpt-5.2,text_only,run_6
+CD8+ cytotoxic T cell,[],"['CD8B', 'TRAC', 'LCK', 'ZAP70', 'PRF1', 'GZMB', 'FGFBP2', 'NKG7', 'KLRD1', 'EOMES']",0,10,0,,,1,cluster_13,gpt-5.2,img_and_text,run_6
+FOXP3+ regulatory T cell (Treg),[],"['IL2RA', 'CTLA4', 'IKZF2', 'CCR8', 'TIGIT', 'ICOS', 'TNFRSF18', 'RTKN2', 'SATB1', 'CCR4']",0,10,0,,,2,cluster_13,gpt-5.2,img_and_text,run_6
+MS4A1+ B cell (mature/naive or memory B cell),[],"['CD19', 'CD22', 'CD72', 'BANK1', 'BLNK', 'POU2F2', 'SPIB', 'FCRL3', 'FCMR', 'BTK']",0,10,0,,,3,cluster_13,gpt-5.2,img_and_text,run_6
+Plasma cell / plasmablast,[],"['TNFRSF8', 'TNFSF13B', 'TNFSF13', 'CD40', 'CD27', 'BCL2', 'IRF4', 'XBP1', 'SDC1', 'MZB1']",0,10,0,,,4,cluster_13,gpt-5.2,img_and_text,run_6
+Activated/exhausted T cell (PD-1+ / TOX+),[],"['PDCD1', 'LAG3', 'HAVCR2', 'TOX', 'CXCR3', 'IL2RB', 'GZMK', 'TNFRSF9', 'TRAF1', 'BATF']",0,10,0,,,5,cluster_13,gpt-5.2,img_and_text,run_6
+Monocyte-derived macrophage (FCGR2A+ CD14+ phagocyte),"['FCGR1A', 'CSF1R', 'C5AR1']","['FCGR2A', 'CD14', 'CD68', 'CYBB', 'CTSC', 'LIPA', 'GRN']",3,10,0.3,27.36162949,27.36162949,1,cluster_4,gpt-5.2,text_only,run_6
+M2-like tissue macrophage (MRC1/STAB1/CD163 program),"['STAB1', 'CD163', 'MERTK', 'CCL18', 'VSIG4', 'FOLR2', 'HMOX1', 'NRROS']","['MRC1', 'TGFB1']",8,10,0.8,23.52929294,11.76464647,2,cluster_4,gpt-5.2,text_only,run_6
+Inflammatory monocyte (FCN1/CCR2/IL1B module),"['FCN1', 'CCR2', 'IL1B', 'TLR4', 'TLR2', 'TLR8', 'AQP9', 'PLA2G7', 'FPR1']",['SLC11A1'],9,10,0.9,16.05919398,5.353064661,3,cluster_4,gpt-5.2,text_only,run_6
+Conventional dendritic cell (CD1C+ antigen-presenting DC),"['CIITA', 'CD83', 'CD80', 'CLEC10A', 'ICOSLG']","['CD1C', 'CD1E', 'FCER1A', 'CCR7', 'LAMP3']",5,10,0.5,13.96936178,3.492340446,4,cluster_4,gpt-5.2,text_only,run_6
+Plasmacytoid dendritic cell (TLR7/9-like interferon-sensing DC program),['TLR7'],"['IRF7', 'IFIT1', 'IFIT2', 'OAS1', 'RSAD2', 'DDX58', 'IFIH1', 'CGAS', 'SPIB']",1,10,0.1,20.44993973,4.089987946,5,cluster_4,gpt-5.2,text_only,run_6
+CD8+ cytotoxic T cell,"['CD8B', 'CD247', 'LCK', 'ZAP70', 'PRF1', 'GZMB', 'FASLG']","['CD8A', 'CD3E', 'CD2']",7,10,0.7,12.88459199,12.88459199,1,cluster_3,gpt-5.2,text_only,run_6
+Natural killer (NK) cell,"['KLRD1', 'KLRK1', 'KLRC1', 'KLRC2', 'GZMH']","['NCR1', 'NCR3', 'FGFBP2', 'SERPINB9', 'S1PR5']",5,10,0.5,10.44626212,5.223131061,2,cluster_3,gpt-5.2,text_only,run_6
+Regulatory T cell (Treg),"['CTLA4', 'IKZF2', 'TIGIT', 'CCR4', 'ICOS', 'PDCD1']","['FOXP3', 'IL2RA', 'TNFRSF18', 'CCR8']",6,10,0.6,8.325426102,2.775142034,3,cluster_3,gpt-5.2,text_only,run_6
+T helper 1 (Th1) / type-1 polarized CD4 T cell,"['TBX21', 'IFNG', 'STAT4', 'IL18R1', 'CXCR3', 'RUNX3', 'CCR5', 'SLAMF6']","['IL18RAP', 'TXK']",8,10,0.8,6.646414012,1.661603503,4,cluster_3,gpt-5.2,text_only,run_6
+Conventional dendritic cell (cDC1-like),[],"['BATF3', 'CLEC9A', 'IRF8', 'CIITA', 'FCER1A', 'CD1C', 'CD83', 'CCR7', 'FSCN1', 'PDCD1LG2']",0,10,0,,,5,cluster_3,gpt-5.2,text_only,run_6
+"Keratinocyte (basal/interfollicular epidermal, proliferative-like)",[],"['ITGA6', 'ITGB4', 'COL17A1', 'TP63', 'KRT5', 'KRT14', 'LAMB3', 'LAMC2', 'ITGA3', 'DSP']",0,10,0,,,1,cluster_5,gpt-5.2,img_and_text,run_6
+Melanocyte,[],"['DCT', 'TYR', 'TYRP1', 'MLANA', 'PMEL', 'MITF', 'SOX10', 'KIT', 'SLC45A2', 'OCA2']",0,10,0,,,2,cluster_5,gpt-5.2,img_and_text,run_6
+Langerhans cell (epidermal dendritic cell),[],"['CD1A', 'CD207', 'FCER1A', 'CLEC10A', 'LAMP3', 'CCR7', 'ITGAX', 'CIITA', 'CD83', 'CD1C']",0,10,0,,,3,cluster_5,gpt-5.2,img_and_text,run_6
+Endothelial cell (blood vascular),[],"['PECAM1', 'VWF', 'KDR', 'ESAM', 'EMCN', 'CD34', 'RAMP2', 'ENG', 'KLF2', 'ROBO4']",0,10,0,,,4,cluster_5,gpt-5.2,img_and_text,run_6
+Perivascular fibroblast / myofibroblast-like stromal cell,[],"['COL1A1', 'COL1A2', 'DCN', 'LUM', 'COL3A1', 'TAGLN', 'ACTA2', 'RGS5', 'PDGFRB', 'CSPG4']",0,10,0,,,5,cluster_5,gpt-5.2,img_and_text,run_6
+Cytotoxic T Cell,[],"['TBX21', 'ZAP70', 'GZMB', 'CD8B', 'PRF1', 'ITK', 'EOMES', 'LCK', 'RUNX3', 'CD28']",0,10,0,,,1,cluster_13,gpt-4o,img_and_text,run_6
+Regulatory T Cell,[],"['IKZF4', 'CD25', 'CTLA4', 'TNFRSF18', 'GITR', 'IL2RA', 'CD4', 'LAG3', 'CD40LG', 'ICOS']",0,10,0,,,2,cluster_13,gpt-4o,img_and_text,run_6
+B Cell,[],"['PAX5', 'CD19', 'CD22', 'BLNK', 'CD40', 'CD72', 'CD79A', 'CD37', 'BANK1', 'CD86']",0,10,0,,,3,cluster_13,gpt-4o,img_and_text,run_6
+Plasma Cell,[],"['CD138', 'IRF4', 'XBP1', 'Syndecan-1', 'PRDM1', 'BCL2', 'MZB1', 'CD38', 'SELL', 'CD27']",0,10,0,,,4,cluster_13,gpt-4o,img_and_text,run_6
+Tumor-Associated Macrophage,[],"['CD68', 'CD163', 'ITGAM', 'MARCO', 'FCGR3A', 'MERTK', 'CSF1R', 'TREM2', 'TLR4', 'CXCR4']",0,10,0,,,5,cluster_13,gpt-4o,img_and_text,run_6
+CD8+ cytotoxic T cell,[],"['CD8B', 'ZAP70', 'PRF1', 'GZMB', 'BATF', 'RUNX3', 'LAT', 'IKZF2', 'ITK', 'LCK']",0,10,0,,,1,cluster_13,gpt-4.1,img_and_text,run_6
+Regulatory T cell (Treg),[],"['IKZF4', 'CTLA4', 'IL2RA', 'STAT5A', 'BATF3', 'SELL', 'TNFRSF18', 'CCR4', 'IKZF3', 'CD28']",0,10,0,,,2,cluster_13,gpt-4.1,img_and_text,run_6
+B cell (possibly memory or activated plasma cell),[],"['CD19', 'SPIB', 'BANK1', 'BLNK', 'FCRL3', 'CD22', 'CD72', 'CD84', 'PAX8', 'POU2F2']",0,10,0,,,3,cluster_13,gpt-4.1,img_and_text,run_6
+Plasma cell,[],"['CD38', 'MZB1', 'XBP1', 'IRF4', 'CD27', 'CD138', 'PRDM1', 'SLAMF7', 'FAM126B', 'KLF12']",0,10,0,,,4,cluster_13,gpt-4.1,img_and_text,run_6
+Activated T helper cell (CD4+ effector/memory),[],"['CD4', 'TCF7', 'STAT4', 'IL18RAP', 'SATB1', 'BATF3', 'CD247', 'ICOS', 'CD40LG', 'TBX21']",0,10,0,,,5,cluster_13,gpt-4.1,img_and_text,run_6
+Cytotoxic CD8+ T cell,['SELL'],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'IKZF1', 'CCND2', 'MIAT']",1,10,0.1,5.743527889,5.743527889,1,cluster_3,gpt-4.1,text_only,run_6
+Classical Monocyte/Macrophage,[],"['FCGR2A', 'CD14', 'MSR1', 'MRC1', 'CYBB', 'LIPA', 'CD68', 'SLCO2B1', 'CTSL', 'CTSC']",0,10,0,,,2,cluster_3,gpt-4.1,text_only,run_6
+Regulatory T cell (Treg),"['CD5', 'CD27', 'LEPROTL1', 'FASLG', 'CTLA4', 'ICOS']","['FOXP3', 'SATB1', 'IL2RA', 'IL7']",6,10,0.6,9.019424399,3.0064748,3,cluster_3,gpt-4.1,text_only,run_6
+B cell,['FCRL3'],"['MS4A1', 'CD79B', 'TNFRSF17', 'BLNK', 'BANK1', 'CD22', 'CD19', 'POU2F2', 'SPIB']",1,10,0.1,4.325582981,1.081395745,4,cluster_3,gpt-4.1,text_only,run_6
+Plasmacytoid Dendritic Cell,[],"['ITGAX', 'CLEC9A', 'IL3RA', 'LILRA4', 'CD1C', 'CD209', 'CCR7', 'FCER1A', 'CD86', 'HLA-DRA']",0,10,0,,,5,cluster_3,gpt-4.1,text_only,run_6
+Skin-Resident Neural Crest-Like Progenitor,[],"['SOX2-OT', 'PRICKLE1', 'OSGIN1', 'ALG11', 'DUX4', 'ADRB1', 'F7', 'POTEF', 'POTEI', 'STYK1']",0,10,0,,,1,cluster_5,gpt-4.1,text_only,run_6
+Skin-Resident Macrophage,[],"['CD14', 'MSR1', 'MRC1', 'CD68', 'PLIN2', 'CTSL', 'FCGR2A', 'TREM1', 'P4HA1', 'ANGPTL4']",0,10,0,,,2,cluster_5,gpt-4.1,text_only,run_6
+Dermal T Cell (Cytotoxic/Activated),[],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'LBH', 'CD96', 'MIAT', 'IKZF1', 'FOXP3']",0,10,0,,,3,cluster_5,gpt-4.1,text_only,run_6
+Dermal B Cell (Activated/Plasmablast-like),[],"['MS4A1', 'CD79B', 'FGFR2', 'GDA', 'TNFRSF17', 'SELENBP1', 'STMN2', 'CCND2', 'CD3E', 'CD8A']",0,10,0,,,4,cluster_5,gpt-4.1,text_only,run_6
+Skin-Resident Regulatory/Immunomodulatory Monocyte,[],"['FCGR2A', 'CYBB', 'CTSC', 'LIPA', 'SLCO2B1', 'PLAUR', 'GRN', 'TREM1', 'CD68', 'P4HA1']",0,10,0,,,5,cluster_5,gpt-4.1,text_only,run_6
+Dermal Macrophage,['VSIG4'],"['GRN', 'FCGR2A', 'MRC1', 'CYBB', 'CD14', 'CTSC', 'LIPA', 'CD68', 'SLCO2B1']",1,10,0.1,20.15504456,20.15504456,1,cluster_4,gpt-4.1,text_only,run_6
+Monocyte-derived Dendritic Cell,"['ITGAX', 'CIITA', 'CLEC4A', 'SIGLEC1', 'CD209']","['INPP5D', 'CD1C', 'SLC11A1', 'REL', 'SELL']",5,10,0.5,31.38964424,15.69482212,2,cluster_4,gpt-4.1,text_only,run_6
+Foamy Macrophage (Lipid-laden Macrophage),"['CD36', 'ITGAM', 'SLC40A1', 'NR1H3', 'LGMN', 'PPARG']","['PLIN2', 'LPL', 'ABCA7', 'FABP3']",6,10,0.6,25.88782843,8.629276143,3,cluster_4,gpt-4.1,text_only,run_6
+Dermal Classical Monocyte,"['CCR2', 'ACE', 'MARCO', 'FPR1', 'C5AR1', 'LY96', 'AOAH']","['S100A9', 'S100A8', 'SELL']",7,10,0.7,20.74279322,5.185698305,4,cluster_4,gpt-4.1,text_only,run_6
+Tissue-resident M2-like (Anti-inflammatory) Macrophage,"['FOLR2', 'CD163', 'MAFB', 'VSIG4', 'AQP9', 'SLAMF8', 'SIGLEC11']","['PPARA', 'HAMP', 'C1QA']",7,10,0.7,22.06473511,4.412947021,5,cluster_4,gpt-4.1,text_only,run_6
+Inflammatory Monocyte/Macrophage,[],"['CD14', 'FCGR2A', 'MSR1', 'TREM1', 'ANGPTL4', 'PLIN2', 'P4HA1', 'CCL7', 'CTSL', 'CD68']",0,10,0,,,1,cluster_7,gpt-4.1,text_only,run_6
+Anti-inflammatory/Tissue-Resident Macrophage,[],"['MRC1', 'LIPA', 'SLCO2B1', 'SIGLEC1', 'FABP3', 'CD163', 'VSIG4', 'STAB1', 'FOLR2', 'PPARG']",0,10,0,,,2,cluster_7,gpt-4.1,text_only,run_6
+Classical Dendritic Cell-Like Myeloid,[],"['CD1E', 'CLEC4A', 'ITGAX', 'CD209', 'CD86', 'P2RY13', 'CD101', 'FSCN1', 'IL18RAP', 'APEX2']",0,10,0,,,3,cluster_7,gpt-4.1,text_only,run_6
+Granulocyte/Immature Neutrophil,[],"['GZMA', 'FCGR3B', 'MMP9', 'SELL', 'FPR1', 'ITGAM', 'TLR2', 'MPO', 'SELL', 'LY96']",0,10,0,,,4,cluster_7,gpt-4.1,text_only,run_6
+Activated Endothelial-like Stromal Cell,[],"['VCAM1', 'VWF', 'ESM1', 'FGFR2', 'S1PR1', 'PECAM1', 'ICAM3', 'LAMA4', 'PDGFB', 'TSPYL5']",0,10,0,,,5,cluster_7,gpt-4.1,text_only,run_6
+Cytotoxic T Cells,"['CD8B', 'GZMB', 'PRF1', 'TBX21', 'EOMES', 'FASLG', 'IFNG', 'CD3G', 'ZAP70', 'LCK']",[],10,10,1,11.92054303,11.92054303,1,cluster_3,gpt-4o,img_and_text,run_7
+CD8+ Cytotoxic T Cell,"['CD8B', 'PRF1', 'GZMK', 'EOMES', 'ITGAE', 'ICOS', 'ZAP70', 'IL2RA', 'BATF', 'TBX21']",[],10,10,1,9.502225518,9.502225518,1,cluster_3,gpt-4.1,img_and_text,run_7
+CD4+ Helper T Cell,"['CD3G', 'TCF7', 'SELL', 'SATB1', 'IKZF2', 'BCL11B']","['LEF1', 'CXCR5', 'ICOSLG', 'STAT5A']",6,10,0.6,10.89501452,5.447507262,2,cluster_3,gpt-4.1,img_and_text,run_7
+Gamma Delta T Cell,"['TRDC', 'PLCG1', 'S1PR1', 'SH2D1A', 'CD244']","['TRDV1', 'HAVCR2', 'TBX19', 'CCR6', 'BATF3']",5,10,0.5,11.00726042,3.669086806,3,cluster_3,gpt-4.1,img_and_text,run_7
+NK T Cell,"['KLRK1', 'GZMH', 'KLRB1', 'KLRD1', 'SLAMF6', 'CXCR6', 'TBX21']","['FGFBP2', 'NCR1', 'CD160']",7,10,0.7,11.88765413,2.971913534,4,cluster_3,gpt-4.1,img_and_text,run_7
+Naive T Cell,"['SELL', 'TCF7', 'LCK', 'CD27', 'CD28', 'ICOS', 'CD5']","['CCR7', 'IL7R', 'BACH2']",7,10,0.7,13.09661606,2.619323213,5,cluster_3,gpt-4.1,img_and_text,run_7
+Melanocyte,['SOX10'],"['DCT', 'MITF', 'TYR', 'KIT', 'MLPH', 'GPR143', 'PMEL', 'BIRC7', 'AKT2']",1,10,0.1,42.57508469,42.57508469,1,cluster_2,gpt-4o,img_and_text,run_7
+Merkel cell,"['SOX5', 'IL1RAP', 'CPEB1', 'MAPK8IP3']","['KRT20', 'GRP', 'REL', 'ITGAE', 'TSHR', 'TRPM2']",4,10,0.4,18.72284651,9.361423254,2,cluster_2,gpt-4o,img_and_text,run_7
+Langerhans cell,[],"['CD1A', 'LAMP3', 'CCR6', 'FCER1A', 'ZAP70', 'IL17RA', 'CXCR6', 'CLEC4A', 'LILRA2', 'HCK']",0,10,0,,,3,cluster_2,gpt-4o,img_and_text,run_7
+Keratinocyte stem cell,[],"['CD44', 'ITGB1', 'FOXP1', 'ITGAX', 'KLF4', 'TNFSF14', 'SOX2', 'STAT5A', 'GATA3', 'ETS1']",0,10,0,,,4,cluster_2,gpt-4o,img_and_text,run_7
+Fibroblast,[],"['PDGFRA', 'COL1A1', 'FGFR2', 'THY1', 'PRICKLE2', 'VIM', 'FZD9', 'TLR4', 'VEGFA', 'CDH2']",0,10,0,,,5,cluster_2,gpt-4o,img_and_text,run_7
+CD8+ cytotoxic T cell,"['CD3G', 'CD247', 'LCK', 'ZAP70', 'CD8B', 'PRKCQ', 'ITGAL', 'CXCR3', 'GZMK']",['TRAC'],9,10,0.9,18.57620393,18.57620393,1,cluster_3,gpt-5.2,img_and_text,run_7
+Natural killer (NK) cell,"['KLRD1', 'KLRK1', 'PRF1', 'GZMB']","['NCR1', 'FCGR3A', 'FGFBP2', 'S1PR5', 'SIGLEC7', 'KLRF1']",4,10,0.4,14.33361685,7.166808426,2,cluster_3,gpt-5.2,img_and_text,run_7
+Regulatory T cell (Treg),"['FOXP3', 'IL2RA', 'CTLA4', 'IKZF2', 'TIGIT', 'CCR4', 'TNFRSF18', 'LAG3', 'PDCD1']",['CCR8'],9,10,0.9,9.102112505,3.034037502,3,cluster_3,gpt-5.2,img_and_text,run_7
+T helper 1 (Th1) cell,"['TBX21', 'IFNG', 'CXCR6', 'STAT4', 'RUNX3', 'IL18R1', 'IL18RAP', 'EOMES']","['IL12RB2', 'TNF']",8,10,0.8,4.250718594,1.062679648,4,cluster_3,gpt-5.2,img_and_text,run_7
+γδ T cell,"['TRDC', 'IL21R', 'NCR3', 'BTLA']","['TRGC1', 'TRGC2', 'CCR6', 'IL17RA', 'CD160', 'GADD45G']",4,10,0.4,6.468521178,1.293704236,5,cluster_3,gpt-5.2,img_and_text,run_7
+Melanocyte,"['SOX10', 'MITF', 'DCT']","['TYR', 'PMEL', 'MART1', 'PAX3', 'SXMD1', 'GPNMB', 'SOX5']",3,10,0.3,37.79823303,37.79823303,1,cluster_1,gpt-4o,img_and_text,run_7
+Keratinocyte,['CDH1'],"['KRT1', 'KRT5', 'KRT10', 'TP63', 'IVL', 'DSG1', 'FLG', 'CLDN1', 'DSC1']",1,10,0.1,44.16083527,22.08041763,2,cluster_1,gpt-4o,img_and_text,run_7
+Fibroblast,[],"['VIM', 'FSP1', 'COL1A1', 'COL3A1', 'ACTA2', 'CD90', 'PDGFRB', 'FN1', 'THY1', 'SPARC']",0,10,0,,,3,cluster_1,gpt-4o,img_and_text,run_7
+Langerhans Cell,[],"['CD1A', 'LAMP3', 'CD207', 'CD83', 'ITGAM', 'ITGAX', 'HLA-DR', 'CCR7', 'CD74', 'LILRB1']",0,10,0,,,4,cluster_1,gpt-4o,img_and_text,run_7
+Merkel Cell,[],"['KRT20', 'NGFR', 'POU4F3', 'SOX2', 'VAMP3', 'TPH1', 'CHGA', 'CALCA', 'ATP2A3', 'HPCAL1']",0,10,0,,,5,cluster_1,gpt-4o,img_and_text,run_7
+Macrophage (CD14+ monocyte-derived),"['CSF1R', 'FCGR1A', 'SIGLEC1', 'C5AR1', 'CCR1', 'AQP9', 'PLA2G7', 'CPVL']","['SLC11A1', 'MSR1']",8,10,0.8,34.12322968,34.12322968,1,cluster_4,gpt-5.2,img_and_text,run_7
+M2-like / tissue-resident macrophage (MRC1+),"['MERTK', 'FOLR2', 'VSIG4', 'STAB1', 'PPARG', 'LILRB4', 'TGFB1', 'PLTP']","['CD5L', 'HSD11B1']",8,10,0.8,19.73028839,9.865144193,2,cluster_4,gpt-5.2,img_and_text,run_7
+"Monocyte (classical, FCN1+)","['FCN1', 'CLEC12A', 'CSF3R', 'PTAFR', 'TLR2', 'TLR4', 'P2RY13']","['S100A8', 'S100A9', 'IL1RAP']",7,10,0.7,23.4063858,7.802128599,3,cluster_4,gpt-5.2,img_and_text,run_7
+Conventional dendritic cell (CD1C+ cDC2 / dermal DC),"['FCER1A', 'CLEC10A', 'CIITA', 'CD86']","['CD1C', 'CD1E', 'CD1B', 'FLT3', 'CCR7', 'LAMP3']",4,10,0.4,23.08445781,5.771114454,4,cluster_4,gpt-5.2,img_and_text,run_7
+CD4+ T cell,[],"['CD3G', 'LCK', 'TRAF3IP3', 'IL7R', 'LEF1', 'TCF7', 'ICOS', 'CTLA4', 'PDCD1', 'FOXP3']",0,10,0,,,5,cluster_4,gpt-5.2,img_and_text,run_7
+Macrophage,"['LILRA5', 'CLEC4M', 'CD163', 'FPR2', 'VSIG4']","['TIGD5', 'APOBEC3G', 'CYP2J2', 'TNF', 'HAVCR1']",5,10,0.5,21.73525386,21.73525386,1,cluster_4,gpt-4o,img_and_text,run_7
+Monocyte,"['CLEC12A', 'CD33', 'CSF1R', 'TLR4', 'CD86', 'FGR']","['CD1C', 'CYP27B1', 'CCR2', 'DCT']",6,10,0.6,25.80996164,12.90498082,2,cluster_4,gpt-4o,img_and_text,run_7
+Dendritic Cell,"['CD209', 'HCK', 'ITGAX', 'LY75']","['CD74', 'HLA-DRB1', 'ZAP70', 'CLEC9A', 'CCR7', 'STAT5A']",4,10,0.4,22.24276066,7.414253553,3,cluster_4,gpt-4o,img_and_text,run_7
+Helper T Cell,[],"['CD4', 'CD3D', 'ICOS', 'CD28', 'CD40LG', 'HLA-DMA', 'TRAF1', 'BATF', 'BCL11B', 'CCR4']",0,10,0,,,4,cluster_4,gpt-4o,img_and_text,run_7
+Natural Killer Cell,[],"['NCR1', 'PRF1', 'GZMB', 'KLRD1', 'NCAM1', 'FCGR3A', 'IL2RG', 'IFNG', 'LY6C1', 'MICA']",0,10,0,,,5,cluster_4,gpt-4o,img_and_text,run_7
+Melanocyte-like cells,['TSPAN10'],"['MELTF', 'MLPH', 'PRAME', 'TRPM1', 'BIRC7', 'NOTCH2NLA', 'AKT2', 'PABPC1L', 'CDK2']",1,10,0.1,8.480089188,8.480089188,1,cluster_2,gpt-4o,text_only,run_7
+Basal keratinocyte-like cells,['TSPAN10'],"['AKT2', 'CDK2', 'PABPC1L', 'BIRC7', 'TRPM1', 'NOTCH2NLA', 'PRAME', 'MELTF', 'MLPH']",1,10,0.1,8.480089188,4.240044594,2,cluster_2,gpt-4o,text_only,run_7
+Langerhans cell-like,['TSPAN10'],"['TRPM1', 'BIRC7', 'NOTCH2NLA', 'CDK2', 'MLPH', 'PRAME', 'AKT2', 'PABPC1L', 'MELTF']",1,10,0.1,8.480089188,2.826696396,3,cluster_2,gpt-4o,text_only,run_7
+Merkel cell-like,['TSPAN10'],"['BIRC7', 'TRPM1', 'NOTCH2NLA', 'MLPH', 'AKT2', 'PABPC1L', 'PRAME', 'CDK2', 'MELTF']",1,10,0.1,8.480089188,2.120022297,4,cluster_2,gpt-4o,text_only,run_7
+Dermal fibroblast-like cells,['TSPAN10'],"['PRAME', 'BIRC7', 'AKT2', 'PABPC1L', 'MLPH', 'TRPM1', 'NOTCH2NLA', 'CDK2', 'MELTF']",1,10,0.1,8.480089188,1.696017838,5,cluster_2,gpt-4o,text_only,run_7
+Melanocyte,"['SOX10', 'MITF', 'DCT']","['PM20D2', 'FABP7', 'RAL2', 'KIT', 'GPR135', 'ETV1', 'LAMC2']",3,10,0.3,42.43363571,42.43363571,1,cluster_6,gpt-4o,img_and_text,run_7
+Keratinocyte,['CDH1'],"['TP63', 'KRT14', 'OVOL1', 'LMO2', 'EGFR', 'STH', 'MUC1', 'HSD17B1', 'SIRT7']",1,10,0.1,52.3231163,26.16155815,2,cluster_6,gpt-4o,img_and_text,run_7
+Fibroblast,[],"['COL1A1', 'PDGFRA', 'VIM', 'PLA2G6', 'FBLN1', 'GPR158', 'FZD9', 'CXCR12', 'CES1', 'NR3C2']",0,10,0,,,3,cluster_6,gpt-4o,img_and_text,run_7
+Langerhans Cell,['TSPAN10'],"['CD207', 'ITGAE', 'ZBTB46', 'CCR7', 'PTPN22', 'TLR5', 'KCNQ1', 'DC-STAMP', 'CD68']",1,10,0.1,14.24010372,3.56002593,4,cluster_6,gpt-4o,img_and_text,run_7
+Macrophage,[],"['CD14', 'FCGR3A', 'ITGAX', 'OLFML3', 'TGFB1', 'CD163', 'ALOX5', 'IL10', 'C1QB', 'CD86']",0,10,0,,,5,cluster_6,gpt-4o,img_and_text,run_7
+Cytotoxic T cells,"['LCK', 'ITGAL']","['CD3E', 'CD8A', 'IL2RG', 'GZMA', 'IKZF1', 'CD96', 'GIMAP4', 'HAVCR2']",2,10,0.2,27.16307354,27.16307354,1,cluster_3,gpt-4o,text_only,run_7
+Helper T cells,"['CD5', 'SELL', 'CD28', 'ICOS', 'ITGAE', 'KLRB1']","['CD3E', 'IL2RG', 'CD2', 'TNFSF15']",6,10,0.6,9.815813382,4.907906691,2,cluster_3,gpt-4o,text_only,run_7
+Regulatory T cells,"['FOXP3', 'CTLA4', 'PDCD1', 'LAG3']","['CD3E', 'IL2RG', 'IKZF1', 'CD96', 'CCR7', 'IL10']",4,10,0.4,11.28347135,3.761157115,3,cluster_3,gpt-4o,text_only,run_7
+Memory T cells,"['CD27', 'CD7', 'S1PR1']","['CD3E', 'CD8A', 'IL2RG', 'CCR7', 'CD44', 'ITGB3', 'S1PR5']",3,10,0.3,9.85461235,2.463653088,4,cluster_3,gpt-4o,text_only,run_7
+Gamma delta T cells,"['GZMB', 'CXCR3', 'KLRK1', 'TRDC', 'LTA']","['CD3E', 'CD8A', 'CD96', 'FCER1G', 'CCR6']",5,10,0.5,14.37514048,2.875028095,5,cluster_3,gpt-4o,text_only,run_7
+Macrophages,"['TREM2', 'MARCO', 'ADGRE1', 'FCGR1A']","['CD68', 'MRC1', 'ITGB2', 'GRN', 'CYBB', 'CTSC']",4,10,0.4,14.22327381,14.22327381,1,cluster_4,gpt-4o,text_only,run_7
+Monocytes,"['TLR4', 'CD86', 'ITGAM', 'CCR5']","['CD14', 'FCGR2A', 'MPO', 'CCR2', 'CD36', 'LY86']",4,10,0.4,25.66834581,12.8341729,2,cluster_4,gpt-4o,text_only,run_7
+Dendritic Cells,"['CD209', 'CLEC4A', 'CD80', 'ITGAX']","['ITGB2', 'CD4', 'HLA-DRA', 'CD1C', 'CD83', 'IL3RA']",4,10,0.4,22.67598248,7.558660825,3,cluster_4,gpt-4o,text_only,run_7
+Helper T Cells,['IL2RA'],"['CD4', 'ICOS', 'CD28', 'CD40LG', 'STAT5B', 'PRKCQ', 'GATA3', 'LEF1', 'SELL']",1,10,0.1,9.199683189,2.299920797,4,cluster_4,gpt-4o,text_only,run_7
+Kupffer Cells,"['MARCO', 'STAB1', 'VSIG4', 'FOLR2', 'CR1', 'CD163']","['CD68', 'MRC1', 'CLEC4F', 'FCGR3A']",6,10,0.6,33.96050024,6.792100048,5,cluster_4,gpt-4o,text_only,run_7
+Macrophage,"['CD163', 'VSIG4', 'MARCO', 'CLEC4D', 'HAVCR2', 'CD209', 'STAB1', 'LILRB4', 'CD300E', 'SIGLEC1']",[],10,10,1,29.75427189,29.75427189,1,cluster_4,gpt-4.1,img_and_text,run_7
+Monocyte,"['FCN1', 'CCR1', 'LY75', 'CLEC12A', 'SIGLEC7', 'SLAMF8', 'FCGR1A', 'CD300A', 'CD33']",['SELL'],9,10,0.9,17.40099888,8.700499442,2,cluster_4,gpt-4.1,img_and_text,run_7
+Dendritic Cell,"['ITGAX', 'CD209', 'CD86']","['CLEC9A', 'CD1C', 'LY9', 'CD1E', 'LAMP3', 'FCRL3', 'CCR7']",3,10,0.3,26.90068754,8.966895845,3,cluster_4,gpt-4.1,img_and_text,run_7
+CD4+ T cell,"['SATB1', 'IL2RA']","['CD40LG', 'CD28', 'TRAF1', 'ICOS', 'TCF7', 'FOXP3', 'CD3G', 'CD5']",2,10,0.2,6.027401209,1.506850302,4,cluster_4,gpt-4.1,img_and_text,run_7
+M2-polarized Macrophage,"['CD163', 'CCL18', 'FOLR2', 'CD209', 'VSIG4', 'CD1D', 'PPARG']","['MRC1', 'CCL22', 'CD101']",7,10,0.7,22.60282741,4.520565483,5,cluster_4,gpt-4.1,img_and_text,run_7
+Melanocyte / melanoma tumor cell (melanocytic lineage),"['MITF', 'DCT', 'SOX10', 'PAX3', 'EDNRB', 'CSPG4', 'MAGEA3']","['MAGEA1', 'MAGEC2', 'GPR143']",7,10,0.7,37.66572932,37.66572932,1,cluster_6,gpt-5.2,img_and_text,run_7
+Keratinocyte (basal/squamous tumor-like epithelial cell),[],"['KRT5', 'KRT14', 'TP63', 'KRT15', 'KRT17', 'IVL', 'FLG', 'DSG1', 'DSP', 'JUP']",0,10,0,,,2,cluster_6,gpt-5.2,img_and_text,run_7
+Dermal fibroblast / myofibroblast,[],"['COL1A1', 'COL1A2', 'DCN', 'LUM', 'COL3A1', 'TAGLN', 'ACTA2', 'MYL9', 'RGS5', 'PDGFRB']",0,10,0,,,3,cluster_6,gpt-5.2,img_and_text,run_7
+Macrophage (tumor-associated macrophage / phagocyte),[],"['CSF1R', 'C5AR1', 'LILRB1', 'LILRB2', 'LILRB4', 'VSIG4', 'MARCO', 'TREM2', 'STAB1', 'SIGLEC1']",0,10,0,,,4,cluster_6,gpt-5.2,img_and_text,run_7
+Cytotoxic T cell / NK-like cytotoxic lymphocyte,[],"['CD8B', 'TRDC', 'NCR1', 'KLRD1', 'KLRK1', 'FGFBP2', 'GZMB', 'PRF1', 'TRAC', 'NKG7']",0,10,0,,,5,cluster_6,gpt-5.2,img_and_text,run_7
+Melanocyte,"['SOX10', 'MITF', 'DCT', 'EDNRB']","['MLANA', 'ERBB3', 'TYRP1', 'GPR143', 'PMEL', 'FSCN1']",4,10,0.4,45.61591053,45.61591053,1,cluster_6,gpt-4o,text_only,run_7
+Keratinocyte,['CDH3'],"['ATP1A1', 'CDK2', 'KRT5', 'KRT14', 'FLG', 'LAMA3', 'ITGA6', 'DSC2', 'DSP']",1,10,0.1,39.18273926,19.59136963,2,cluster_6,gpt-4o,text_only,run_7
+Fibroblast,[],"['ADGRG1', 'CDK2', 'PDGFRA', 'VIM', 'MMP2', 'COL1A1', 'LUM', 'TGFB1', 'DCN', 'FAP']",0,10,0,,,3,cluster_6,gpt-4o,text_only,run_7
+Langerhans Cell,[],"['S100A1', 'CD207', 'LAMP3', 'CD74', 'HLA-DRA', 'CD1A', 'CCR7', 'ITGAM', 'ITGAX', 'FCER1A']",0,10,0,,,4,cluster_6,gpt-4o,text_only,run_7
+Adipocyte,[],"['AKT2', 'PPARG', 'FABP4', 'CIDEA', 'PLIN1', 'LEP', 'ADIPOQ', 'LIPE', 'SCD', 'DPT']",0,10,0,,,5,cluster_6,gpt-4o,text_only,run_7
+Melanocyte,['CAPN3'],"['MLANA', 'ADGRG1', 'PM20D2', 'SYP', 'SCRIB', 'DKC1', 'S100A1', 'EEF1G', 'LAPTM4B']",1,10,0.1,18.60536003,18.60536003,1,cluster_1,gpt-4o,text_only,run_7
+Keratinocyte,['HES6'],"['FES', 'MAGEA1', 'TMEM200A', 'CACNA1B', 'BTC1', 'RAB27A', 'PTGS1', 'NPC1', 'ABI3']",1,10,0.1,10.34839153,5.174195766,2,cluster_1,gpt-4o,text_only,run_7
+Fibroblast,[],"['OGR1', 'CPEB2', 'PLEKHA2', 'SPP1', 'DCUN1D4', 'KPNA3', 'CRH1', 'HTR7', 'PM20D2', 'TIMP2']",0,10,0,,,3,cluster_1,gpt-4o,text_only,run_7
+T-cell,[],"['MRC1', 'CD59', 'SH2D1A', 'CD58', 'CXCR5', 'IL21', 'CD28', 'IL2RA', 'RAPGEF6', 'INDP5D']",0,10,0,,,4,cluster_1,gpt-4o,text_only,run_7
+Macrophage,[],"['CCR5', 'CCR8', 'IL18RAP', 'PTGS2', 'CD300E', 'ALOX5', 'PSEN2', 'CD86', 'SIGLEC9', 'VSIR']",0,10,0,,,5,cluster_1,gpt-4o,text_only,run_7
+Melanoma / malignant melanocytic cell (proliferative melanocyte),"['SOX10', 'PAX3', 'EDNRB', 'TSPAN10', 'CSPG4']","['MITF', 'DCT', 'SLC24A4', 'MAGEA3', 'MAGEA1']",5,10,0.5,33.15093803,33.15093803,1,cluster_2,gpt-5.2,img_and_text,run_7
+Keratinocyte (basal/squamous epithelial tumor cell),"['RIPK4', 'CARD14']","['LAMC2', 'KCNQ1', 'CDH1', 'CLDN7', 'TGM3', 'TRPS1', 'CDCP1', 'TMPRSS13']",2,10,0.2,8.186860085,4.093430042,2,cluster_2,gpt-5.2,img_and_text,run_7
+CD8+ cytotoxic T cell,[],"['CD247', 'LCK', 'ZAP70', 'CD3G', 'CD8B', 'PRF1', 'GZMB', 'FGFBP2', 'KLRD1', 'NCR1']",0,10,0,,,3,cluster_2,gpt-5.2,img_and_text,run_7
+Monocyte / inflammatory macrophage,[],"['FCN1', 'SLC11A1', 'CLEC7A', 'C3AR1', 'FPR1', 'TLR2', 'TLR4', 'NOD2', 'CSF1R', 'IRF5']",0,10,0,,,4,cluster_2,gpt-5.2,img_and_text,run_7
+Conventional dendritic cell (cDC2 / CD1C+ DC),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'LY75', 'CIITA', 'CD80', 'CD86', 'FLT3', 'IRF8']",0,10,0,,,5,cluster_2,gpt-5.2,img_and_text,run_7
+Melanocyte,"['SOX10', 'DCT', 'MITF', 'EN2', 'EDNRB', 'NT5DC3', 'MAGEA3', 'CLCN3']","['MAGEA1', 'LMO2']",8,10,0.8,31.15855429,31.15855429,1,cluster_6,gpt-4.1,img_and_text,run_7
+Melanoma cell,"['CSPG4', 'SSX1', 'TSPAN10']","['APOBEC3F', 'SPAG8', 'PRAME', 'GBX2', 'MAGEC1', 'CARD14', 'TRPM3']",3,10,0.3,20.92820326,10.46410163,2,cluster_6,gpt-4.1,img_and_text,run_7
+Melanocyte progenitor/stem cell,"['LIN28B', 'TFAP2A', 'LEF1', 'BAALC']","['SOX2', 'PROM1', 'FOXG1', 'BCL11B', 'FOXD2', 'GATA3']",4,10,0.4,31.18041801,10.39347267,3,cluster_6,gpt-4.1,img_and_text,run_7
+Merkel cell,"['SYP', 'SNAP25', 'CAMK2A', 'SCG2', 'NCAM1', 'GABRB3']","['ENKUR', 'NEFH', 'CAMK1', 'CALB2']",6,10,0.6,9.819195231,2.454798808,4,cluster_6,gpt-4.1,img_and_text,run_7
+Epithelioid dendritic cell,[],"['CLEC10A', 'CD209', 'CD1C', 'CLEC9A', 'CD86', 'ITGAX', 'TNFSF13', 'BATF3', 'CD40', 'FCER1A']",0,10,0,,,5,cluster_6,gpt-4.1,img_and_text,run_7
+Melanocyte,"['SOX10', 'EDNRB']","['DCT', 'MITF', 'LAMC2', 'MC1R', 'SYNGR3', 'ASCL2', 'CBLN1', 'PEG10']",2,10,0.2,45.35328102,45.35328102,1,cluster_2,gpt-4.1,img_and_text,run_7
+Melanoma cell,"['TSPAN10', 'LURAP1']","['MAGEA3', 'MAGEC1', 'MAGEC2', 'SSX1', 'SSX2', 'CTAG1B', 'PRAME', 'CDCP1']",2,10,0.2,17.99472523,8.997362614,2,cluster_2,gpt-4.1,img_and_text,run_7
+Melanocyte stem cell,[],"['LIN28B', 'SOX2', 'NEXN', 'CBARP', 'PROM1', 'TCF7', 'INSC', 'CDKN2A', 'CD44', 'WDR72']",0,10,0,,,3,cluster_2,gpt-4.1,img_and_text,run_7
+Immature Schwann cell,['NCAM1'],"['MPZ', 'SOX8', 'S100A1', 'ACE', 'NEFH', 'GABRB3', 'NELF', 'EN2', 'BFSP1']",1,10,0.1,7.688529968,1.922132492,4,cluster_2,gpt-4.1,img_and_text,run_7
+Pigment-laden macrophage (melanophage),[],"['CD68', 'MERTK', 'MARCO', 'FCGR1A', 'CLEC10A', 'CD163', 'VSIG4', 'TREM2', 'FOLR2', 'CD5L']",0,10,0,,,5,cluster_2,gpt-4.1,img_and_text,run_7
+Melanocyte (mature pigment-producing),"['MITF', 'DCT', 'EDNRB', 'PAX3', 'SOX10', 'CSPG4', 'TFAP2A']","['TRPM1', 'MLPH', 'SLC24A4']",7,10,0.7,44.18338503,44.18338503,1,cluster_6,gpt-5.2,text_only,run_7
+Melanoma cell (proliferative/melanocytic tumor-like state),"['MAGEA3', 'SSX1', 'CTAG1B']","['PRAME', 'BIRC7', 'MAGEA1', 'SSX2', 'PASD1', 'CCNB3', 'CDKN2A']",3,10,0.3,3.779729207,1.889864604,2,cluster_6,gpt-5.2,text_only,run_7
+Skin-resident CD8 T cell (cytotoxic/effector memory-like),[],"['CD3G', 'CD8B', 'LCK', 'ZAP70', 'PRF1', 'GZMB', 'FGFBP2', 'KLRD1', 'KLRK1', 'EOMES']",0,10,0,,,3,cluster_6,gpt-5.2,text_only,run_7
+"Macrophage (dermal, scavenger/phagocytic program)",[],"['CSF1R', 'MERTK', 'MARCO', 'VSIG4', 'TREM2', 'C5AR1', 'CTSC', 'LPL', 'AOAH', 'CPVL']",0,10,0,,,4,cluster_6,gpt-5.2,text_only,run_7
+"Dendritic cell (conventional, antigen-presenting)",[],"['FCER1A', 'CD1C', 'CD1E', 'CD1B', 'CLEC10A', 'CLEC4C', 'FLT3', 'CIITA', 'LAMP3', 'CCR7']",0,10,0,,,5,cluster_6,gpt-5.2,text_only,run_7
+"Dermal macrophage (MRC1+ tissue-resident, phagocytic)","['CSF1R', 'MERTK', 'STAB1', 'VSIG4', 'SIGLEC1', 'FOLR2', 'CD163', 'CPVL', 'C5AR1']",['MRC1'],9,10,0.9,39.92629316,39.92629316,1,cluster_4,gpt-5.2,text_only,run_7
+Classical monocyte (CD14+ inflammatory myeloid),"['FCN1', 'CLEC5A', 'CCR1', 'AQP9', 'BST1', 'LILRB2', 'IRF5', 'GBP5']","['SLC11A1', 'LILRA2']",8,10,0.8,16.11013296,8.055066481,2,cluster_4,gpt-5.2,text_only,run_7
+Monocyte-derived inflammatory macrophage (NLRP3/IL1 axis-high),"['NLRP3', 'IL1B', 'CXCL10', 'CXCL11', 'CIITA', 'IRF8']","['CASP1', 'TNF', 'IDO1', 'NLRC5']",6,10,0.6,16.16648507,5.388828357,3,cluster_4,gpt-5.2,text_only,run_7
+Conventional dendritic cell (CD1C+ antigen-presenting DC),"['FCER1A', 'CLEC10A', 'CD86', 'CD80', 'LY75']","['CD1C', 'CD1E', 'CD1B', 'FLT3', 'CCR7']",5,10,0.5,12.77675776,3.194189441,4,cluster_4,gpt-5.2,text_only,run_7
+"CD4+ T cell (skin-associated, non-cytotoxic)",[],"['CD3G', 'TRAC', 'LCK', 'TRAF3IP3', 'TCF7', 'LEF1', 'IL7R', 'ICOS', 'CTLA4', 'FOXP3']",0,10,0,,,5,cluster_4,gpt-5.2,text_only,run_7
+Melanocyte (pigmented melanocyte),"['SOX10', 'EDNRB']","['TRPM1', 'MLPH', 'MELTF', 'PRAME', 'MITF', 'DCT', 'SLC24A4', 'RPE65']",2,10,0.2,45.35328102,45.35328102,1,cluster_2,gpt-5.2,text_only,run_7
+Proliferating melanocyte / melanocytic progenitor-like state,[],"['CDK2', 'CCNB3', 'AURKC', 'CDKN2A', 'RBL2', 'INCA1', 'FZR1', 'MRE11', 'LIG4', 'MDM4']",0,10,0,,,2,cluster_2,gpt-5.2,text_only,run_7
+Cytotoxic T / NK-like lymphocyte,[],"['PRF1', 'GZMB', 'FGFBP2', 'KLRD1', 'NCR1', 'KLRK1', 'KLRC1', 'KLRC2', 'EOMES', 'TBX21']",0,10,0,,,3,cluster_2,gpt-5.2,text_only,run_7
+Monocyte / macrophage lineage (dermal macrophage-like),[],"['CSF1R', 'FCGR1A', 'FCGR2A', 'CX3CR1', 'C3AR1', 'CTSC', 'CYBB', 'LIPA', 'MERTK', 'TREM2']",0,10,0,,,4,cluster_2,gpt-5.2,text_only,run_7
+"Dendritic cell (conventional DC, skin antigen-presenting cell-like)",[],"['FLT3', 'FCER1A', 'CD1C', 'CLEC10A', 'CLEC4C', 'LAMP3', 'CIITA', 'CD1B', 'CD1D', 'BATF3']",0,10,0,,,5,cluster_2,gpt-5.2,text_only,run_7
+Cytotoxic CD8 T cell (effector/activated),"['PRF1', 'GZMB', 'EOMES', 'KLRD1']","['CD8A', 'CD3E', 'CD2', 'GZMA', 'FGFBP2', 'NKG7']",4,10,0.4,9.435464978,9.435464978,1,cluster_3,gpt-5.2,text_only,run_7
+Regulatory T cell (Treg),"['FOXP3', 'IL2RA', 'CTLA4', 'TIGIT', 'IKZF2', 'TNFRSF18', 'CCR4', 'PDCD1']","['IL10', 'CCR8']",8,10,0.8,8.210338652,4.105169326,2,cluster_3,gpt-5.2,text_only,run_7
+"Tissue-resident memory T cell (TRM-like, skin-associated)","['ITGAE', 'CXCR6', 'S1PR1', 'LCK', 'TRAF3IP3', 'CD27', 'SELL']","['IL15RA', 'TXK', 'LEF1']",7,10,0.7,11.31102637,3.770342123,3,cluster_3,gpt-5.2,text_only,run_7
+Natural killer (NK) cell,"['KLRK1', 'KLRC1', 'KLRC2', 'GZMH', 'KLRG1', 'XCL2']","['NCR1', 'SIGLEC7', 'S1PR5', 'TRPM2']",6,10,0.6,11.54679338,2.886698345,4,cluster_3,gpt-5.2,text_only,run_7
+Gamma-delta T cell,"['TRDC', 'ZAP70', 'LAT', 'TRAF1', 'RUNX3', 'CST7', 'IL18R1', 'IL18RAP', 'CXCR3', 'TBX21']",[],10,10,1,8.194254112,1.638850822,5,cluster_3,gpt-5.2,text_only,run_7
+Melanocyte,"['SOX10', 'MITF', 'DCT', 'CDH1', 'EDNRB']","['FABP7', 'SLC45A2', 'PAX3', 'MC1R', 'ARNTL']",5,10,0.5,41.97761765,41.97761765,1,cluster_1,gpt-4.1,img_and_text,run_7
+Keratinocyte,"['CDH3', 'TFAP2A']","['MUC1', 'CLDN7', 'KRTAP1-5', 'RIPK4', 'TGM3', 'LAMC2', 'CDH23', 'RHOH']",2,10,0.2,46.87874985,23.43937492,2,cluster_1,gpt-4.1,img_and_text,run_7
+Fibroblast,"['FDFT1', 'GDF15']","['COL25A1', 'PDGFRA', 'PDGFRB', 'TGFB1', 'IGF1', 'WNT4', 'DISC1', 'APOL3']",2,10,0.2,36.50137711,12.1671257,3,cluster_1,gpt-4.1,img_and_text,run_7
+Endothelial Cell,['FGF1'],"['PECAM1', 'ESM1', 'CDH5', 'VWF', 'PLVAP', 'MPLKIP', 'MMP9', 'ANGPT2', 'VEGFD']",1,10,0.1,14.12745953,3.531864882,4,cluster_1,gpt-4.1,img_and_text,run_7
+Dendritic Cell,[],"['CLEC9A', 'CD209', 'CD1C', 'CD86', 'ITGAX', 'CD80', 'FCER1A', 'SIGLEC1', 'ITGB7', 'FCRL3']",0,10,0,,,5,cluster_1,gpt-4.1,img_and_text,run_7
+Melanocyte / melanocytic lineage cell,"['MITF', 'SOX10', 'DCT', 'EDNRB']","['TRPM1', 'MLPH', 'MELTF', 'PRAME', 'PAX3', 'TSPAN10']",4,10,0.4,41.43181324,41.43181324,1,cluster_1,gpt-5.2,text_only,run_7
+Cytotoxic T cell (CD8-like),['FGFBP2'],"['CD3E', 'CD8A', 'CD8B', 'LCK', 'ZAP70', 'CD247', 'PRF1', 'GZMB', 'TRAC']",1,10,0.1,7.717250824,3.858625412,2,cluster_1,gpt-5.2,text_only,run_7
+Regulatory T cell (Treg),[],"['FOXP3', 'IL2RA', 'CTLA4', 'TIGIT', 'IKZF2', 'TNFRSF18', 'CCR4', 'CCR8', 'PDCD1', 'LAG3']",0,10,0,,,3,cluster_1,gpt-5.2,text_only,run_7
+Monocyte / inflammatory macrophage,[],"['FCN1', 'CSF1R', 'SLC11A1', 'TLR2', 'TLR4', 'IL1B', 'C5AR1', 'FPR1', 'AQP9', 'ITGAM']",0,10,0,,,4,cluster_1,gpt-5.2,text_only,run_7
+Tissue-resident macrophage (M2-like / scavenger macrophage),[],"['MERTK', 'STAB1', 'VSIG4', 'FOLR2', 'CD163', 'MARCO', 'TREM2', 'SIGLEC1', 'IL10RA', 'PPARG']",0,10,0,,,5,cluster_1,gpt-5.2,text_only,run_7
+Melanocyte,[],"['MLANA', 'S100A1', 'ATP1A1', 'LAPTM4B', 'FBL', 'EEF1G', 'ADGRG1', 'CD59', 'TIMP2', 'CYBB']",0,10,0,,,1,cluster_1,gpt-4.1,text_only,run_7
+CD8+ T cell,[],"['CD3E', 'CD8A', 'CD2', 'IL2RG', 'GZMA', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL', 'ITGB2']",0,10,0,,,2,cluster_1,gpt-4.1,text_only,run_7
+Monocyte / Macrophage,[],"['CD14', 'CYBB', 'CTSC', 'MRC1', 'CD68', 'GRN', 'LIPA', 'FCGR2A', 'CD4', 'CD5']",0,10,0,,,3,cluster_1,gpt-4.1,text_only,run_7
+CD4+ T cell,[],"['CD4', 'FCGR2A', 'CCND2', 'IKZF1', 'CD5', 'CD14', 'CYBB', 'MRC1', 'CD68', 'CTSC']",0,10,0,,,4,cluster_1,gpt-4.1,text_only,run_7
+Skin-resident Macrophage,[],"['MRC1', 'GRN', 'LIPA', 'CD68', 'FCGR2A', 'CTSC', 'CYBB', 'CD14', 'CD5', 'IKZF1']",0,10,0,,,5,cluster_1,gpt-4.1,text_only,run_7
+Melanocyte-like cell,[],"['TRPM1', 'MLPH', 'MELTF', 'PRAME', 'AKT2', 'NOTCH2NLA', 'PABPC1L', 'CDK2', 'BIRC7', 'MED12L']",0,10,0,,,1,cluster_2,gpt-4.1,text_only,run_7
+Activated/Tumor-associated melanocytic cell,[],"['EEF1G', 'LAPTM4B', 'ERBB3', 'ATP1A1', 'FBL', 'S100A1', 'TIMP2', 'CD59', 'ADGRG1', 'CD44']",0,10,0,,,2,cluster_2,gpt-4.1,text_only,run_7
+T cell (cytotoxic or memory state),[],"['CD3E', 'CD8A', 'CD2', 'IL2RG', 'GZMA', 'CCND2', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",0,10,0,,,3,cluster_2,gpt-4.1,text_only,run_7
+Monocyte/Macrophage-like cell,[],"['CD14', 'CYBB', 'CTSC', 'MRC1', 'CD4', 'FCGR2A', 'CD68', 'GRN', 'LIPA', 'CD44']",0,10,0,,,4,cluster_2,gpt-4.1,text_only,run_7
+Skin-resident stromal/fibroblast-like cell,[],"['TIMP2', 'FBL', 'EEF1G', 'ATP1A1', 'CD59', 'ADGRG1', 'LAPTM4B', 'ERBB3', 'S100A1', 'MLANA']",0,10,0,,,5,cluster_2,gpt-4.1,text_only,run_7
+Cytotoxic T Lymphocyte (CD8+ T Cell),['CD3G'],"['CD3E', 'CD8A', 'CD2', 'IL2RG', 'GZMA', 'CCND2', 'IKZF1', 'CD96', 'GIMAP4']",1,10,0.1,23.34224129,23.34224129,1,cluster_3,gpt-4.1,text_only,run_7
+Helper T Cell (CD4+ T Cell),"['CD247', 'IL2RA', 'TCF7', 'ZAP70', 'GATA3', 'ICOS', 'CD5', 'CD6', 'CD28']",['LEF1'],9,10,0.9,11.75752327,5.878761636,2,cluster_3,gpt-4.1,text_only,run_7
+Memory T Cell,"['CD27', 'RUNX3', 'CD7', 'CD84', 'TCF7', 'SELL', 'KLRB1']","['CCR7', 'ICOSLG', 'MAL']",7,10,0.7,6.906304904,2.302101635,3,cluster_3,gpt-4.1,text_only,run_7
+Natural Killer (NK) Cell,"['KLRD1', 'PRF1', 'GZMB', 'KLRG1', 'EOMES', 'GZMH']","['NCR1', 'FGFBP2', 'NKG7', 'KLRF1']",6,10,0.6,11.77945272,2.94486318,4,cluster_3,gpt-4.1,text_only,run_7
+Regulatory T Cell,"['FOXP3', 'CTLA4', 'TIGIT', 'IKZF2', 'IL2RB', 'BTLA', 'IKZF3', 'TNFRSF18']","['CD96', 'CD101']",8,10,0.8,12.6243608,2.52487216,5,cluster_3,gpt-4.1,text_only,run_7
+Dermal Macrophage,"['FCGR1A', 'FGR']","['ITGB2', 'CD14', 'CYBB', 'CTSC', 'MRC1', 'FCGR2A', 'CD68', 'GRN']",2,10,0.2,13.61256695,13.61256695,1,cluster_4,gpt-4.1,text_only,run_7
+Dermal Monocyte-Derived Dendritic Cell,"['CLEC10A', 'FCER1A', 'CD209', 'CD300A', 'CD33', 'FCAR', 'ITGAX', 'C3AR1', 'SYK']",['CD1C'],9,10,0.9,19.56989627,9.784948137,2,cluster_4,gpt-4.1,text_only,run_7
+Skin Tissue Monocyte (Classical/Inflammatory),"['FCN1', 'ITGAM', 'CD86', 'C5AR1', 'CCR1', 'CD300E', 'SIGLEC9', 'CD163']","['S100A8', 'SELL']",8,10,0.8,27.26047096,9.086823652,3,cluster_4,gpt-4.1,text_only,run_7
+Tissue-Resident CD4-positive T Helper Cell,['CD84'],"['CD4', 'ICAM3', 'CD6', 'CD5', 'LAG3', 'CD40LG', 'IL2RB', 'TIGIT', 'CD27']",1,10,0.1,20.86925507,5.217313766,4,cluster_4,gpt-4.1,text_only,run_7
+Skin Granulocyte/Inflammatory Myeloid Cell,"['NCF4', 'FPR1', 'CEBPA', 'MMP9', 'CCR5']","['MPO', 'CHIT1', 'S100A12', 'GZMB', 'CAMP']",5,10,0.5,17.51785421,3.503570843,5,cluster_4,gpt-4.1,text_only,run_7
+Melanocyte-like cell,[],"['MLANA', 'MELTF', 'CDK2', 'AKT2', 'ERBB3', 'LAPTM4B', 'ADGRG1', 'S100A1', 'ATP1A1', 'FBL']",0,10,0,,,1,cluster_6,gpt-4.1,text_only,run_7
+Cytotoxic T-cell,[],"['CD3E', 'GZMA', 'PRAME', 'CD8A', 'CD2', 'IL2RG', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",0,10,0,,,2,cluster_6,gpt-4.1,text_only,run_7
+Monocyte/Macrophage-like cell,[],"['CD14', 'CYBB', 'CTSC', 'MRC1', 'FCGR2A', 'GRN', 'LIPA', 'CD68', 'CD44', 'TIMP2']",0,10,0,,,3,cluster_6,gpt-4.1,text_only,run_7
+CD4+ T helper cell,[],"['CD4', 'TRPM1', 'MLPH', 'BIRC7', 'NOTCH2NLA', 'PABPC1L', 'S100A1', 'FBL', 'ATP1A1', 'MLANA']",0,10,0,,,4,cluster_6,gpt-4.1,text_only,run_7
+Dendritic cell-like (dermal DC) population,[],"['CD86', 'CD80', 'CD83', 'CD1C', 'HLA-DQA1', 'HLA-DQB1', 'HLA-DRA', 'FCER1A', 'CCR7', 'IL21R']",0,10,0,,,5,cluster_6,gpt-4.1,text_only,run_7
+Melanocyte / melanocytic tumor cell,"['MITF', 'DCT', 'SOX10', 'EDNRB', 'TFAP2A']","['PAX3', 'TRPM3', 'SLC24A4', 'GPR158', 'CYSLTR2']",5,10,0.5,44.9102356,44.9102356,1,cluster_1,gpt-5.2,img_and_text,run_7
+Vascular endothelial cell,"['PLAT', 'VLDLR', 'IGF1R']","['ESM1', 'BMPER', 'VEGFD', 'EPHA1', 'ADORA2B', 'ABCC3', 'KCNJ10']",3,10,0.3,19.61727969,9.808639844,2,cluster_1,gpt-5.2,img_and_text,run_7
+Macrophage (dermal / tumor-associated),[],"['CSF1R', 'MERTK', 'TREM2', 'SIGLEC1', 'MARCO', 'VSIG4', 'STAB1', 'FOLR2', 'C5AR1', 'CPVL']",0,10,0,,,3,cluster_1,gpt-5.2,img_and_text,run_7
+Cytotoxic T cell (CD8+ / effector),['FGFBP2'],"['CD8B', 'LCK', 'TRAC', 'ZAP70', 'TRAF3IP3', 'PRKCQ', 'GZMB', 'PRF1', 'EOMES']",1,10,0.1,7.717250824,1.929312706,4,cluster_1,gpt-5.2,img_and_text,run_7
+Conventional dendritic cell (cDC2; CD1C+ DC),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'CD1B', 'LAMP3', 'CIITA', 'IRF8', 'CCR7', 'BATF3']",0,10,0,,,5,cluster_1,gpt-5.2,img_and_text,run_7

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Differentiated suprabasal keratinocytes (spinous/granular epidermis),"['PNPLA1', 'IL36G']","['DSG1', 'TGM1', 'DMKN', 'TMEM45A', 'GJB6', 'JUP', 'A2ML1', 'S100A3']",2,10,0.2,9.188758373260498,9.188758373260498,1,cluster_27,gpt-5.2,text_only,run_5
+Basal epidermal keratinocytes (progenitor/adhesive basal layer),[],"['COL17A1', 'ITGA6', 'ITGB4', 'TP63', 'LAMC2', 'LAMB3', 'LAMA3', 'LAD1', 'ST14', 'CDH3']",0,10,0.0,,,2,cluster_27,gpt-5.2,text_only,run_5
+"Activated dermal fibroblasts / myofibroblast-like (matrix-remodeling, wound-response)",[],"['PDGFRA', 'PDGFRB', 'THBS1', 'CCN2', 'LOX', 'LOXL2', 'FAP', 'ADAM12', 'COL11A1', 'MMP11']",0,10,0.0,,,3,cluster_27,gpt-5.2,text_only,run_5
+Dermal adipocyte-lineage cells (adipocyte / dermal adipose-associated stromal),"['HCAR2', 'HCAR3']","['CD36', 'LPL', 'LEPR', 'FMO3', 'APOB', 'LCAT', 'LIPG', 'PLA2G5']",2,10,0.2,11.153306007385254,2.7883265018463135,4,cluster_27,gpt-5.2,text_only,run_5
+Dermal vascular endothelial cells (angiogenic/vascular program),"['EFNB2', 'PGF']","['PROCR', 'ACVRL1', 'DLL4', 'VEGFC', 'ANGPT1', 'EDIL3', 'EPHB4', 'CX3CL1']",2,10,0.2,7.476881384849548,1.4953762769699097,5,cluster_27,gpt-5.2,text_only,run_5

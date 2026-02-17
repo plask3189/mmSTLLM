@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+CD8+ cytotoxic T cell,"['CD3G', 'CD247', 'LCK', 'ZAP70', 'CD8B', 'PRKCQ', 'ITGAL', 'CXCR3', 'GZMK']",['TRAC'],9,10,0.9,18.576203929053413,18.576203929053413,1,cluster_3,gpt-5.2,img_and_text,run_7
+Natural killer (NK) cell,"['KLRD1', 'KLRK1', 'PRF1', 'GZMB']","['NCR1', 'FCGR3A', 'FGFBP2', 'S1PR5', 'SIGLEC7', 'KLRF1']",4,10,0.4,14.333616852760315,7.1668084263801575,2,cluster_3,gpt-5.2,img_and_text,run_7
+Regulatory T cell (Treg),"['FOXP3', 'IL2RA', 'CTLA4', 'IKZF2', 'TIGIT', 'CCR4', 'TNFRSF18', 'LAG3', 'PDCD1']",['CCR8'],9,10,0.9,9.102112505171034,3.034037501723678,3,cluster_3,gpt-5.2,img_and_text,run_7
+T helper 1 (Th1) cell,"['TBX21', 'IFNG', 'CXCR6', 'STAT4', 'RUNX3', 'IL18R1', 'IL18RAP', 'EOMES']","['IL12RB2', 'TNF']",8,10,0.8,4.250718593597412,1.062679648399353,4,cluster_3,gpt-5.2,img_and_text,run_7
+γδ T cell,"['TRDC', 'IL21R', 'NCR3', 'BTLA']","['TRGC1', 'TRGC2', 'CCR6', 'IL17RA', 'CD160', 'GADD45G']",4,10,0.4,6.468521177768707,1.2937042355537414,5,cluster_3,gpt-5.2,img_and_text,run_7

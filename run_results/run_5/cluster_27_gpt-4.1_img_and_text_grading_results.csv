@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Differentiated Suprabasal Keratinocytes,"['KLF4', 'CLDN1', 'MALL']","['FAT4', 'GJB6', 'EPCAM', 'ST14', 'S100A3', 'LAMA3', 'DSG2']",3,10,0.3,23.023886998494465,23.023886998494465,1,cluster_27,gpt-4.1,img_and_text,run_5
+Stratum Granulosum Keratinocytes,"['TGM3', 'KLK10']","['LIPG', 'SERPINF2', 'CRNN', 'WFDC1', 'DSG1', 'PBX1', 'LAMC2', 'CDSN']",2,10,0.2,16.971986293792725,8.485993146896362,2,cluster_27,gpt-4.1,img_and_text,run_5
+Early Cornified Envelope Keratinocytes,"['SERPINB5', 'SERPINB4', 'TGFA']","['SPINK7', 'TGM2', 'TGM1', 'ANKS6', 'SERPINA3', 'DSG1', 'LGALSL']",3,10,0.3,12.758927663167318,4.25297588772244,3,cluster_27,gpt-4.1,img_and_text,run_5
+Spinous Layer Keratinocytes,"['REXO2', 'KLF5']","['JUP', 'CEMIP2', 'SATB1', 'HOPX', 'ATF3', 'SATB2', 'GJB6', 'A2ML1']",2,10,0.2,14.324165344238281,3.5810413360595703,4,cluster_27,gpt-4.1,img_and_text,run_5
+Late Differentiating Keratinocytes,['HES1'],"['KRT1', 'KRT10', 'FGL2', 'SPRR1B', 'SPRR2B', 'INHBB', 'LGR6', 'MUC1', 'CEACAM6']",1,10,0.1,9.512578964233398,1.9025157928466796,5,cluster_27,gpt-4.1,img_and_text,run_5

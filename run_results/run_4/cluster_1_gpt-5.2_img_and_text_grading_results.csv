@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanoma cells (MITF/MLANA+ melanocytic tumor),"['MITF', 'DCT', 'SOX10', 'MC1R', 'EDNRB']","['MLANA', 'PMEL', 'PAX3', 'MAGEA1', 'MAGEC2']",5,10,0.5,45.361561965942386,45.361561965942386,1,cluster_1,gpt-5.2,img_and_text,run_4
+Keratinocytes / epithelial tumor cells (basaloid/squamoid-like),['CDH1'],"['EPCAM', 'KRT5', 'KRT14', 'KRT15', 'KRT17', 'TP63', 'CLDN7', 'LAMC2', 'RIPK4']",1,10,0.1,58.71092224121094,29.35546112060547,2,cluster_1,gpt-5.2,img_and_text,run_4
+Dermal fibroblasts / myofibroblasts (CAF-like),[],"['COL1A1', 'COL1A2', 'COL3A1', 'DCN', 'LUM', 'TAGLN', 'ACTA2', 'PDGFRB', 'FAP', 'MYL9']",0,10,0.0,,,3,cluster_1,gpt-5.2,img_and_text,run_4
+Endothelial cells (blood/lymphatic vascular lining),[],"['PECAM1', 'VWF', 'KDR', 'EMCN', 'ESAM', 'RAMP2', 'PLVAP', 'CD34', 'CLEC4M', 'ESM1']",0,10,0.0,,,4,cluster_1,gpt-5.2,img_and_text,run_4
+Melanophages / tissue macrophages with pigment handling,[],"['CSF1R', 'SPI1', 'FCGR1A', 'MARCO', 'MERTK', 'TREM2', 'C5AR1', 'SIGLEC1', 'FOLR2', 'CHIT1']",0,10,0.0,,,5,cluster_1,gpt-5.2,img_and_text,run_4

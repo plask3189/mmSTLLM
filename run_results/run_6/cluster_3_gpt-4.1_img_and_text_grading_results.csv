@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+CD8+ Cytotoxic T Lymphocyte,"['CD8B', 'LCK', 'PRF1', 'ZAP70', 'BATF', 'EOMES', 'TCF7', 'CD3G', 'RUNX3', 'LAT']",[],10,10,1.0,12.078920793533324,12.078920793533324,1,cluster_3,gpt-4.1,img_and_text,run_6
+CD4+ T Lymphocyte (Helper T cell),"['IL2RB', 'ICOS', 'CD28', 'LAG3', 'SELL', 'CTLA4', 'STAT5B']","['FOXP1', 'CD4', 'SATB1']",7,10,0.7,9.92314352308001,4.961571761540005,2,cluster_3,gpt-4.1,img_and_text,run_6
+NK T cell,"['KLRK1', 'IFNG', 'SH2D1A', 'GZMH', 'CRTAM', 'KLRD1']","['NCR1', 'TRIM21', 'FCGR3A', 'FGFBP2']",6,10,0.6,12.6730055809021,4.224335193634033,3,cluster_3,gpt-4.1,img_and_text,run_6
+"Activated T cell (Effector T cell, cycling)","['CD5', 'CD27', 'PDCD1', 'CD40LG', 'CD6', 'BTLA', 'CD247']","['CD69', 'CD84', 'IL7']",7,10,0.7,9.589469637189593,2.397367409297398,4,cluster_3,gpt-4.1,img_and_text,run_6
+Memory T cell,"['SELL', 'BCL2', 'FOXO1', 'LTA', 'CXCR3', 'SLAMF6']","['CCR7', 'CD62L', 'IL15RA', 'CD160']",6,10,0.6,6.403695344924927,1.2807390689849854,5,cluster_3,gpt-4.1,img_and_text,run_6

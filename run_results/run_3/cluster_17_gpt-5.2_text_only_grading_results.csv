@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+THY1+ dermal fibroblast (ECM-remodeling / inflammatory fibroblast),"['PI16', 'DPT', 'FBLN2', 'SOD3']","['COL5A1', 'COL5A2', 'AEBP1', 'CCDC80', 'COMP', 'THBS1']",4,10,0.4,26.097135841846466,26.097135841846466,1,cluster_17,gpt-5.2,text_only,run_3
+Perivascular smooth muscle cell / pericyte-like mural cell,['SMTN'],"['RGS5', 'PDGFRB', 'NOTCH3', 'CSPG4', 'MCAM', 'ABCC9', 'KCNJ8', 'MYLK', 'PDE5A']",1,10,0.1,3.381622314453125,1.6908111572265625,2,cluster_17,gpt-5.2,text_only,run_3
+CXCL12+ dermal stromal fibroblast (adventitial/reticular-like),"['ACKR3', 'LTBP1', 'SFRP1', 'WNT2', 'GREM1', 'MFAP5']","['CXCL12', 'FSTL1', 'SERPINH1', 'C7']",6,10,0.6,21.433744430541992,7.144581476847331,3,cluster_17,gpt-5.2,text_only,run_3
+Monocyte-derived macrophage (phagocytic/innate immune),['C1RL'],"['FCGR2A', 'CYBB', 'CD14', 'MRC1', 'CD68', 'CSF1R', 'C3AR1', 'FPR2', 'TREM2']",1,10,0.1,21.440279006958008,5.360069751739502,4,cluster_17,gpt-5.2,text_only,run_3
+Cytotoxic T cell (CD8-like effector T/NK-like program),[],"['CD3E', 'CD2', 'CD8A', 'TRAC', 'TRBC1', 'LCK', 'ZAP70', 'PRF1', 'GZMB', 'KLRD1']",0,10,0.0,,,5,cluster_17,gpt-5.2,text_only,run_3

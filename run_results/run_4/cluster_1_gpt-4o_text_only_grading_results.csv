@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,[],"['MLANA', 'ERBB3', 'S100A1', 'ADGRG1', 'ATP1A1', 'FBL', 'EEF1G', 'CD59', 'LAPTM4B', 'CLEC10A']",0,10,0.0,,,1,cluster_1,gpt-4o,text_only,run_4
+Keratinocyte,"['CDH3', 'SLC16A4']","['ATP1A1', 'S100A1', 'EEF1A2', 'FGFR4', 'KLRF1', 'RHOBTB1', 'PKP1', 'CD59']",2,10,0.2,45.224700927734375,22.612350463867188,2,cluster_1,gpt-4o,text_only,run_4
+Fibroblast,"['HCN2', 'MSI2']","['ADGRG1', 'CD59', 'TGFB1', 'PTPN6', 'CAMK1', 'VEGFD', 'LAMA4', 'F2']",2,10,0.2,17.469667077064514,5.823222359021504,3,cluster_1,gpt-4o,text_only,run_4
+Langerhans Cell,[],"['ATP1A1', 'CD84', 'P2RY2', 'RIPK3', 'CYFIP2', 'ZBTB49', 'ITGAL', 'IL18RAP', 'CD7', 'CIITA']",0,10,0.0,,,4,cluster_1,gpt-4o,text_only,run_4
+Merkel Cell,"['SNX27', 'CPS1', 'CPEB2']","['S100A1', 'ERBB3', 'RAB27A', 'SPAG17', 'PLTP', 'CXCL11', 'NLRP3']",3,10,0.3,23.30849043528239,4.661698087056478,5,cluster_1,gpt-4o,text_only,run_4

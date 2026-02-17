@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cytotoxic T cell,"['CD8B', 'GZMB', 'PRF1', 'ITGAL', 'ZAP70', 'KLRG1', 'JAK3', 'EOMES', 'CD247']",['PTGER4'],9,10,0.9,12.916149351331923,12.916149351331923,1,cluster_3,gpt-4o,img_and_text,run_3
+T helper cell,"['CD5', 'CD7', 'APOBEC3G', 'ICOS']","['CD4', 'IL2RA', 'STAT3', 'IL7', 'RORC', 'MAF']",4,10,0.4,11.572884798049927,5.786442399024963,2,cluster_3,gpt-4o,img_and_text,run_3
+Natural killer cell,"['KLRB1', 'KLRK1', 'GZMH', 'PRF1']","['NCF2', 'IL18RAP', 'NCR3', 'IFI30', 'CD94', 'NKG7']",4,10,0.4,13.173097014427185,4.391032338142395,3,cluster_3,gpt-4o,img_and_text,run_3
+Regulatory T cell,"['FOXP3', 'TCF7', 'IKZF2', 'CTLA4']","['CD4', 'IL2RA', 'GITR', 'IL10', 'STAT5B', 'CD62L']",4,10,0.4,8.951935768127441,2.2379839420318604,4,cluster_3,gpt-4o,img_and_text,run_3
+Dendritic cell,['IFNG'],"['ITGAX', 'CD80', 'CD86', 'HLA-DRA', 'IL12B', 'CCR7', 'CD40', 'FCGR2A', 'NFKB2']",1,10,0.1,4.46857213973999,0.893714427947998,5,cluster_3,gpt-4o,img_and_text,run_3

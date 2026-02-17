@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cytotoxic T Lymphocyte (CD8+ T Cell),['ZAP70'],"['CD3E', 'CD8A', 'CD2', 'IL2RG', 'GZMA', 'IKZF1', 'CD96', 'GIMAP4', 'ITGAL']",1,10,0.1,16.24567413330078,16.24567413330078,1,cluster_3,gpt-4.1,text_only,run_4
+Helper T Cell (CD4+ T Cell),"['LCK', 'CTLA4', 'ICOS', 'ZAP70', 'CD27', 'IKZF3', 'BATF', 'CD28']","['IL21', 'LEF1']",8,10,0.8,16.479182243347168,8.239591121673584,2,cluster_3,gpt-4.1,text_only,run_4
+Gamma Delta T Cell,"['TRDC', 'CD247', 'GZMK', 'ITK', 'PRF1', 'RHOH', 'LAT', 'CD7']","['TRPM2', 'TRIB3']",8,10,0.8,14.207046210765839,4.7356820702552795,3,cluster_3,gpt-4.1,text_only,run_4
+Natural Killer T Cell,"['CD3G', 'GZMH', 'NCR3', 'PRF1', 'IFNG', 'KLRK1', 'ITGAE', 'SELL', 'CD244']",['TNF'],9,10,0.9,11.011654535929361,2.7529136339823403,4,cluster_3,gpt-4.1,text_only,run_4
+Plasmacytoid Dendritic Cell (pDC),"['IL2RB', 'CD84']","['BATF3', 'IRF8', 'SPIB', 'LILRB1', 'SIGLEC1', 'LAIR1', 'CLEC4C', 'IL3RA']",2,10,0.2,9.750608086585999,1.9501216173171998,5,cluster_3,gpt-4.1,text_only,run_4

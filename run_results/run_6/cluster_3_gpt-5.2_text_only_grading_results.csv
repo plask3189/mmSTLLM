@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+CD8+ cytotoxic T cell,"['CD8B', 'CD247', 'LCK', 'ZAP70', 'PRF1', 'GZMB', 'FASLG']","['CD8A', 'CD3E', 'CD2']",7,10,0.7,12.88459198815482,12.88459198815482,1,cluster_3,gpt-5.2,text_only,run_6
+Natural killer (NK) cell,"['KLRD1', 'KLRK1', 'KLRC1', 'KLRC2', 'GZMH']","['NCR1', 'NCR3', 'FGFBP2', 'SERPINB9', 'S1PR5']",5,10,0.5,10.446262121200562,5.223131060600281,2,cluster_3,gpt-5.2,text_only,run_6
+Regulatory T cell (Treg),"['CTLA4', 'IKZF2', 'TIGIT', 'CCR4', 'ICOS', 'PDCD1']","['FOXP3', 'IL2RA', 'TNFRSF18', 'CCR8']",6,10,0.6,8.32542610168457,2.775142033894857,3,cluster_3,gpt-5.2,text_only,run_6
+T helper 1 (Th1) / type-1 polarized CD4 T cell,"['TBX21', 'IFNG', 'STAT4', 'IL18R1', 'CXCR3', 'RUNX3', 'CCR5', 'SLAMF6']","['IL18RAP', 'TXK']",8,10,0.8,6.646414011716843,1.6616035029292107,4,cluster_3,gpt-5.2,text_only,run_6
+Conventional dendritic cell (cDC1-like),[],"['BATF3', 'CLEC9A', 'IRF8', 'CIITA', 'FCER1A', 'CD1C', 'CD83', 'CCR7', 'FSCN1', 'PDCD1LG2']",0,10,0.0,,,5,cluster_3,gpt-5.2,text_only,run_6

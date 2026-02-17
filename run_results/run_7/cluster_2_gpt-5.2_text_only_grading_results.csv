@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte (pigmented melanocyte),"['SOX10', 'EDNRB']","['TRPM1', 'MLPH', 'MELTF', 'PRAME', 'MITF', 'DCT', 'SLC24A4', 'RPE65']",2,10,0.2,45.353281021118164,45.353281021118164,1,cluster_2,gpt-5.2,text_only,run_7
+Proliferating melanocyte / melanocytic progenitor-like state,[],"['CDK2', 'CCNB3', 'AURKC', 'CDKN2A', 'RBL2', 'INCA1', 'FZR1', 'MRE11', 'LIG4', 'MDM4']",0,10,0.0,,,2,cluster_2,gpt-5.2,text_only,run_7
+Cytotoxic T / NK-like lymphocyte,[],"['PRF1', 'GZMB', 'FGFBP2', 'KLRD1', 'NCR1', 'KLRK1', 'KLRC1', 'KLRC2', 'EOMES', 'TBX21']",0,10,0.0,,,3,cluster_2,gpt-5.2,text_only,run_7
+Monocyte / macrophage lineage (dermal macrophage-like),[],"['CSF1R', 'FCGR1A', 'FCGR2A', 'CX3CR1', 'C3AR1', 'CTSC', 'CYBB', 'LIPA', 'MERTK', 'TREM2']",0,10,0.0,,,4,cluster_2,gpt-5.2,text_only,run_7
+"Dendritic cell (conventional DC, skin antigen-presenting cell-like)",[],"['FLT3', 'FCER1A', 'CD1C', 'CLEC10A', 'CLEC4C', 'LAMP3', 'CIITA', 'CD1B', 'CD1D', 'BATF3']",0,10,0.0,,,5,cluster_2,gpt-5.2,text_only,run_7

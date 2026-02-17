@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Dermal Fibroblast,['CD248'],"['PDGFRB', 'PRRX1', 'CDH11', 'ADAM12', 'MRC2', 'SULF1', 'OLFML3', 'CCDC80', 'THBS1']",1,10,0.1,9.808072090148926,9.808072090148926,1,cluster_8,gpt-4.1,text_only,run_5
+Basal Keratinocyte,[],"['ITGB4', 'ITGA6', 'TP63', 'LAMC2', 'ST14', 'CXADR', 'SLC2A1', 'COL17A1', 'CDH3', 'DSG3']",0,10,0.0,,,2,cluster_8,gpt-4.1,text_only,run_5
+Suprabasal Keratinocyte,[],"['DSG1', 'TGM1', 'JUP', 'DMKN', 'KPRP', 'SERPINB7', 'NECTIN1', 'A2ML1', 'GJB6', 'LAD1']",0,10,0.0,,,3,cluster_8,gpt-4.1,text_only,run_5
+Endothelial Cell,"['CD248', 'ANGPT1', 'PDGFC', 'PDGFD', 'JAM3']","['THBS1', 'SULF1', 'EFNB2', 'VWF', 'VEGFA']",5,10,0.5,4.851757335662842,1.2129393339157104,4,cluster_8,gpt-4.1,text_only,run_5
+Pericyte,"['PDGFRL', 'MMP13', 'CD276', 'ADAMTS12', 'ANGPTL2', 'FBLN2']","['NOTCH3', 'RGS4', 'ABCC9', 'LAMA3']",6,10,0.6,13.36930743853251,2.6738614877065023,5,cluster_8,gpt-4.1,text_only,run_5

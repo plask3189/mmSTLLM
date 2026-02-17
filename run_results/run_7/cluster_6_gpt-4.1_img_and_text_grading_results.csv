@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,"['SOX10', 'DCT', 'MITF', 'EN2', 'EDNRB', 'NT5DC3', 'MAGEA3', 'CLCN3']","['MAGEA1', 'LMO2']",8,10,0.8,31.158554285764694,31.158554285764694,1,cluster_6,gpt-4.1,img_and_text,run_7
+Melanoma cell,"['CSPG4', 'SSX1', 'TSPAN10']","['APOBEC3F', 'SPAG8', 'PRAME', 'GBX2', 'MAGEC1', 'CARD14', 'TRPM3']",3,10,0.3,20.928203264872234,10.464101632436117,2,cluster_6,gpt-4.1,img_and_text,run_7
+Melanocyte progenitor/stem cell,"['LIN28B', 'TFAP2A', 'LEF1', 'BAALC']","['SOX2', 'PROM1', 'FOXG1', 'BCL11B', 'FOXD2', 'GATA3']",4,10,0.4,31.180418014526367,10.393472671508789,3,cluster_6,gpt-4.1,img_and_text,run_7
+Merkel cell,"['SYP', 'SNAP25', 'CAMK2A', 'SCG2', 'NCAM1', 'GABRB3']","['ENKUR', 'NEFH', 'CAMK1', 'CALB2']",6,10,0.6,9.8191952308019,2.454798807700475,4,cluster_6,gpt-4.1,img_and_text,run_7
+Epithelioid dendritic cell,[],"['CLEC10A', 'CD209', 'CD1C', 'CLEC9A', 'CD86', 'ITGAX', 'TNFSF13', 'BATF3', 'CD40', 'FCER1A']",0,10,0.0,,,5,cluster_6,gpt-4.1,img_and_text,run_7

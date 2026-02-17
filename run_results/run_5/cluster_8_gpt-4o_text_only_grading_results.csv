@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+fibroblast,['FAP'],"['ADAM12', 'PDGFRB', 'MRC2', 'THBS1', 'OLFML3', 'CCDC80', 'CDH11', 'PRRX1', 'SULF1']",1,10,0.1,22.64146614074707,22.64146614074707,1,cluster_8,gpt-4o,text_only,run_5
+myofibroblast,"['PDGFRA', 'FBLN2', 'LOX', 'MMP11', 'PTGFR', 'ANGPTL2']","['ACTA2', 'COL4A3', 'ANXA3', 'VCAM1']",6,10,0.6,15.953032414118448,7.976516207059224,2,cluster_8,gpt-4o,text_only,run_5
+pericyte,"['ANGPT1', 'VEGFC', 'PDGFC', 'S1PR3', 'ITGA1', 'NR4A1']","['LAMA3', 'TGFBR2', 'CXCL12', 'HDAC9']",6,10,0.6,4.388051112492879,1.462683704164293,3,cluster_8,gpt-4o,text_only,run_5
+dermal papilla cell,"['PDGFRA', 'FGF7', 'INHBA']","['VEGFA', 'WNT5A', 'SOX2', 'KRT17', 'FRZB', 'LEF1', 'TGFA']",3,10,0.3,16.27665424346924,4.06916356086731,4,cluster_8,gpt-4o,text_only,run_5
+adipocyte,[],"['FABP4', 'PLIN1', 'LEP', 'ADIPOQ', 'CIDEA', 'PCK1', 'LPL', 'CPT1A', 'LIPE', 'PNPLA2']",0,10,0.0,,,5,cluster_8,gpt-4o,text_only,run_5

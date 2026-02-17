@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte (mature pigment-producing),"['MITF', 'DCT', 'EDNRB', 'PAX3', 'SOX10', 'CSPG4', 'TFAP2A']","['TRPM1', 'MLPH', 'SLC24A4']",7,10,0.7,44.183385031563894,44.183385031563894,1,cluster_6,gpt-5.2,text_only,run_7
+Melanoma cell (proliferative/melanocytic tumor-like state),"['MAGEA3', 'SSX1', 'CTAG1B']","['PRAME', 'BIRC7', 'MAGEA1', 'SSX2', 'PASD1', 'CCNB3', 'CDKN2A']",3,10,0.3,3.779729207356771,1.8898646036783855,2,cluster_6,gpt-5.2,text_only,run_7
+Skin-resident CD8 T cell (cytotoxic/effector memory-like),[],"['CD3G', 'CD8B', 'LCK', 'ZAP70', 'PRF1', 'GZMB', 'FGFBP2', 'KLRD1', 'KLRK1', 'EOMES']",0,10,0.0,,,3,cluster_6,gpt-5.2,text_only,run_7
+"Macrophage (dermal, scavenger/phagocytic program)",[],"['CSF1R', 'MERTK', 'MARCO', 'VSIG4', 'TREM2', 'C5AR1', 'CTSC', 'LPL', 'AOAH', 'CPVL']",0,10,0.0,,,4,cluster_6,gpt-5.2,text_only,run_7
+"Dendritic cell (conventional, antigen-presenting)",[],"['FCER1A', 'CD1C', 'CD1E', 'CD1B', 'CLEC10A', 'CLEC4C', 'FLT3', 'CIITA', 'LAMP3', 'CCR7']",0,10,0.0,,,5,cluster_6,gpt-5.2,text_only,run_7

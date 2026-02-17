@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage,[],"['CD163', 'TLR4', 'SIGLEC1', 'CD36', 'MSR1', 'MMP9', 'CD68', 'FCGR3A', 'LILRA5', 'ITGAM']",0,10,0.0,,,1,cluster_7,gpt-4o,img_and_text,run_6
+Dendritic Cell,[],"['CD209', 'FCER1A', 'IL18RAP', 'CD1E', 'CCR7', 'CXCR4', 'CD83', 'CD86', 'CD40', 'ICAM3']",0,10,0.0,,,2,cluster_7,gpt-4o,img_and_text,run_6
+Monocyte,[],"['CCR2', 'SELL', 'CD84', 'CSF1R', 'CD93', 'CX3CR1', 'CLEC12A', 'CCR5', 'CD11b', 'LYZ']",0,10,0.0,,,3,cluster_7,gpt-4o,img_and_text,run_6
+Adipocyte,[],"['FABP3', 'LPL', 'LEP', 'ADIPOR1', 'PPARG', 'SLC2A4', 'ADRB3', 'PLIN1', 'INSR', 'LIPE']",0,10,0.0,,,4,cluster_7,gpt-4o,img_and_text,run_6
+Fibroblast,[],"['COL1A1', 'FAP', 'FSP1', 'DPP4', 'TEK', 'PDGFRB', 'CHODL', 'THY1', 'SPARC', 'LOXL2']",0,10,0.0,,,5,cluster_7,gpt-4o,img_and_text,run_6

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte / melanocytic tumor cell,"['MITF', 'DCT', 'SOX10', 'EDNRB', 'TFAP2A']","['PAX3', 'TRPM3', 'SLC24A4', 'GPR158', 'CYSLTR2']",5,10,0.5,44.91023559570313,44.91023559570313,1,cluster_1,gpt-5.2,img_and_text,run_7
+Vascular endothelial cell,"['PLAT', 'VLDLR', 'IGF1R']","['ESM1', 'BMPER', 'VEGFD', 'EPHA1', 'ADORA2B', 'ABCC3', 'KCNJ10']",3,10,0.3,19.617279688517254,9.808639844258627,2,cluster_1,gpt-5.2,img_and_text,run_7
+Macrophage (dermal / tumor-associated),[],"['CSF1R', 'MERTK', 'TREM2', 'SIGLEC1', 'MARCO', 'VSIG4', 'STAB1', 'FOLR2', 'C5AR1', 'CPVL']",0,10,0.0,,,3,cluster_1,gpt-5.2,img_and_text,run_7
+Cytotoxic T cell (CD8+ / effector),['FGFBP2'],"['CD8B', 'LCK', 'TRAC', 'ZAP70', 'TRAF3IP3', 'PRKCQ', 'GZMB', 'PRF1', 'EOMES']",1,10,0.1,7.717250823974609,1.9293127059936523,4,cluster_1,gpt-5.2,img_and_text,run_7
+Conventional dendritic cell (cDC2; CD1C+ DC),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'CD1B', 'LAMP3', 'CIITA', 'IRF8', 'CCR7', 'BATF3']",0,10,0.0,,,5,cluster_1,gpt-5.2,img_and_text,run_7

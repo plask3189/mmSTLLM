@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cytotoxic T lymphocyte (CD8+ T cell),"['CD8B', 'CD3G', 'GZMB', 'PRF1', 'ZAP70', 'CD5', 'ITK', 'CD247', 'TCF7', 'TBX21']",[],10,10,1.0,11.632773828506469,11.632773828506469,1,cluster_3,gpt-4.1,img_and_text,run_3
+Helper T lymphocyte (CD4+ T cell),"['CD6', 'ICOS', 'CD28', 'CTLA4', 'CD40LG', 'CD27', 'BATF', 'IKZF2']","['IL7', 'TCF7L2']",8,10,0.8,9.45741879940033,4.728709399700165,2,cluster_3,gpt-4.1,img_and_text,run_3
+Natural Killer T cell (NKT cell),"['KLRK1', 'TRDC', 'GZMH', 'SLAMF6', 'CRTAM', 'EOMES']","['NCR3', 'CD244', 'CD160', 'CD1D']",6,10,0.6,12.266293485959372,4.088764495319791,3,cluster_3,gpt-4.1,img_and_text,run_3
+Memory T lymphocyte,"['SELL', 'CD7', 'CXCR3', 'CD226', 'BCL2', 'STAT4']","['IL7R', 'CD84', 'S1PR1', 'TCIM']",6,10,0.6,7.150093952814738,1.7875234882036846,4,cluster_3,gpt-4.1,img_and_text,run_3
+Activated cytotoxic T cell,"['FASLG', 'IFNG', 'CASP8', 'SLAMF1', 'GZMK', 'SIRPG', 'FCRL3', 'LAMP3']","['CD70', 'CD96']",8,10,0.8,8.161787211894989,1.6323574423789977,5,cluster_3,gpt-4.1,img_and_text,run_3

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Dermal Fibroblast (Activated/Pro-fibrotic subtype),"['FAP', 'CD248', 'RBMS3', 'SFRP4', 'LOX', 'TMEM119', 'MMP13', 'PDGFRA']","['TNXB', 'IL34']",8,10,0.8,16.325624346733093,16.325624346733093,1,cluster_8,gpt-4.1,img_and_text,run_5
+Myofibroblast,"['FBLN2', 'SLIT2', 'EDIL3', 'RUNX2']","['ACTA2', 'TAGLN', 'VCL', 'FHL2', 'SMTN', 'COL4A3']",4,10,0.4,9.963391780853271,4.981695890426636,2,cluster_8,gpt-4.1,img_and_text,run_5
+Pericyte,['ANGPT1'],"['ABCC9', 'RGS4', 'KCNJ6', 'GPR1', 'CDHR1', 'NPR3', 'NOTCH3', 'PDE3A', 'SMAD3']",1,10,0.1,2.3399863243103027,0.7799954414367676,3,cluster_8,gpt-4.1,img_and_text,run_5
+Mesenchymal Stromal Cell,"['MSC', 'LPAR1', 'IGFBP2', 'PDGFC']","['ADAMTSL3', 'FHL1', 'SFRP1', 'VEGFA', 'MEIS1', 'BMPR1A']",4,10,0.4,4.583028793334961,1.1457571983337402,4,cluster_8,gpt-4.1,img_and_text,run_5
+Dermal Dendritic Cell (Immature),['CD200'],"['IL18', 'TNFRSF21', 'IL36G', 'SATB1', 'CX3CL1', 'SLC20A2', 'IL1RN', 'CDKN2A', 'PML']",1,10,0.1,8.647052764892578,1.7294105529785155,5,cluster_8,gpt-4.1,img_and_text,run_5

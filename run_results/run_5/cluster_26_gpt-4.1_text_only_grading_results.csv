@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Differentiated Keratinocyte (Suprabasal Spinous/Germinative Layer),[],"['DSG1', 'DSG3', 'LAD1', 'JUP', 'CDH3', 'NDRG1', 'DMKN', 'NECTIN1', 'ANXA8', 'TMEM45A']",0,10,0.0,,,1,cluster_26,gpt-4.1,text_only,run_5
+Basal Epithelial Progenitor (Basal Keratinocyte-like),[],"['ITGB4', 'ITGA6', 'CXADR', 'SLC2A1', 'TP63', 'PRXL2A', 'ST14', 'CDH11', 'PRRX1', 'MRC2']",0,10,0.0,,,2,cluster_26,gpt-4.1,text_only,run_5
+Dermal Fibroblast,[],"['COL11A1', 'COL17A1', 'ADAM12', 'CCDC80', 'THBS1', 'OLFML3', 'PDGFRB', 'SULF1', 'ST14', 'MRC2']",0,10,0.0,,,3,cluster_26,gpt-4.1,text_only,run_5
+Early Epidermal Differentiation (Granular Layer Precursor),[],"['TGM1', 'CDSN', 'A2ML1', 'KPRP', 'LGALSL', 'SERPINB7', 'HOPX', 'IDE', 'GJB6', 'A2ML1']",0,10,0.0,,,4,cluster_26,gpt-4.1,text_only,run_5
+Perivascular Mesenchymal/Stromal Cell,[],"['PDGFRB', 'THBS1', 'MRC2', 'COL11A1', 'OLFML3', 'SULF1', 'CCDC80', 'PRRX1', 'CDH11', 'ADAM12']",0,10,0.0,,,5,cluster_26,gpt-4.1,text_only,run_5

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,"['SOX10', 'MITF', 'DCT', 'EDNRB']","['MLANA', 'ERBB3', 'TYRP1', 'GPR143', 'PMEL', 'FSCN1']",4,10,0.4,45.61591053009033,45.61591053009033,1,cluster_6,gpt-4o,text_only,run_7
+Keratinocyte,['CDH3'],"['ATP1A1', 'CDK2', 'KRT5', 'KRT14', 'FLG', 'LAMA3', 'ITGA6', 'DSC2', 'DSP']",1,10,0.1,39.1827392578125,19.59136962890625,2,cluster_6,gpt-4o,text_only,run_7
+Fibroblast,[],"['ADGRG1', 'CDK2', 'PDGFRA', 'VIM', 'MMP2', 'COL1A1', 'LUM', 'TGFB1', 'DCN', 'FAP']",0,10,0.0,,,3,cluster_6,gpt-4o,text_only,run_7
+Langerhans Cell,[],"['S100A1', 'CD207', 'LAMP3', 'CD74', 'HLA-DRA', 'CD1A', 'CCR7', 'ITGAM', 'ITGAX', 'FCER1A']",0,10,0.0,,,4,cluster_6,gpt-4o,text_only,run_7
+Adipocyte,[],"['AKT2', 'PPARG', 'FABP4', 'CIDEA', 'PLIN1', 'LEP', 'ADIPOQ', 'LIPE', 'SCD', 'DPT']",0,10,0.0,,,5,cluster_6,gpt-4o,text_only,run_7

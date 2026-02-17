@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Dermal Pericyte,['JAM3'],"['COL4A1', 'COL4A2', 'COL18A1', 'PDGFRB', 'NOTCH3', 'EPAS1', 'MYH9', 'THY1', 'TFPI']",1,10,0.1,3.95778226852417,3.95778226852417,1,cluster_14,gpt-4.1,text_only,run_3
+Fibroblast (Adventitial subtype),[],"['COL5A1', 'COL5A2', 'AEBP1', 'THBS1', 'CCDC80', 'POSTN', 'CXCL12', 'CTSK', 'COMP', 'FSTL1']",0,10,0.0,,,2,cluster_14,gpt-4.1,text_only,run_3
+Monocyte-derived Macrophage,[],"['FCGR2A', 'CYBB', 'CD14', 'MRC1', 'GRN', 'CTSC', 'LIPA', 'ITGB2', 'CD68', 'SLCO2B1']",0,10,0.0,,,3,cluster_14,gpt-4.1,text_only,run_3
+T Lymphocyte (Activated Cytotoxic subtype),[],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'CCND2', 'IKZF1', 'SH2D1A', 'IKZF3']",0,10,0.0,,,4,cluster_14,gpt-4.1,text_only,run_3
+Chondrocyte-like Mesenchymal Cell,[],"['SERPINH1', 'CCDC80', 'HIF1A', 'AEBP1', 'CTHRC1', 'FSTL1', 'COMP', 'CTSK', 'THY1', 'COL5A2']",0,10,0.0,,,5,cluster_14,gpt-4.1,text_only,run_3

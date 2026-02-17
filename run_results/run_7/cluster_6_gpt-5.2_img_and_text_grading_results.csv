@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte / melanoma tumor cell (melanocytic lineage),"['MITF', 'DCT', 'SOX10', 'PAX3', 'EDNRB', 'CSPG4', 'MAGEA3']","['MAGEA1', 'MAGEC2', 'GPR143']",7,10,0.7,37.665729318346294,37.665729318346294,1,cluster_6,gpt-5.2,img_and_text,run_7
+Keratinocyte (basal/squamous tumor-like epithelial cell),[],"['KRT5', 'KRT14', 'TP63', 'KRT15', 'KRT17', 'IVL', 'FLG', 'DSG1', 'DSP', 'JUP']",0,10,0.0,,,2,cluster_6,gpt-5.2,img_and_text,run_7
+Dermal fibroblast / myofibroblast,[],"['COL1A1', 'COL1A2', 'DCN', 'LUM', 'COL3A1', 'TAGLN', 'ACTA2', 'MYL9', 'RGS5', 'PDGFRB']",0,10,0.0,,,3,cluster_6,gpt-5.2,img_and_text,run_7
+Macrophage (tumor-associated macrophage / phagocyte),[],"['CSF1R', 'C5AR1', 'LILRB1', 'LILRB2', 'LILRB4', 'VSIG4', 'MARCO', 'TREM2', 'STAB1', 'SIGLEC1']",0,10,0.0,,,4,cluster_6,gpt-5.2,img_and_text,run_7
+Cytotoxic T cell / NK-like cytotoxic lymphocyte,[],"['CD8B', 'TRDC', 'NCR1', 'KLRD1', 'KLRK1', 'FGFBP2', 'GZMB', 'PRF1', 'TRAC', 'NKG7']",0,10,0.0,,,5,cluster_6,gpt-5.2,img_and_text,run_7

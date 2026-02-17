@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+THY1+ activated fibroblast (COL5A1/COL5A2-rich dermal fibroblast),"['DPP4', 'PI16', 'COL11A1', 'FAP', 'LRRC15', 'ADAMTS2', 'ADAM12', 'LOX', 'LTBP1', 'SFRP4']",[],10,10,1.0,29.547217583656312,29.547217583656312,1,cluster_17,gpt-5.2,img_and_text,run_3
+Perivascular mural cell (pericyte / vascular smooth muscle-like),"['SMTN', 'PDGFRL']","['RGS5', 'CSPG4', 'MCAM', 'ABCC9', 'KCNJ8', 'MYLK', 'KCNMB1', 'AOC3']",2,10,0.2,10.733437538146973,5.366718769073486,2,cluster_17,gpt-5.2,img_and_text,run_3
+Inflammatory monocyte / macrophage,['C1RL'],"['CSF1R', 'FCGR1A', 'C3AR1', 'LILRB4', 'FPR1', 'FCN1', 'CLEC12A', 'CCR2', 'SLC40A1']",1,10,0.1,21.440279006958008,7.146759668986003,3,cluster_17,gpt-5.2,img_and_text,run_3
+Conventional dendritic cell (cDC2-like),[],"['FCER1A', 'CD1C', 'CLEC10A', 'CD209', 'CIITA', 'CD80', 'CD86', 'LY75', 'CCR6', 'LAMP3']",0,10,0.0,,,4,cluster_17,gpt-5.2,img_and_text,run_3
+Cytotoxic T / NK-like lymphocyte,[],"['CD3G', 'CD247', 'TRAC', 'LCK', 'ZAP70', 'KLRD1', 'NCR3', 'PRF1', 'GZMB', 'TRBC1']",0,10,0.0,,,5,cluster_17,gpt-5.2,img_and_text,run_3

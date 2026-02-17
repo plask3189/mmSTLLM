@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Basal Keratinocyte,['LAMA3'],"['COL17A1', 'DSG3', 'ITGB4', 'ITGA6', 'CXADR', 'SLC2A1', 'TP63', 'PRXL2A', 'ST14']",1,10,0.1,10.477065086364746,10.477065086364746,1,cluster_20,gpt-4.1,text_only,run_5
+Differentiated Spinous or Suprabasal Keratinocyte,[],"['DSG1', 'LAD1', 'JUP', 'CDH3', 'TGM1', 'ANXA8', 'NECTIN1', 'NDRG1', 'DMKN', 'A2ML1']",0,10,0.0,,,2,cluster_20,gpt-4.1,text_only,run_5
+Dermal Fibroblast,[],"['COL11A1', 'PDGFRB', 'MRC2', 'ADAM12', 'THBS1', 'OLFML3', 'CCDC80', 'PRRX1', 'CDH11', 'SULF1']",0,10,0.0,,,3,cluster_20,gpt-4.1,text_only,run_5
+Melanocyte,[],"['SERPINB7', 'FBLN5', 'LGR5', 'KIT', 'PALMD', 'WNT5A', 'MITF', 'FOXC1', 'NTRK1', 'KCNK2']",0,10,0.0,,,4,cluster_20,gpt-4.1,text_only,run_5
+Endothelial Cell,['CAV2'],"['CD36', 'PDGFRB', 'JUP', 'THBS1', 'VEGFA', 'ANGPT1', 'TEK', 'CDH5', 'ESM1']",1,10,0.1,10.843935012817383,2.1687870025634766,5,cluster_20,gpt-4.1,text_only,run_5

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Fibroblast,[],"['COL4A1', 'COL4A2', 'COL18A1', 'THY1', 'PDGFRB', 'NOTCH3', 'TFPI', 'MYH9', 'EPAS1', 'PDGFRA']",0,10,0.0,,,1,cluster_14,gpt-4o,text_only,run_3
+Pericyte,"['ANGPT2', 'JAG1']","['PDGFRB', 'NOTCH3', 'EPAS1', 'ADAM12', 'VEGFC', 'CXCR6', 'EFNB2', 'VEGFA']",2,10,0.2,17.4206805229187,8.71034026145935,2,cluster_14,gpt-4o,text_only,run_3
+Myofibroblast,[],"['MYH9', 'ACTA2', 'TGFB1', 'LUM', 'POSTN', 'EDIL3', 'ITGB1', 'FAP', 'LOX', 'CCN2']",0,10,0.0,,,3,cluster_14,gpt-4o,text_only,run_3
+Mesenchymal Stem Cell,[],"['THY1', 'PDGFRL', 'CD44', 'ALCAM', 'MSX1', 'VCAM1', 'WNT5A', 'GREM1', 'COL11A1', 'NANOG']",0,10,0.0,,,4,cluster_14,gpt-4o,text_only,run_3
+Smooth Muscle Cell,['SMTN'],"['MYH9', 'ACTA2', 'TAGLN', 'VCAM1', 'FLNA', 'MYL9', 'MYH10', 'CNN1', 'DES']",1,10,0.1,8.310835838317871,1.6621671676635743,5,cluster_14,gpt-4o,text_only,run_3

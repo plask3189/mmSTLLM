@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+CD8+ cytotoxic T cell,"['CD8B', 'PRF1', 'GZMB', 'GZMH', 'KLRD1', 'KLRK1', 'EOMES']","['NKG7', 'CX3CR1', 'FGFR1']",7,10,0.7,11.598442826952253,11.598442826952253,1,cluster_3,gpt-5.2,text_only,run_3
+Regulatory T cell (Treg),"['FOXP3', 'CTLA4', 'CCR4', 'TIGIT', 'LAG3', 'IKZF2']","['IL2RA', 'TNFRSF18', 'CCR8', 'IL10']",6,10,0.6,10.574551264444986,5.287275632222493,2,cluster_3,gpt-5.2,text_only,run_3
+Th1-polarized effector/memory CD4 T cell,"['TBX21', 'IFNG', 'CXCR3', 'STAT4', 'CCR5', 'TRAF1']","['IL12RB1', 'TNF', 'TXK', 'RUNX1']",6,10,0.6,5.429077625274658,1.8096925417582195,3,cluster_3,gpt-5.2,text_only,run_3
+Gamma-delta T cell,"['TRDC', 'TRAF3IP3', 'THEMIS', 'LAT', 'LCK', 'ZAP70', 'ITK', 'PRKCQ', 'RHOH']",['TRAT1'],9,10,0.9,11.965334998236763,2.9913337495591907,4,cluster_3,gpt-5.2,text_only,run_3
+Natural killer (NK) cell,"['KLRC1', 'KLRC2', 'FASLG', 'CST7']","['SIGLEC7', 'NCR3', 'S1PR5', 'ADORA2A', 'SERPINB9', 'CD160']",4,10,0.4,6.4794652462005615,1.2958930492401124,5,cluster_3,gpt-5.2,text_only,run_3

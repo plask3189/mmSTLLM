@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+CD8+ cytotoxic T cell,"['LCK', 'ZAP70', 'PRKCQ', 'ITK', 'TRAF3IP3']","['CD3E', 'CD8A', 'CD2', 'GZMA', 'TRAC']",5,10,0.5,14.258381462097168,14.258381462097168,1,cluster_3,gpt-5.2,text_only,run_4
+Natural killer (NK) cell,"['KLRD1', 'KLRK1', 'KLRC1', 'KLRC2', 'PRF1', 'GZMB']","['NCR1', 'FCGR3A', 'KLRF1', 'FGFBP2']",6,10,0.6,10.821486632029215,5.4107433160146075,2,cluster_3,gpt-5.2,text_only,run_4
+Regulatory T cell (Treg),"['FOXP3', 'IL2RA', 'CTLA4', 'TIGIT', 'TNFRSF18', 'IKZF2', 'CCR4', 'PDCD1', 'LAG3']",['CCR8'],9,10,0.9,9.037632332907783,3.012544110969261,3,cluster_3,gpt-5.2,text_only,run_4
+Memory/naive-like T cell (CCR7+ TCF7+),"['TCF7', 'SELL', 'S1PR1', 'SATB1']","['CCR7', 'LEF1', 'IL7R', 'BACH2', 'MAL', 'HNRNPLL']",4,10,0.4,6.073538303375244,1.518384575843811,4,cluster_3,gpt-5.2,text_only,run_4
+MAIT-like innate-like T cell,"['CXCR6', 'IL18R1', 'IL18RAP', 'KLRB1', 'GZMK', 'EOMES', 'TBX21', 'ADORA2A']","['RUNX3', 'S1PR5']",8,10,0.8,7.1733511090278625,1.4346702218055725,5,cluster_3,gpt-5.2,text_only,run_4

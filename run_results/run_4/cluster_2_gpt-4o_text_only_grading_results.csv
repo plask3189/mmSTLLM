@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte Precursor,"['DCT', 'MITF', 'SOX10', 'MC1R']","['MLPH', 'PRAME', 'TRPM1', 'ADGRE5', 'TNFRSF18', 'DLX4']",4,10,0.4,31.018263339996338,31.018263339996338,1,cluster_2,gpt-4o,text_only,run_4
+Skin Fibroblast,['FDFT1'],"['AKT2', 'CDK2', 'ITGA3', 'FYN', 'PIK3CD', 'ITGB1BP2', 'PDZD7', 'WDR37', 'HCK']",1,10,0.1,36.478694915771484,18.239347457885742,2,cluster_2,gpt-4o,text_only,run_4
+Keratinocyte,['CDH1'],"['NOTCH2NLA', 'BIRC7', 'LAMB3', 'DSP', 'GJA1', 'PVRL4', 'SOX9', 'LRRN1', 'TRIM29']",1,10,0.1,35.461509704589844,11.820503234863281,3,cluster_2,gpt-4o,text_only,run_4
+Immune-associated Skin Cell,[],"['PRAME', 'TNFSF15', 'CSF1R', 'TLR2', 'CD80', 'CCR7', 'CD83', 'CD274', 'IRF8', 'SIRPG']",0,10,0.0,,,4,cluster_2,gpt-4o,text_only,run_4
+Endothelial-like Skin Cell,[],"['MELTF', 'PECAM1', 'CD180', 'FLT1', 'VCAM1', 'ICAM1', 'MCAM', 'S1PR1', 'SELE', 'EPCAM']",0,10,0.0,,,5,cluster_2,gpt-4o,text_only,run_4

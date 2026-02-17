@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte / melanocytic lineage cell,"['MITF', 'SOX10', 'DCT', 'EDNRB']","['TRPM1', 'MLPH', 'MELTF', 'PRAME', 'PAX3', 'TSPAN10']",4,10,0.4,41.43181324005127,41.43181324005127,1,cluster_1,gpt-5.2,text_only,run_7
+Cytotoxic T cell (CD8-like),['FGFBP2'],"['CD3E', 'CD8A', 'CD8B', 'LCK', 'ZAP70', 'CD247', 'PRF1', 'GZMB', 'TRAC']",1,10,0.1,7.717250823974609,3.8586254119873047,2,cluster_1,gpt-5.2,text_only,run_7
+Regulatory T cell (Treg),[],"['FOXP3', 'IL2RA', 'CTLA4', 'TIGIT', 'IKZF2', 'TNFRSF18', 'CCR4', 'CCR8', 'PDCD1', 'LAG3']",0,10,0.0,,,3,cluster_1,gpt-5.2,text_only,run_7
+Monocyte / inflammatory macrophage,[],"['FCN1', 'CSF1R', 'SLC11A1', 'TLR2', 'TLR4', 'IL1B', 'C5AR1', 'FPR1', 'AQP9', 'ITGAM']",0,10,0.0,,,4,cluster_1,gpt-5.2,text_only,run_7
+Tissue-resident macrophage (M2-like / scavenger macrophage),[],"['MERTK', 'STAB1', 'VSIG4', 'FOLR2', 'CD163', 'MARCO', 'TREM2', 'SIGLEC1', 'IL10RA', 'PPARG']",0,10,0.0,,,5,cluster_1,gpt-5.2,text_only,run_7

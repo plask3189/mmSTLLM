@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Keratinocyte,[],"['DSG1', 'TGM1', 'JUP', 'DMKN', 'TMEM45A', 'LGALSL', 'GJB6', 'A2ML1', 'CD36', 'CSNK2A2']",0,10,0.0,,,1,cluster_27,gpt-4o,text_only,run_5
+Melanocyte,[],"['COL17A1', 'ITGA6', 'ITGB4', 'CXADR', 'CDH3', 'SLXN1', 'TP63', 'PRRX1', 'NDRG1', 'NECTIN1']",0,10,0.0,,,2,cluster_27,gpt-4o,text_only,run_5
+Fibroblast,[],"['SULF1', 'PDGFRB', 'THBS1', 'COL11A1', 'OLFML3', 'ARG1', 'PRXL2A', 'ST14', 'NDRG1', 'ANXA8']",0,10,0.0,,,3,cluster_27,gpt-4o,text_only,run_5
+Langerhans Cell,"['TMEM45B', 'EFNB2', 'CLDN1', 'IL1RN']","['CDKN2B', 'ADAM12', 'CXCL2', 'ZFHX4', 'TNFRSF12A', 'TNFSF15']",4,10,0.4,13.911307275295258,3.4778268188238144,4,cluster_27,gpt-4o,text_only,run_5
+Sebocyte,[],"['SERPINB7', 'HOPX', 'IDE', 'CDH2', 'LAD1', 'MUC1', 'LTBP1', 'CCN4', 'IL6', 'SAA4']",0,10,0.0,,,5,cluster_27,gpt-4o,text_only,run_5

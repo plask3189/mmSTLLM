@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cytotoxic T Cell,"['CD247', 'TBX21', 'PRF1', 'GZMB', 'ZAP70', 'LCK', 'CD3G', 'STAT4', 'IFNG']",['IL18RAP'],9,10,0.9,12.385256793763903,12.385256793763903,1,cluster_3,gpt-4o,img_and_text,run_6
+Natural Killer Cell,"['KLRD1', 'GZMH', 'KLRK1', 'PRF1', 'SH2D1A', 'IKZF2', 'KLRB1']","['FCGR3A', 'NCAM1', 'NCR1']",7,10,0.7,12.57944325038365,6.289721625191825,2,cluster_3,gpt-4o,img_and_text,run_6
+Memory T Cell,"['SELL', 'CD28', 'FASLG', 'ICOS', 'PDCD1', 'BCL2']","['CCR7', 'CD4', 'TNFRSF4', 'IL7R']",6,10,0.6,6.743792692820231,2.247930897606744,3,cluster_3,gpt-4o,img_and_text,run_6
+Regulatory T Cell,"['CTLA4', 'IKZF2', 'LAG3']","['FOXP3', 'CD25', 'GITR', 'CD4', 'IL2RA', 'TNFRSF18', 'IKAROS']",3,10,0.3,10.77436383565267,2.6935909589131675,4,cluster_3,gpt-4o,img_and_text,run_6
+Helper T Cell,"['STAT5B', 'CD40LG', 'TBX21']","['CD4', 'STAT5A', 'IL17RA', 'CXCR5', 'BCL6', 'IL21R', 'TNF']",3,10,0.3,3.943352778752645,0.788670555750529,5,cluster_3,gpt-4o,img_and_text,run_6

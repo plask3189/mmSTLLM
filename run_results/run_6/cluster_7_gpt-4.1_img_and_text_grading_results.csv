@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Macrophage (Inflammatory),[],"['SIGLEC1', 'CD163', 'VSIR', 'ITGAM', 'LY96', 'CD33', 'CD300E', 'CD36', 'TLR4', 'FCGR1A']",0,10,0.0,,,1,cluster_7,gpt-4.1,img_and_text,run_6
+Monocyte-derived Dendritic Cell,[],"['CD1C', 'CLEC9A', 'CD209', 'CD1E', 'FCGR3A', 'CD86', 'CD80', 'ITGAX', 'SLAMF8', 'LY75']",0,10,0.0,,,2,cluster_7,gpt-4.1,img_and_text,run_6
+Foam Cell,[],"['OLR1', 'LPL', 'CD36', 'PPARG', 'FABP3', 'SCARB1', 'ALOX5', 'PLA2G6', 'SLC40A1', 'APOBEC3G']",0,10,0.0,,,3,cluster_7,gpt-4.1,img_and_text,run_6
+Activated Neutrophil,[],"['IL1B', 'MMP9', 'FCGR3B', 'TLR2', 'SELL', 'CXCR1', 'S100A9', 'FPR2', 'S100A8', 'CD177']",0,10,0.0,,,4,cluster_7,gpt-4.1,img_and_text,run_6
+Inflammatory Fibroblast,[],"['COL1A1', 'PDGFB', 'FGFR2', 'TGFB1', 'CD90', 'PDPN', 'CDH11', 'POSTN', 'S100A4', 'MMP12']",0,10,0.0,,,5,cluster_7,gpt-4.1,img_and_text,run_6

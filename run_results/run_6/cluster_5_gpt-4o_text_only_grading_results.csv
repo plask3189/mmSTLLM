@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Neural Crest-Derived Cell,[],"['SOX2-OT', 'DUX4', 'LGR5', 'WNT1', 'NRP1', 'CD24', 'CDH7', 'CDH11', 'NCAM1', 'FABP7']",0,10,0.0,,,1,cluster_5,gpt-4o,text_only,run_6
+Melanocyte,[],"['ADRB1', 'PRICKLE1', 'MC1R', 'OCA2', 'TYR', 'DCT', 'MITF', 'SLC24A5', 'KIT', 'TRPM1']",0,10,0.0,,,2,cluster_5,gpt-4o,text_only,run_6
+Fibroblast,[],"['OSGIN1', 'PDGFRA', 'PDGFRB', 'ACTA2', 'VIM', 'COL1A1', 'COL3A1', 'FN1', 'SERPINE1', 'THY1']",0,10,0.0,,,3,cluster_5,gpt-4o,text_only,run_6
+Vascular Smooth Muscle Cell,[],"['F7', 'SM22', 'MYH11', 'ACTA2', 'CNN1', 'TAGLN', 'VCL', 'CALD1', 'MYL9', 'ELN']",0,10,0.0,,,4,cluster_5,gpt-4o,text_only,run_6
+Keratinocyte,[],"['ALG11', 'KRT5', 'KRT14', 'IVL', 'FLG', 'TP63', 'LOR', 'KRT1', 'KRT10', 'DSP']",0,10,0.0,,,5,cluster_5,gpt-4o,text_only,run_6

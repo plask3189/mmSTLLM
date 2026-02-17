@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanoma / malignant melanocytic cell (proliferative melanocyte),"['SOX10', 'PAX3', 'EDNRB', 'TSPAN10', 'CSPG4']","['MITF', 'DCT', 'SLC24A4', 'MAGEA3', 'MAGEA1']",5,10,0.5,33.15093803405762,33.15093803405762,1,cluster_2,gpt-5.2,img_and_text,run_7
+Keratinocyte (basal/squamous epithelial tumor cell),"['RIPK4', 'CARD14']","['LAMC2', 'KCNQ1', 'CDH1', 'CLDN7', 'TGM3', 'TRPS1', 'CDCP1', 'TMPRSS13']",2,10,0.2,8.186860084533691,4.093430042266846,2,cluster_2,gpt-5.2,img_and_text,run_7
+CD8+ cytotoxic T cell,[],"['CD247', 'LCK', 'ZAP70', 'CD3G', 'CD8B', 'PRF1', 'GZMB', 'FGFBP2', 'KLRD1', 'NCR1']",0,10,0.0,,,3,cluster_2,gpt-5.2,img_and_text,run_7
+Monocyte / inflammatory macrophage,[],"['FCN1', 'SLC11A1', 'CLEC7A', 'C3AR1', 'FPR1', 'TLR2', 'TLR4', 'NOD2', 'CSF1R', 'IRF5']",0,10,0.0,,,4,cluster_2,gpt-5.2,img_and_text,run_7
+Conventional dendritic cell (cDC2 / CD1C+ DC),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'LY75', 'CIITA', 'CD80', 'CD86', 'FLT3', 'IRF8']",0,10,0.0,,,5,cluster_2,gpt-5.2,img_and_text,run_7

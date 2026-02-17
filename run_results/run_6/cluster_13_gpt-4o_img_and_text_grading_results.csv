@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cytotoxic T Cell,[],"['TBX21', 'ZAP70', 'GZMB', 'CD8B', 'PRF1', 'ITK', 'EOMES', 'LCK', 'RUNX3', 'CD28']",0,10,0.0,,,1,cluster_13,gpt-4o,img_and_text,run_6
+Regulatory T Cell,[],"['IKZF4', 'CD25', 'CTLA4', 'TNFRSF18', 'GITR', 'IL2RA', 'CD4', 'LAG3', 'CD40LG', 'ICOS']",0,10,0.0,,,2,cluster_13,gpt-4o,img_and_text,run_6
+B Cell,[],"['PAX5', 'CD19', 'CD22', 'BLNK', 'CD40', 'CD72', 'CD79A', 'CD37', 'BANK1', 'CD86']",0,10,0.0,,,3,cluster_13,gpt-4o,img_and_text,run_6
+Plasma Cell,[],"['CD138', 'IRF4', 'XBP1', 'Syndecan-1', 'PRDM1', 'BCL2', 'MZB1', 'CD38', 'SELL', 'CD27']",0,10,0.0,,,4,cluster_13,gpt-4o,img_and_text,run_6
+Tumor-Associated Macrophage,[],"['CD68', 'CD163', 'ITGAM', 'MARCO', 'FCGR3A', 'MERTK', 'CSF1R', 'TREM2', 'TLR4', 'CXCR4']",0,10,0.0,,,5,cluster_13,gpt-4o,img_and_text,run_6

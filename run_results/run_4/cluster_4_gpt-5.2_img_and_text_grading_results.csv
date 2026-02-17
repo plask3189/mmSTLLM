@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+CD14+ monocyte / inflammatory macrophage,"['FCGR1A', 'FCN1', 'IL1B', 'C5AR1', 'FPR1', 'AQP9', 'CSF1R', 'INPP5D', 'SPI1']",['S100A1'],9,10,0.9,19.640819152196247,19.640819152196247,1,cluster_4,gpt-5.2,img_and_text,run_4
+MRC1+ CD163+ tissue macrophage (M2-like / TAM),"['CD163', 'MERTK', 'STAB1', 'VSIG4', 'FOLR2', 'PPARG', 'LILRB4', 'CCL18']","['CYP27A1', 'TGFB1']",8,10,0.8,27.35243511199951,13.676217555999756,2,cluster_4,gpt-5.2,img_and_text,run_4
+Conventional dendritic cell type 2 (cDC2; CD1C+),"['FCER1A', 'CLEC10A', 'ITGAX', 'CIITA', 'CD80', 'ICOSLG', 'IRF8']","['CD1C', 'CD1E', 'CD1B']",7,10,0.7,16.706433364323207,5.568811121441069,3,cluster_4,gpt-5.2,img_and_text,run_4
+Plasmacytoid dendritic cell (pDC),"['TLR7', 'IRF5']","['CLEC4C', 'LILRA4', 'GPR183', 'TCL1A', 'SPIB', 'TLR10', 'IL3RA', 'PARP15']",2,10,0.2,17.305130004882812,4.326282501220703,4,cluster_4,gpt-5.2,img_and_text,run_4
+Neutrophil / granulocytic infiltrate,"['CSF3R', 'ADAM8', 'PTAFR', 'FPR2', 'OLR1', 'NCF4']","['MPO', 'RNASE3', 'CEACAM1', 'CAMP']",6,10,0.6,17.676335255304974,3.5352670510609947,5,cluster_4,gpt-5.2,img_and_text,run_4

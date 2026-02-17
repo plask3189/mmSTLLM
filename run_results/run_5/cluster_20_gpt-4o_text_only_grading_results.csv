@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Basal Keratinocytes,[],"['ITGB4', 'ITGA6', 'TP63', 'COL17A1', 'CXADR', 'SLC2A1', 'ST14', 'DSG3', 'PRXL2A', 'MRC2']",0,10,0.0,,,1,cluster_20,gpt-4o,text_only,run_5
+Epithelial Cells,[],"['DSG1', 'CDH3', 'JUP', 'NECTIN1', 'CDSN', 'ANXA8', 'CD36', 'TMEM45A', 'SERPINB7', 'A2ML1']",0,10,0.0,,,2,cluster_20,gpt-4o,text_only,run_5
+Fibroblasts,[],"['COL11A1', 'THBS1', 'CCDC80', 'OLFML3', 'PDGFRB', 'SULF1', 'ADAM12', 'PAPPA', 'SERPINB5', 'MMP11']",0,10,0.0,,,3,cluster_20,gpt-4o,text_only,run_5
+Melanocytes,[],"['ITGA1', 'EDNRA', 'KIT', 'DAL1', 'GPNMB', 'PMEL', 'SILV', 'MITF', 'DCT', 'TYR']",0,10,0.0,,,4,cluster_20,gpt-4o,text_only,run_5
+Endothelial Cells,[],"['ANGPTL4', 'VEGFA', 'ECSCR', 'CLDN5', 'PECAM1', 'PDGFRB', 'SEMA3G', 'TIE1', 'VCAM1', 'CDH5']",0,10,0.0,,,5,cluster_20,gpt-4o,text_only,run_5

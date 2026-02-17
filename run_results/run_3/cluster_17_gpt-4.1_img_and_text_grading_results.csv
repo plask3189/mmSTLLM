@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Fibroblast (Activated/ECM-remodeling subtype),"['FMOD', 'DPT', 'SMOC2', 'FBLN2', 'MFAP5', 'FAP', 'MKX', 'LOXL2', 'ADAMTS2']",['TINAGL1'],9,10,0.9,30.055114375220406,30.055114375220406,1,cluster_17,gpt-4.1,img_and_text,run_3
+Myofibroblast,"['FHL1', 'SMTN', 'COL11A1', 'VCAM1']","['TAGLN', 'ACTA2', 'CNN1', 'FHL3', 'MYLK', 'ITGA5']",4,10,0.4,19.926534116268158,9.963267058134079,2,cluster_17,gpt-4.1,img_and_text,run_3
+Pericyte-like mural cell,"['PDGFRL', 'JAM3', 'VCL', 'ADAM12']","['RGS5', 'MYH9', 'NOTCH3', 'LAMB1', 'ANGPT2', 'NEXN']",4,10,0.4,16.955007553100586,5.651669184366862,3,cluster_17,gpt-4.1,img_and_text,run_3
+Mesenchymal stem/stromal cell (MSC-like),"['MSC', 'RUNX1T1', 'SULF2', 'MEIS1', 'GREM1']","['SPATA18', 'JAK2', 'LBH', 'PBX3', 'PPARG']",5,10,0.5,12.647591590881348,3.161897897720337,4,cluster_17,gpt-4.1,img_and_text,run_3
+Matrix-remodeling inflammatory fibroblast,"['IL1R1', 'TNFSF14', 'RELB', 'IL15RA']","['IL18BP', 'TLR2', 'NLRP3', 'CCL13', 'CCR1', 'TNFSF10A']",4,10,0.4,12.096693456172943,2.4193386912345884,5,cluster_17,gpt-4.1,img_and_text,run_3

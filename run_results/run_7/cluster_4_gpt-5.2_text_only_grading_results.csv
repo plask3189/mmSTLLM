@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+"Dermal macrophage (MRC1+ tissue-resident, phagocytic)","['CSF1R', 'MERTK', 'STAB1', 'VSIG4', 'SIGLEC1', 'FOLR2', 'CD163', 'CPVL', 'C5AR1']",['MRC1'],9,10,0.9,39.92629316118028,39.92629316118028,1,cluster_4,gpt-5.2,text_only,run_7
+Classical monocyte (CD14+ inflammatory myeloid),"['FCN1', 'CLEC5A', 'CCR1', 'AQP9', 'BST1', 'LILRB2', 'IRF5', 'GBP5']","['SLC11A1', 'LILRA2']",8,10,0.8,16.110132962465286,8.055066481232643,2,cluster_4,gpt-5.2,text_only,run_7
+Monocyte-derived inflammatory macrophage (NLRP3/IL1 axis-high),"['NLRP3', 'IL1B', 'CXCL10', 'CXCL11', 'CIITA', 'IRF8']","['CASP1', 'TNF', 'IDO1', 'NLRC5']",6,10,0.6,16.16648507118225,5.38882835706075,3,cluster_4,gpt-5.2,text_only,run_7
+Conventional dendritic cell (CD1C+ antigen-presenting DC),"['FCER1A', 'CLEC10A', 'CD86', 'CD80', 'LY75']","['CD1C', 'CD1E', 'CD1B', 'FLT3', 'CCR7']",5,10,0.5,12.776757764816285,3.1941894412040712,4,cluster_4,gpt-5.2,text_only,run_7
+"CD4+ T cell (skin-associated, non-cytotoxic)",[],"['CD3G', 'TRAC', 'LCK', 'TRAF3IP3', 'TCF7', 'LEF1', 'IL7R', 'ICOS', 'CTLA4', 'FOXP3']",0,10,0.0,,,5,cluster_4,gpt-5.2,text_only,run_7

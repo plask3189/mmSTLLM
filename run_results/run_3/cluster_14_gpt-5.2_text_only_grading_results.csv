@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Pericytes (vascular mural cells),"['RGS5', 'ABCC9', 'KCNJ8', 'MYLK', 'PDE5A']","['PDGFRB', 'NOTCH3', 'CSPG4', 'MCAM', 'TAGLN']",5,10,0.5,15.516204071044921,15.516204071044921,1,cluster_14,gpt-5.2,text_only,run_3
+Vascular endothelial cells (capillary/venous-like),"['ACVRL1', 'CD93']","['PROCR', 'THBD', 'KDR', 'PECAM1', 'VWF', 'ENG', 'RAMP2', 'APLNR']",2,10,0.2,5.587011098861694,2.793505549430847,2,cluster_14,gpt-5.2,text_only,run_3
+Vascular smooth muscle cells (arteriolar mural cells),"['SMTN', 'GUCY1A2', 'EDNRA']","['ACTA2', 'KCNMA1', 'KCNMB1', 'AGTR1', 'CALD1', 'MYH11', 'CNN1']",3,10,0.3,12.06008211771647,4.020027372572157,3,cluster_14,gpt-5.2,text_only,run_3
+Adventitial fibroblasts / perivascular stromal cells,[],"['PI16', 'DPP4', 'CXCL12', 'COL5A1', 'COL5A2', 'AEBP1', 'CCDC80', 'POSTN', 'LRRC15', 'FAP']",0,10,0.0,,,4,cluster_14,gpt-5.2,text_only,run_3
+Mesenchymal stromal cells (skin dermal MSC-like),['PRRX1'],"['TWIST1', 'TWIST2', 'RUNX2', 'ALPL', 'PDGFRA', 'SPON1', 'MFAP5', 'FBLN2', 'SFRP1']",1,10,0.1,9.517660140991211,1.9035320281982422,5,cluster_14,gpt-5.2,text_only,run_3

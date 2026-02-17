@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+"Keratinocyte (basal/suprabasal, tumor-like epithelial cells)",[],"['CDH1', 'ITGA3', 'CLDN7', 'LAMC2', 'MUC1', 'CDCP1', 'RIPK4', 'TFAP2A', 'GSDMB', 'TGM3']",0,10,0.0,,,1,cluster_11,gpt-5.2,img_and_text,run_4
+Melanocyte / melanoma-like cell,[],"['MITF', 'SOX10', 'DCT', 'MC1R', 'PAX3', 'EDNRB', 'CSPG4', 'TRPM3', 'SLC24A4', 'ABCB1']",0,10,0.0,,,2,cluster_11,gpt-5.2,img_and_text,run_4
+Monocyte-derived macrophage (dermal macrophage),[],"['CSF1R', 'CD163', 'MERTK', 'VSIG4', 'SIGLEC1', 'MARCO', 'CHIT1', 'C5AR1', 'FCGR1A', 'FOLR2']",0,10,0.0,,,3,cluster_11,gpt-5.2,img_and_text,run_4
+Conventional dendritic cell (cDC2 / CD1C+ DC),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'CD1B', 'CCR7', 'LAMP3', 'ICOSLG', 'CIITA', 'BATF3']",0,10,0.0,,,4,cluster_11,gpt-5.2,img_and_text,run_4
+Natural killer (NK) cell / cytotoxic lymphocyte,[],"['NCR1', 'KLRD1', 'KLRK1', 'PRF1', 'FGFBP2', 'GZMB', 'GZMH', 'SIGLEC7', 'S1PR5', 'KLRF1']",0,10,0.0,,,5,cluster_11,gpt-5.2,img_and_text,run_4

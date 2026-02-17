@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+T-cell,['ITGAL'],"['CD3E', 'CD8A', 'CD2', 'GZMA', 'IL2RG', 'CD96', 'CCND2', 'IKZF1', 'SH2D1A']",1,10,0.1,22.926284790039062,22.926284790039062,1,cluster_3,gpt-4o,text_only,run_3
+Fibroblast,[],"['COL5A1', 'COL5A2', 'THBS1', 'AEBP1', 'THY1', 'PDGFRB', 'FAP', 'ITGA1', 'DPP4', 'VCAM1']",0,10,0.0,,,2,cluster_3,gpt-4o,text_only,run_3
+Dendritic cell,['CTLA4'],"['FCER1A', 'CD74', 'CLEC4A', 'ITGAX', 'IRF8', 'CD86', 'HLA-DRA', 'LILRB1', 'CCR7']",1,10,0.1,13.238441467285156,4.412813822428386,3,cluster_3,gpt-4o,text_only,run_3
+Macrophage,['CCR5'],"['CD14', 'CD68', 'FCGR2A', 'MSR1', 'ITGAM', 'MARCO', 'CD163', 'CSF1R', 'FCGR3A']",1,10,0.1,4.7034807205200195,1.1758701801300049,4,cluster_3,gpt-4o,text_only,run_3
+Endothelial cell,[],"['PECAM1', 'VWF', 'CD34', 'ICAM2', 'KDR', 'FLT1', 'CDH5', 'ESAM', 'NOS3', 'TEK']",0,10,0.0,,,5,cluster_3,gpt-4o,text_only,run_3

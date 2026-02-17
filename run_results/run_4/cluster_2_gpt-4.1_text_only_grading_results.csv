@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte,"['MITF', 'SOX10', 'MC1R', 'DCT', 'CDH3']","['TRPM1', 'MLPH', 'MELTF', 'PRAME', 'CLIC3']",5,10,0.5,31.199998092651366,31.199998092651366,1,cluster_2,gpt-4.1,text_only,run_4
+Melanoma cell,[],"['AKT2', 'CDK2', 'BIRC7', 'NOTCH2NLA', 'GZMA', 'ERBB3', 'LDHA', 'LAPTM4B', 'ATP1A1', 'VGF']",0,10,0.0,,,2,cluster_2,gpt-4.1,text_only,run_4
+Melanocyte Progenitor/Stem-like cell,[],"['PABPC1L', 'NOTCH2NLA', 'FBL', 'EEF1G', 'CD59', 'BACE2', 'CYBB', 'FGR', 'PKIA', 'ADGRG1']",0,10,0.0,,,3,cluster_2,gpt-4.1,text_only,run_4
+Skin-derived non-immune progenitor cell,"['RIPK4', 'HEATR6', 'MC1R', 'CPEB1']","['CDK2', 'BIRC7', 'APEX2', 'CLDN7', 'ADGRG5', 'DISC1']",4,10,0.4,13.955702304840088,3.488925576210022,4,cluster_2,gpt-4.1,text_only,run_4
+Cutaneous tumor-initiating cell,[],"['AKT2', 'CDK2', 'BIRC7', 'PRAME', 'NOTCH2NLA', 'TRPM1', 'MLPH', 'PABPC1L', 'MELTF', 'PKIA']",0,10,0.0,,,5,cluster_2,gpt-4.1,text_only,run_4

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Skin Monocyte-Derived Macrophage,['INPP5D'],"['ITGB2', 'CD14', 'MRC1', 'FCGR2A', 'CYBB', 'CTSC', 'CD4', 'GRN', 'CD68']",1,10,0.1,6.41572380065918,6.41572380065918,1,cluster_4,gpt-4.1,text_only,run_4
+Skin Plasmacytoid Dendritic Cell,"['TLR7', 'IRF8', 'IL1B', 'CD33', 'ITGAX', 'FCGR1A', 'VSIG4', 'LILRB4', 'LY75']",['CD101'],9,10,0.9,16.160014311472576,8.080007155736288,2,cluster_4,gpt-4.1,text_only,run_4
+Skin Non-classical Monocyte,"['VSIG4', 'ITGAM', 'FCN1', 'SLAMF8', 'CLEC4D', 'FPR2', 'MARCO', 'CD300E']","['CCR2', 'LBP']",8,10,0.8,13.49649003148079,4.498830010493596,3,cluster_4,gpt-4.1,text_only,run_4
+"Dermal Macrophage, M2-like Polarization","['MERTK', 'PPARG', 'CD163', 'SIGLEC1', 'TREM2', 'FOLR2', 'STAB1']","['MSR1', 'C1QA', 'ITGB7']",7,10,0.7,35.14582633972168,8.78645658493042,4,cluster_4,gpt-4.1,text_only,run_4
+Skin-resident Conventional Dendritic Cell,"['CLEC7A', 'CIITA']","['CD1C', 'LAMP3', 'CD1E', 'CCR7', 'HLA-DQA1', 'CD86', 'ICAM3', 'SPP1']",2,10,0.2,36.867685317993164,7.373537063598633,5,cluster_4,gpt-4.1,text_only,run_4

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Inflammatory monocytes (CD14+ FCGR2A+ TREM1+),[],"['FCN1', 'S100A8', 'S100A9', 'CCR2', 'IL1B', 'TLR4', 'LY96', 'LILRB3', 'CSF3R', 'CLEC5A']",0,10,0.0,,,1,cluster_7,gpt-5.2,img_and_text,run_6
+Monocyte-derived macrophages (lipid-associated / phagocytic),[],"['C3AR1', 'CSF1R', 'MERTK', 'MARCO', 'VSIG4', 'CD163', 'FOLR2', 'STAB1', 'SIGLEC1', 'LPL']",0,10,0.0,,,2,cluster_7,gpt-5.2,img_and_text,run_6
+Conventional dendritic cells type 2 (cDC2; CD1C+),[],"['CD1C', 'FCER1A', 'CLEC10A', 'CD1E', 'CCR7', 'CD83', 'CIITA', 'CD86', 'ICOSLG', 'LAMP3']",0,10,0.0,,,3,cluster_7,gpt-5.2,img_and_text,run_6
+Neutrophils (activated/infiltrating),[],"['FCGR3B', 'FPR1', 'FPR2', 'MMP9', 'CXCR4', 'TBXAS1', 'ADAM8', 'SLC11A1', 'AQP9', 'NCF2']",0,10,0.0,,,4,cluster_7,gpt-5.2,img_and_text,run_6
+Natural killer (NK) cells / cytotoxic lymphocytes,[],"['NCR1', 'KLRD1', 'FCGR3A', 'PRF1', 'GZMB', 'FGFBP2', 'XCL2', 'TRDC', 'ZAP70', 'CST7']",0,10,0.0,,,5,cluster_7,gpt-5.2,img_and_text,run_6

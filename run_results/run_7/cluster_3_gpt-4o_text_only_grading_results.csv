@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Cytotoxic T cells,"['LCK', 'ITGAL']","['CD3E', 'CD8A', 'IL2RG', 'GZMA', 'IKZF1', 'CD96', 'GIMAP4', 'HAVCR2']",2,10,0.2,27.163073539733887,27.163073539733887,1,cluster_3,gpt-4o,text_only,run_7
+Helper T cells,"['CD5', 'SELL', 'CD28', 'ICOS', 'ITGAE', 'KLRB1']","['CD3E', 'IL2RG', 'CD2', 'TNFSF15']",6,10,0.6,9.815813382466635,4.907906691233317,2,cluster_3,gpt-4o,text_only,run_7
+Regulatory T cells,"['FOXP3', 'CTLA4', 'PDCD1', 'LAG3']","['CD3E', 'IL2RG', 'IKZF1', 'CD96', 'CCR7', 'IL10']",4,10,0.4,11.28347134590149,3.7611571153004966,3,cluster_3,gpt-4o,text_only,run_7
+Memory T cells,"['CD27', 'CD7', 'S1PR1']","['CD3E', 'CD8A', 'IL2RG', 'CCR7', 'CD44', 'ITGB3', 'S1PR5']",3,10,0.3,9.854612350463867,2.463653087615967,4,cluster_3,gpt-4o,text_only,run_7
+Gamma delta T cells,"['GZMB', 'CXCR3', 'KLRK1', 'TRDC', 'LTA']","['CD3E', 'CD8A', 'CD96', 'FCER1G', 'CCR6']",5,10,0.5,14.375140476226807,2.8750280952453613,5,cluster_3,gpt-4o,text_only,run_7

@@ -1,0 +1,6 @@
+cell_type,guessed_markers_found,guessed_markers_missing,n_guessed_markers_found,n_guessed_markers_total,fraction_found,score,rank_weighted_score,Rank,cluster,model,prompt_type,run_name
+Melanocyte / melanocytic lineage cell,"['MITF', 'MC1R', 'DCT', 'EDNRB']","['MLANA', 'TRPM1', 'MELTF', 'MLPH', 'PAX3', 'PRAME']",4,10,0.4,42.55530309677124,42.55530309677124,1,cluster_1,gpt-5.2,text_only,run_4
+Schwann cell / peripheral glial cell,"['SOX10', 'MPZ', 'GJB1', 'PTPRZ1', 'BCAN']","['SLC6A1', 'KCNJ10', 'TRPV4', 'SCN8A', 'PLP1']",5,10,0.5,26.577021026611327,13.288510513305663,2,cluster_1,gpt-5.2,text_only,run_4
+Keratinocyte (basal/epithelial program),"['CDH1', 'ITGA3', 'MET']","['CLDN7', 'LAMC2', 'RIPK4', 'TMPRSS13', 'TGFA', 'CDCP1', 'TRPS1']",3,10,0.3,53.76910146077474,17.923033820258247,3,cluster_1,gpt-5.2,text_only,run_4
+Skin-resident macrophage (CD163/VSIG4/MERTK axis),[],"['CD163', 'VSIG4', 'MERTK', 'MARCO', 'C5AR1', 'SIGLEC1', 'CSF1R', 'LILRB4', 'FOLR2', 'CHIT1']",0,10,0.0,,,4,cluster_1,gpt-5.2,text_only,run_4
+Cytotoxic T/NK-like lymphocyte,['FGFBP2'],"['CD3E', 'CD3G', 'CD8A', 'CD8B', 'PRF1', 'GZMB', 'NCR1', 'KLRD1', 'TRDC']",1,10,0.1,10.10333251953125,2.02066650390625,5,cluster_1,gpt-5.2,text_only,run_4

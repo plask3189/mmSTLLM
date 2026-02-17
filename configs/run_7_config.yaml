@@ -1,0 +1,11 @@
+xenium_path: /Users/kateplas/Downloads/Xenium_Prime_Human_Skin_FFPE_outs
+save_dir: run_7
+xenium_crop_coordinates_path: section_coordinates/Selection_7_coordinates.csv
+tissue: skin
+image_to_use: overlay_final
+cluster_stats:
+  cluster_1: 256
+  cluster_2: 246
+  cluster_6: 180
+  cluster_3: 176
+  cluster_4: 106
